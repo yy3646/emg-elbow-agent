@@ -5,7 +5,7 @@ Course project for Columbia University COMS E6998-007. We compare three levels o
 ## Project materials
 
 - [Project plan (PDF)](docs/EMG_Agent_Project_Plan.pdf) and [editable Word version](docs/EMG_Agent_Project_Plan.docx)
-- [Original project proposal (page from the supplied screenshot)](docs/Original_Project_Proposal.pdf)
+- [Final Project Proposal (PDF)](docs/Original_Project_Proposal.pdf) — research objectives, agent workflow, and evaluation plan.
 - [Seven-task project checklist](docs/EMG_Project_Checklist.png)
 - [Dataset guide, split definitions, and source attribution](data/README.md)
 - [Recording manifest](data/manifest.csv)
