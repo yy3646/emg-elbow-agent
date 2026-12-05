@@ -10,6 +10,15 @@ Course project for Columbia University COMS E6998-007. We compare three levels o
 - [Dataset guide, split definitions, and source attribution](data/README.md)
 - [Recording manifest](data/manifest.csv)
 
+## Paper retrieval (step three)
+
+The [paper retrieval package](paper_retrieval/README.md) uses the supplied
+[literature pack](EMG_Literature_Pack/README.md)'s primary-source chunks and shared
+BM25 search code. It saves a corpus snapshot for shared experimental runs and
+provides an agent-facing search function with citation/provenance metadata and
+query logs. See its README for build/search commands and the development corpus's
+relationship to the externally chosen formal paper subset.
+
 ## Using the data
 
 The prepared CSVs are available under `data/`. Use the 24 training recordings and 6 validation recordings for development. Reserve the 30 test recordings for final evaluation. The agent receives EMG history as input. Supply test targets only to the evaluator after predictions are finalized. The loading example in the dataset guide assumes that the working directory is `data/`.
