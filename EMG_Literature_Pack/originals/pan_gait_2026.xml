@@ -1,0 +1,1633 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.3 20210610//EN" "JATS-journalpublishing1-3.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" article-type="research-article" dtd-version="1.3" xml:lang="en">
+  <front>
+    <journal-meta>
+      <journal-id journal-id-type="publisher-id">bioengineering</journal-id>
+      <journal-title-group>
+        <journal-title>Bioengineering</journal-title>
+        <abbrev-journal-title abbrev-type="publisher">Bioengineering</abbrev-journal-title>
+        <abbrev-journal-title abbrev-type="pubmed">Bioengineering</abbrev-journal-title>
+      </journal-title-group>
+      <issn pub-type="epub">2306-5354</issn>
+      <publisher>
+        <publisher-name>MDPI</publisher-name>
+      </publisher>
+    </journal-meta>
+    <article-meta>
+      <article-id pub-id-type="doi">10.3390/bioengineering13101112</article-id>
+      <article-id pub-id-type="publisher-id">bioengineering-13-01112</article-id>
+      <article-categories>
+        <subj-group>
+          <subject>Article</subject>
+        </subj-group>
+      </article-categories>
+      <title-group>
+        <article-title>Lower-Limb Kinematic Reconstruction from Surface Electromyography Across Locomotor Tasks Using Shared Muscle Synergies</article-title>
+      </title-group>
+      <contrib-group>
+        <contrib contrib-type="author">
+          <name>
+            <surname>Pan</surname>
+            <given-names>Bingyu</given-names>
+          </name>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Software" vocab-term-identifier="https://credit.niso.org/contributor-roles/software/">Software</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Validation" vocab-term-identifier="https://credit.niso.org/contributor-roles/validation/">Validation</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Formal analysis" vocab-term-identifier="https://credit.niso.org/contributor-roles/formal analysis/">Formal analysis</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Data curation" vocab-term-identifier="https://credit.niso.org/contributor-roles/data curation/">Data curation</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; original draft" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing &#x2013; original draft/">Writing &#x2013; original draft</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing &#x2013; review &amp; editing/">Writing &#x2013; review &amp; editing</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Visualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/visualization/">Visualization</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Project administration" vocab-term-identifier="https://credit.niso.org/contributor-roles/project administration/">Project administration</role>
+          <xref rid="c1-bioengineering-13-01112" ref-type="corresp">*</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <name>
+            <surname>Wang</surname>
+            <given-names>Yexuan</given-names>
+          </name>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Validation" vocab-term-identifier="https://credit.niso.org/contributor-roles/validation/">Validation</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing &#x2013; review &amp; editing/">Writing &#x2013; review &amp; editing</role>
+        </contrib>
+        <contrib contrib-type="author">
+          <name>
+            <surname>Xiang</surname>
+            <given-names>Mingzi</given-names>
+          </name>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Validation" vocab-term-identifier="https://credit.niso.org/contributor-roles/validation/">Validation</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Data curation" vocab-term-identifier="https://credit.niso.org/contributor-roles/data curation/">Data curation</role>
+        </contrib>
+      </contrib-group>
+      <contrib-group>
+        <contrib contrib-type="editor">
+          <name>
+            <surname>Cataldo</surname>
+            <given-names>Andrea</given-names>
+          </name>
+          <role>Academic Editor</role>
+        </contrib>
+      </contrib-group>
+      <aff id="af1-bioengineering-13-01112">School of Sports Engineering, Beijing Sport University, Beijing 100084, China</aff>
+      <author-notes>
+        <corresp id="c1-bioengineering-13-01112"><label>*</label>Correspondence: <email>panbingyu@bsu.edu.cn</email></corresp>
+      </author-notes>
+      <pub-date pub-type="epub">
+        <day>24</day>
+        <month>09</month>
+        <year>2026</year>
+      </pub-date>
+      <pub-date pub-type="collection">
+        <month>10</month>
+        <year>2026</year>
+      </pub-date>
+      <volume>13</volume>
+      <issue>10</issue>
+      <elocation-id>1112</elocation-id>
+      <history>
+        <date date-type="received">
+          <day>17</day>
+          <month>08</month>
+          <year>2026</year>
+        </date>
+        <date date-type="rev-recd">
+          <day>15</day>
+          <month>09</month>
+          <year>2026</year>
+        </date>
+        <date date-type="accepted">
+          <day>15</day>
+          <month>09</month>
+          <year>2026</year>
+        </date>
+      </history>
+      <permissions>
+        <copyright-statement>&#xA9; 2026 by the authors.</copyright-statement>
+        <copyright-year>2026</copyright-year>
+        <license license-type="open-access">
+          <license-p>Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the <ext-link ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution (CC BY) license</ext-link>.</license-p>
+        </license>
+      </permissions>
+      <abstract>
+        <p>Surface electromyography (sEMG) reflects neuromuscular control, but multichannel recordings are high-dimensional and difficult to interpret. This study evaluated whether muscle-synergy activations provide a compact input representation for lower-limb kinematic reconstruction. Twelve-channel sEMG and hip, knee, and ankle angles were obtained from 120 healthy male participants performing seven tasks in the Gait120 dataset. A four-synergy representation was derived using nonnegative matrix factorization, and within-participant cross-task similarity was assessed. Under participant-wise five-fold cross-validation, fold-specific shared dictionaries were estimated exclusively from training participants, and separate task-specific models reconstructed joint trajectories across five locomotor tasks. ExtraTrees achieved the lowest RMSE in most task&#x2013;joint combinations and was used for exploratory detailed comparisons. Shared-synergy activations reduced the regressor-input representation from 12 variables to four activation coefficients per time point. Task-level mean RMSEs were 5.60&#x2013;6.29&#xB0; for synergy activations and 5.52&#x2013;6.28&#xB0; for raw sEMG. After Holm correction, no statistically significant difference was detected in 14 of the 15 task&#x2013;joint comparisons, while one favored synergy activations. These findings support shared-synergy activation as a compact and physiologically interpretable input representation and provide a basis for neuromuscularly informed modeling of lower-limb movement across locomotor conditions.</p>
+      </abstract>
+      <kwd-group>
+        <kwd>electromyography</kwd>
+        <kwd>muscle synergy</kwd>
+        <kwd>joint angle reconstruction</kwd>
+        <kwd>lower-limb kinematics</kwd>
+      </kwd-group>
+      <funding-group>
+        <funding-statement>This research received no external funding.</funding-statement>
+      </funding-group>
+    </article-meta>
+  </front>
+  <body>
+    <sec id="sec1-bioengineering-13-01112" sec-type="intro">
+      <title>1. Introduction</title>
+      <p>Lower-limb joint kinematic estimation is an important topic in human movement analysis and has broad applications in rehabilitation training [<xref ref-type="bibr" rid="B1-bioengineering-13-01112">1</xref>], intelligent prostheses [<xref ref-type="bibr" rid="B2-bioengineering-13-01112">2</xref>], and wearable assistive-device control [<xref ref-type="bibr" rid="B3-bioengineering-13-01112">3</xref>]. Accurate estimation of hip, knee, and ankle joint trajectories provides quantitative information about human locomotor function and enables continuous monitoring of movement performance beyond laboratory environments. Current approaches for obtaining lower-limb kinematics mainly include inertial measurement units (IMUs) [<xref ref-type="bibr" rid="B4-bioengineering-13-01112">4</xref>,<xref ref-type="bibr" rid="B5-bioengineering-13-01112">5</xref>], biomechanical modeling methods [<xref ref-type="bibr" rid="B6-bioengineering-13-01112">6</xref>,<xref ref-type="bibr" rid="B7-bioengineering-13-01112">7</xref>], and surface electromyography (sEMG) [<xref ref-type="bibr" rid="B8-bioengineering-13-01112">8</xref>,<xref ref-type="bibr" rid="B9-bioengineering-13-01112">9</xref>].</p>
+      <p>sEMG provides a non-invasive measurement of neuromuscular activation and has been widely used in biomedical signal processing applications, including movement intention recognition, human machine interaction, and rehabilitation assessment [<xref ref-type="bibr" rid="B10-bioengineering-13-01112">10</xref>,<xref ref-type="bibr" rid="B11-bioengineering-13-01112">11</xref>,<xref ref-type="bibr" rid="B12-bioengineering-13-01112">12</xref>]. By capturing muscle activation patterns involved in movement generation, sEMG can offer predictive information before observable joint movement due to the temporal delay between muscle activation and mechanical response. Consequently, sEMG-based lower-limb kinematic reconstruction has attracted increasing attention for applications in wearable gait analysis, functional assessment, and real-time assistive-device control [<xref ref-type="bibr" rid="B13-bioengineering-13-01112">13</xref>,<xref ref-type="bibr" rid="B14-bioengineering-13-01112">14</xref>,<xref ref-type="bibr" rid="B15-bioengineering-13-01112">15</xref>]. However, multichannel sEMG signals are high-dimensional, redundant, and susceptible to recording variability [<xref ref-type="bibr" rid="B16-bioengineering-13-01112">16</xref>,<xref ref-type="bibr" rid="B17-bioengineering-13-01112">17</xref>]. Furthermore, the relationship between muscle activation and joint motion is highly nonlinear and complex [<xref ref-type="bibr" rid="B18-bioengineering-13-01112">18</xref>]. These challenges make it difficult to develop accurate, robust, and physiologically interpretable predictive models.</p>
+      <p>Previous studies have demonstrated the feasibility of sEMG-driven lower-limb kinematic estimation using both conventional machine learning and deep learning approaches. Coker et al. used knee muscle sEMG to train an artificial neural network for predicting future knee flexion angles during gait at prediction horizons of 50&#x2013;200 ms, highlighting the potential of sEMG for anticipatory exoskeleton control [<xref ref-type="bibr" rid="B19-bioengineering-13-01112">19</xref>]. Truong et al. showed that long short-term memory networks could estimate lower-limb joint angles and moments from sEMG signals across multiple daily activities. The findings indicated that sEMG alone contains useful information for reconstructing lower-limb biomechanics [<xref ref-type="bibr" rid="B8-bioengineering-13-01112">8</xref>]. Zhao et al. further integrated lower-limb sEMG and inertial signals with random forest regression to predict hip and knee joint angles during walking, stair ascent, and uphill walking, demonstrating the value of wearable biosignals for multi-task joint-angle estimation [<xref ref-type="bibr" rid="B20-bioengineering-13-01112">20</xref>]. More recently, data-driven models have increasingly adopted automatically extracted features or deep sequential architectures to improve the prediction of lower-limb gait time series from wearable sensor data [<xref ref-type="bibr" rid="B7-bioengineering-13-01112">7</xref>]. Although these approaches have improved numerical prediction accuracy, most existing models rely on raw sEMG envelopes, handcrafted features, or black-box latent representations. Such representations can capture local muscle activation characteristics but do not explicitly encode the coordinated recruitment of multiple muscles. As a result, they provide limited insights into the underlying organization of neuromuscular control and may show reduced robustness when generalized across joints, subjects, and movement tasks.</p>
+      <p>Muscle synergy analysis provides a physiologically interpretable framework for studying the modular organization of neuromuscular control. According to muscle synergy theory, the central nervous system may simplify the control of multiple muscles by flexibly recruiting a limited number of muscle activation modules or synergies [<xref ref-type="bibr" rid="B21-bioengineering-13-01112">21</xref>,<xref ref-type="bibr" rid="B22-bioengineering-13-01112">22</xref>]. Using the non-negative matrix factorization (NMF) algorithm, multi-channel sEMG signals are decomposed into muscle weighting patterns and time-varying activation coefficients [<xref ref-type="bibr" rid="B23-bioengineering-13-01112">23</xref>]. The muscle weighting matrix represents the relative contribution of each muscle to each synergy, whereas the activation coefficients describe the temporal recruitment of these synergies over the movement cycle. The seminal work by d&#x2019;Avella et al. showed that combinations of a small number of time-varying muscle synergies could account for the muscle activation patterns underlying natural motor behaviors, supporting the idea that complex movements may be generated through the flexible recruitment of low-dimensional motor modules [<xref ref-type="bibr" rid="B21-bioengineering-13-01112">21</xref>]. In human locomotion, Ivanenko et al. reported that five basic activation patterns could account for approximately 90% of the variance in multi-muscle EMG activity during walking, suggesting a modular structure underlying rhythmic lower-limb control [<xref ref-type="bibr" rid="B22-bioengineering-13-01112">22</xref>]. Muscle synergy analysis has also been widely used in neurorehabilitation. Clark et al. found that post-stroke walking was characterized by a reduced number of motor modules and merging of healthy modules, and that these changes were associated with impaired locomotor performance [<xref ref-type="bibr" rid="B24-bioengineering-13-01112">24</xref>]. Recent reviews further indicate that muscle synergies can be used to characterize motor impairment and rehabilitation-induced changes, although methodological variability and limited clinical translation remain important challenges [<xref ref-type="bibr" rid="B25-bioengineering-13-01112">25</xref>].</p>
+      <p>These findings suggest that muscle synergy activation provides a compact and physiologically interpretable representation of task-relevant neuromuscular coordination. However, muscle synergy analysis has primarily been used to characterize differences in synergy number, muscle composition, and temporal activation across movement tasks, participant groups, and stages of rehabilitation [<xref ref-type="bibr" rid="B26-bioengineering-13-01112">26</xref>,<xref ref-type="bibr" rid="B27-bioengineering-13-01112">27</xref>]. Relatively few studies have examined whether synergy activation coefficients can serve as predictive low-dimensional inputs for reconstructing lower-limb joint kinematics. It therefore remains unclear whether muscle synergy activation preserves sufficient kinematic information to provide a compact, robust, and interpretable representation for reconstructing hip, knee, and ankle trajectories across multiple movement tasks.</p>
+      <p>In this study, we investigated whether muscle-synergy activation could serve as a low-dimensional neuromuscular representation for lower-limb kinematic reconstruction. Using a public dataset containing 12-channel sEMG and lower-limb joint angles across seven gait-related tasks, we first quantified within-participant cross-task similarity in task-specific synergy weights. Within participant-wise cross-validation, fold-specific shared dictionaries were estimated from training participants across five locomotor tasks, and task-specific models compared whole-cycle reconstruction using shared-synergy activation and raw sEMG in held-out participants. The shared-synergy representation reduced the input dimensionality supplied to the regressors from 12 to 4 channels, although all 12 sEMG channels remained necessary to calculate the activations. Using ExtraTrees for exploratory follow-up analyses, we further compared shared-synergy activation with four-component PCA features and activation derived from muscle-label-permuted dictionaries. These analyses provide methodological evidence for compact and interpretable sEMG representations across predefined locomotor contexts.</p>
+    </sec>
+    <sec id="sec2-bioengineering-13-01112">
+      <title>2. Materials and Methods</title>
+      <sec id="sec2dot1-bioengineering-13-01112">
+        <title>2.1. Dataset</title>
+        <p>This study used the publicly available Gait120 dataset, which contains synchronized full-body kinematics and surface electromyography (sEMG) recordings during common lower-limb locomotor and transitional movements [<xref ref-type="bibr" rid="B28-bioengineering-13-01112">28</xref>]. The dataset was collected from 120 healthy adult male participants aged 20&#x2013;59 years and includes seven tasks: level walking, stair ascent, stair descent, slope ascent, slope descent, sit-to-stand, and stand-to-sit. The complete dataset contains 6882 validated movement cycles across these tasks. The original data collection protocol, ethical approval, instrumentation, and processing procedures have been described in detail by Boo et al. [<xref ref-type="bibr" rid="B28-bioengineering-13-01112">28</xref>].</p>
+        <p>In this study, we used the processed right lower-limb sEMG signals and the corresponding right lower-limb joint-angle trajectories. The sEMG data included 12 muscles: vastus lateralis (VL), rectus femoris (RF), vastus medialis (VM), tibialis anterior (TA), biceps femoris (BF), semitendinosus (ST), medial gastrocnemius (GM), lateral gastrocnemius (GL), medial soleus (SM), lateral soleus (SL), peroneus longus (PL), and peroneus brevis (PB). The target kinematic variables were the sagittal-plane right hip, knee, and ankle joint-angle trajectories.</p>
+      </sec>
+      <sec id="sec2dot2-bioengineering-13-01112">
+        <title>2.2. Data Preprocessing</title>
+        <p>The present analysis used the processed sEMG and joint-angle data provided in the Gait120 dataset. As described by the dataset authors [<xref ref-type="bibr" rid="B28-bioengineering-13-01112">28</xref>], the raw sEMG signals were mean-centered, band-pass filtered, full-wave rectified, corrected for outliers using a Hampel filter and smoothed using a root mean square envelope. For each participant, muscle, and task, the normalization reference was defined as the maximum amplitude observed across both the processed MVC recording and the corresponding task-specific sEMG signals. The task-specific sEMG signals were divided by this reference, segmented into movement cycles and interpolated to a uniform cycle length. Joint-angle trajectories were calculated using OpenSim (version 4.0) inverse kinematics and organized at the same movement-cycle level.</p>
+      </sec>
+      <sec id="sec2dot3-bioengineering-13-01112">
+        <title>2.3. Muscle Synergy Extraction</title>
+        <p>Muscle synergies were extracted from the processed sEMG using NMF [<xref ref-type="bibr" rid="B29-bioengineering-13-01112">29</xref>,<xref ref-type="bibr" rid="B30-bioengineering-13-01112">30</xref>]. For each sEMG data matrix, NMF decomposes multi-channel muscle activity into a set of time-varying activation coefficients and muscle weighting patterns:
+          <disp-formula id="FD1-bioengineering-13-01112"><label>(1)</label><mml:math display="block" id="mm1"><mml:semantics><mml:mrow><mml:mrow><mml:mi mathvariant="normal">X</mml:mi><mml:mo>&#x2248;</mml:mo><mml:mi>H</mml:mi><mml:mi mathvariant="normal">W</mml:mi></mml:mrow></mml:mrow></mml:semantics></mml:math></disp-formula> where <inline-formula><mml:math id="mm2"><mml:semantics><mml:mrow><mml:mrow><mml:mi mathvariant="normal">X</mml:mi><mml:mo>&#x2208;</mml:mo><mml:msubsup><mml:mrow><mml:mi mathvariant="double-struck">R</mml:mi></mml:mrow><mml:mrow><mml:mo>+</mml:mo></mml:mrow><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mo>&#xD7;</mml:mo><mml:mi mathvariant="normal">M</mml:mi></mml:mrow></mml:msubsup></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula> denotes the non-negative sEMG matrix, T is the number of time points, and M is the number of recorded muscles. The matrix <inline-formula><mml:math id="mm3"><mml:semantics><mml:mrow><mml:mrow><mml:mi>H</mml:mi><mml:mo>&#x2208;</mml:mo><mml:msubsup><mml:mrow><mml:mi mathvariant="double-struck">R</mml:mi></mml:mrow><mml:mrow><mml:mo>+</mml:mo></mml:mrow><mml:mrow><mml:mi mathvariant="normal">T</mml:mi><mml:mo>&#xD7;</mml:mo><mml:mi>K</mml:mi></mml:mrow></mml:msubsup></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula> contains the time-varying activation coefficients of the extracted synergies, and <italic>K</italic> is the number of synergies. <inline-formula><mml:math id="mm4"><mml:semantics><mml:mrow><mml:mrow><mml:mi mathvariant="normal">W</mml:mi><mml:mo>&#x2208;</mml:mo><mml:msubsup><mml:mrow><mml:mi mathvariant="double-struck">R</mml:mi></mml:mrow><mml:mrow><mml:mo>+</mml:mo></mml:mrow><mml:mrow><mml:mi>K</mml:mi><mml:mo>&#xD7;</mml:mo><mml:mi mathvariant="normal">M</mml:mi></mml:mrow></mml:msubsup></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula> contains the corresponding muscle weighting patterns.</p>
+        <p>NMF was implemented using scikit-learn with the coordinate-descent solver and the squared Frobenius reconstruction loss. No explicit regularization was applied to either factor matrix, and the <inline-formula><mml:math id="mm5"><mml:semantics><mml:mrow><mml:msub><mml:mi>L</mml:mi><mml:mn>1</mml:mn></mml:msub></mml:mrow></mml:semantics></mml:math></inline-formula> mixing parameter was set to zero. NNDSVDa initialization and a convergence tolerance of <inline-formula><mml:math id="mm6"><mml:semantics><mml:mrow><mml:msup><mml:mn>10</mml:mn><mml:mrow><mml:mo>&#x2212;</mml:mo><mml:mn>5</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula> were used. The maximum number of iterations was 30,000 for participant&#x2013;task decompositions used in the VAF analysis, 10,000 for those used in the cross-task synergy-similarity analysis, and 2500 for fold-specific shared-dictionary decompositions and fixed-dictionary projections. Fits that reached the applicable iteration limit and generated a ConvergenceWarning were classified as not converged; these fits were retained and flagged if their factor matrices were finite and nonnegative. A random state of 42 was specified for implementation consistency. Because NNDSVDa initialization was deterministic, no multiple-start solution selection was performed.</p>
+        <p>The number of muscle synergies was determined using variance accounted for (VAF). For each participant and task, NMF was repeated with the number of synergies ranging from <inline-formula><mml:math id="mm7"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 1 to <inline-formula><mml:math id="mm8"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 8. Reconstruction quality was quantified using both total VAF and muscle-specific VAF. Total VAF was calculated as [<xref ref-type="bibr" rid="B24-bioengineering-13-01112">24</xref>,<xref ref-type="bibr" rid="B31-bioengineering-13-01112">31</xref>]:
+          <disp-formula id="FD2-bioengineering-13-01112"><label>(2)</label><mml:math display="block" id="mm9"><mml:semantics><mml:mrow><mml:mrow><mml:msub><mml:mrow><mml:mi mathvariant="normal">V</mml:mi><mml:mi mathvariant="normal">A</mml:mi><mml:mi mathvariant="normal">F</mml:mi></mml:mrow><mml:mrow><mml:mi mathvariant="normal">t</mml:mi><mml:mi mathvariant="normal">o</mml:mi><mml:mi mathvariant="normal">t</mml:mi><mml:mi mathvariant="normal">a</mml:mi><mml:mi mathvariant="normal">l</mml:mi></mml:mrow></mml:msub><mml:mo>=</mml:mo><mml:mn>1</mml:mn><mml:mo>&#x2212;</mml:mo><mml:mstyle scriptlevel="0" displaystyle="true"><mml:mfrac><mml:mrow><mml:msubsup><mml:mrow><mml:mo>&#x2016;</mml:mo><mml:mi>X</mml:mi><mml:mo>&#x2212;</mml:mo><mml:mi>H</mml:mi><mml:mi>W</mml:mi><mml:mo>&#x2016;</mml:mo></mml:mrow><mml:mrow><mml:mi>F</mml:mi></mml:mrow><mml:mrow><mml:mn>2</mml:mn></mml:mrow></mml:msubsup></mml:mrow><mml:mrow><mml:msubsup><mml:mrow><mml:mo>&#x2016;</mml:mo><mml:mi>X</mml:mi><mml:mo>&#x2016;</mml:mo></mml:mrow><mml:mrow><mml:mi>F</mml:mi></mml:mrow><mml:mrow><mml:mn>2</mml:mn></mml:mrow></mml:msubsup></mml:mrow></mml:mfrac></mml:mstyle></mml:mrow></mml:mrow></mml:semantics></mml:math></disp-formula> where <inline-formula><mml:math id="mm10"><mml:semantics><mml:mrow><mml:mrow><mml:msub><mml:mrow><mml:mo>&#x2016;</mml:mo><mml:mo>&#x22C5;</mml:mo><mml:mo>&#x2016;</mml:mo></mml:mrow><mml:mrow><mml:mi>F</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula> denotes the Frobenius norm. Muscle-specific VAF was computed analogously for each sEMG channel by comparing the original and reconstructed trajectories of each muscle. For descriptive assessment, the minimum number of synergies satisfying <inline-formula><mml:math id="mm11"><mml:semantics><mml:mrow><mml:mrow><mml:msub><mml:mrow><mml:mi mathvariant="normal">V</mml:mi><mml:mi mathvariant="normal">A</mml:mi><mml:mi mathvariant="normal">F</mml:mi></mml:mrow><mml:mrow><mml:mi mathvariant="normal">t</mml:mi><mml:mi mathvariant="normal">o</mml:mi><mml:mi mathvariant="normal">t</mml:mi><mml:mi mathvariant="normal">a</mml:mi><mml:mi mathvariant="normal">l</mml:mi></mml:mrow></mml:msub><mml:mo>&#x2265;</mml:mo><mml:mn>0.9</mml:mn></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula> [<xref ref-type="bibr" rid="B32-bioengineering-13-01112">32</xref>,<xref ref-type="bibr" rid="B33-bioengineering-13-01112">33</xref>] and muscle-specific <inline-formula><mml:math id="mm12"><mml:semantics><mml:mrow><mml:mrow><mml:msub><mml:mrow><mml:mi mathvariant="normal">V</mml:mi><mml:mi mathvariant="normal">A</mml:mi><mml:mi mathvariant="normal">F</mml:mi></mml:mrow><mml:mrow><mml:mi>m</mml:mi></mml:mrow></mml:msub><mml:mo>&#x2265;</mml:mo><mml:mn>0.75</mml:mn></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula> [<xref ref-type="bibr" rid="B34-bioengineering-13-01112">34</xref>,<xref ref-type="bibr" rid="B35-bioengineering-13-01112">35</xref>] was identified for each participant and task.</p>
+      </sec>
+      <sec id="sec2dot4-bioengineering-13-01112">
+        <title>2.4. Muscle Synergy Alignment and Cross-Task Similarity Analysis</title>
+        <p>For each participant and task, all available movement cycles were concatenated along the temporal dimension without cycle averaging, and NMF was performed separately. For subsequent synergy alignment, cross-task similarity analysis, and visualization, each row of the resulting muscle-weighting matrix W, representing one synergy across the 12 recorded muscles, was normalized to unit <inline-formula><mml:math id="mm13"><mml:semantics><mml:mrow><mml:mrow><mml:msub><mml:mrow><mml:mi>L</mml:mi></mml:mrow><mml:mrow><mml:mn>2</mml:mn></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula> norm. The corresponding activation coefficients <inline-formula><mml:math id="mm14"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> were not used in these analyses and were therefore not rescaled. VAF was calculated from the original unnormalized NMF factors.</p>
+        <p>For each task, an initial task-level template containing <inline-formula><mml:math id="mm15"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> synergies was obtained by applying NMF to the temporally concatenated sEMG data from all available participants. Each participant&#x2019;s normalized synergy vectors were matched to the current template using pairwise cosine similarity and the Hungarian assignment algorithm [<xref ref-type="bibr" rid="B36-bioengineering-13-01112">36</xref>,<xref ref-type="bibr" rid="B37-bioengineering-13-01112">37</xref>], with the assignment selected to maximize the total similarity across the <italic>K</italic> matched pairs. The aligned participant-level synergy vectors were then averaged elementwise, and each mean vector was normalized to unit <inline-formula><mml:math id="mm16"><mml:semantics><mml:mrow><mml:msub><mml:mi>L</mml:mi><mml:mn>2</mml:mn></mml:msub></mml:mrow></mml:semantics></mml:math></inline-formula> norm to update the template. This matching, averaging, and template-updating procedure was repeated six times. The final template was defined as the task-average synergy matrix. When reporting relative muscle contributions, each synergy vector was additionally normalized to unit <inline-formula><mml:math id="mm17"><mml:semantics><mml:mrow><mml:msub><mml:mi>L</mml:mi><mml:mn>1</mml:mn></mml:msub></mml:mrow></mml:semantics></mml:math></inline-formula> norm so that its 12 muscle weights summed to one.</p>
+        <p>Cross-task similarity was calculated separately at the participant level rather than from the task-average matrices. For each pair of tasks, the corresponding task-specific muscle-weighting matrices from every participant who completed both tasks were normalized row-wise and matched using the cosine-similarity-based Hungarian assignment procedure. The mean cosine similarity across the <italic>K</italic> matched synergy pairs was retained as that participant&#x2019;s cross-task similarity score.</p>
+      </sec>
+      <sec id="sec2dot5-bioengineering-13-01112">
+        <title>2.5. Prediction Models</title>
+        <p>To evaluate whether muscle synergy activations provide a compact and effective neuromuscular representation for lower-limb kinematic reconstruction, conventional machine-learning models and sequence-based deep-learning models were used to reconstruct hip, knee, and ankle joint-angle trajectories across multiple locomotor tasks. A separate regressor was trained for each task; data were not pooled across tasks, and no model parameters were shared between task-specific models.</p>
+        <p>The conventional machine learning models comprised ridge regression, partial least-squares regression, k-nearest-neighbor regression, and extremely randomized trees (ExtraTrees). Ridge regression provided a linear baseline with <inline-formula><mml:math id="mm18"><mml:semantics><mml:mrow><mml:msub><mml:mi>L</mml:mi><mml:mn>2</mml:mn></mml:msub></mml:mrow></mml:semantics></mml:math></inline-formula> regularization [<xref ref-type="bibr" rid="B38-bioengineering-13-01112">38</xref>], whereas partial least-squares regression modeled the relationships between high-dimensional predictors and multi-output joint trajectories through supervised latent components [<xref ref-type="bibr" rid="B39-bioengineering-13-01112">39</xref>]. K-nearest-neighbor regression served as a non-parametric instance-based baseline [<xref ref-type="bibr" rid="B40-bioengineering-13-01112">40</xref>]. ExtraTrees provided a nonlinear ensemble baseline for modeling complex relationships between inputs and outputs [<xref ref-type="bibr" rid="B41-bioengineering-13-01112">41</xref>]. For these models, each input representation was vectorized over the full movement cycle, and the hip, knee, and ankle trajectories were predicted as a single flattened multi-output vector.</p>
+        <p>The sequence-based deep learning models comprised a temporal convolutional network (TCN) and a convolutional long short-term memory network (CNN-LSTM). The TCN used temporal convolutions to capture sequential dependencies across the movement cycle [<xref ref-type="bibr" rid="B42-bioengineering-13-01112">42</xref>], whereas the CNN&#x2013;LSTM combined convolutional feature extraction with recurrent modeling of longer-range temporal dependencies [<xref ref-type="bibr" rid="B43-bioengineering-13-01112">43</xref>]. These models were included to test whether preserving the temporal organization of the input trajectories during training improved whole-cycle reconstruction. In contrast to the conventional regressors, the deep learning models received each input representation as a time-series sequence over the normalized movement cycle and predicted the corresponding multi-joint angle trajectories. Detailed prespecified configurations and training parameters for all prediction models are provided in <xref ref-type="app" rid="app1-bioengineering-13-01112">Supplementary Table S1</xref>.</p>
+        <p>Within each outer fold, the 96 outer-training participants were further divided into 81 inner-training and 15 validation participants using a participant-wise GroupShuffleSplit with a configured validation fraction of 0.15. Random states of 43&#x2013;47 were used for outer folds 1&#x2013;5, respectively. The same inner split was used across tasks, input representations, and deep-learning architectures. The validation participants were used exclusively for early stopping and model-state selection.</p>
+        <p>After descriptive inspection of the outer-cross-validation performance of the six prespecified model families, ExtraTrees was selected post hoc for detailed representation comparisons and control analyses. These ExtraTrees-specific analyses were therefore treated as exploratory rather than confirmatory.</p>
+      </sec>
+      <sec id="sec2dot6-bioengineering-13-01112">
+        <title>2.6. Shared-Dictionary Estimation and Cross-Validation</title>
+        <p>All prediction experiments were evaluated using participant-wise five-fold cross-validation. The outer folds were generated by applying GroupKFold with five splits, without shuffling, to samples ordered by participant identifier; therefore, no random seed was used for the outer split. Each fold contained 96 outer-training and 24 outer-test participants, and all cycles from each participant remained in the same partition. To obtain a unified muscle-synergy representation for joint-angle prediction across the five observed locomotor tasks and to assess generalization to unseen participants within each task, a fold-specific shared synergy dictionary, <inline-formula><mml:math id="mm19"><mml:semantics><mml:mrow><mml:mrow><mml:msub><mml:mi>W</mml:mi><mml:mrow><mml:mi mathvariant="normal">g</mml:mi><mml:mi mathvariant="normal">r</mml:mi><mml:mi mathvariant="normal">o</mml:mi><mml:mi mathvariant="normal">u</mml:mi><mml:mi mathvariant="normal">p</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula>, was constructed using only the training participants. All complete sEMG cycles from the five locomotor tasks were concatenated across training participants along the sample dimension without cycle averaging. Because no equalization or resampling was applied, participants and tasks contributed to shared-dictionary estimation in proportion to the number of available movement cycles they contributed. Each cycle contributed 101 temporal observations to the concatenated sEMG matrix. NMF was then applied to the concatenated matrix to estimate <inline-formula><mml:math id="mm20"><mml:semantics><mml:mrow><mml:mrow><mml:msub><mml:mrow><mml:mi>W</mml:mi></mml:mrow><mml:mrow><mml:mi mathvariant="normal">g</mml:mi><mml:mi mathvariant="normal">r</mml:mi><mml:mi mathvariant="normal">o</mml:mi><mml:mi mathvariant="normal">u</mml:mi><mml:mi mathvariant="normal">p</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula>.</p>
+        <p>For prediction, the fold-specific shared dictionary <inline-formula><mml:math id="mm21"><mml:semantics><mml:mrow><mml:mrow><mml:msub><mml:mrow><mml:mi>W</mml:mi></mml:mrow><mml:mrow><mml:mi mathvariant="normal">g</mml:mi><mml:mi mathvariant="normal">r</mml:mi><mml:mi mathvariant="normal">o</mml:mi><mml:mi mathvariant="normal">u</mml:mi><mml:mi mathvariant="normal">p</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula> was retained at the original scale returned by NMF and held fixed. Each complete sEMG cycle from the training and held-out participants was projected separately onto this dictionary using the coordinate-descent transform implemented in scikit-learn&#x2019;s NMF model. During this projection, only the nonnegative activation coefficients <inline-formula><mml:math id="mm22"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> were estimated, whereas <inline-formula><mml:math id="mm23"><mml:semantics><mml:mrow><mml:mrow><mml:msub><mml:mrow><mml:mi>W</mml:mi></mml:mrow><mml:mrow><mml:mi mathvariant="normal">g</mml:mi><mml:mi mathvariant="normal">r</mml:mi><mml:mi mathvariant="normal">o</mml:mi><mml:mi mathvariant="normal">u</mml:mi><mml:mi mathvariant="normal">p</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula> remained unchanged. No post hoc rescaling of <italic>H</italic> was applied. The resulting <inline-formula><mml:math id="mm24"><mml:semantics><mml:mrow><mml:mrow><mml:mn>101</mml:mn><mml:mo>&#xD7;</mml:mo><mml:mi>K</mml:mi></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula> activation matrix was specific to each participant, task, and movement cycle. During model fitting, each complete movement cycle was treated as one input&#x2013;output sample. For conventional machine-learning models, the activation trajectories of all synergies over the normalized movement cycle were flattened into a single feature vector. For deep-learning models, the temporal sequence was retained, with synergy activations arranged as input channels over 101 normalized time points.</p>
+        <p>The held-out participants&#x2019; sEMG data were used only to calculate <inline-formula><mml:math id="mm25"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> from the fixed dictionary and generate predictions; they did not contribute to the estimation or updating of <inline-formula><mml:math id="mm26"><mml:semantics><mml:mrow><mml:mrow><mml:msub><mml:mrow><mml:mi>W</mml:mi></mml:mrow><mml:mrow><mml:mi mathvariant="normal">g</mml:mi><mml:mi mathvariant="normal">r</mml:mi><mml:mi mathvariant="normal">o</mml:mi><mml:mi mathvariant="normal">u</mml:mi><mml:mi mathvariant="normal">p</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula> or the prediction-model parameters. Their joint-angle data were used only for final performance evaluation. Thus, dictionary estimation and model fitting were participant-disjoint, providing an assessment of generalization to unseen participants within each of the five observed locomotor tasks.</p>
+        <p>Model performance was quantified using root mean squared error (RMSE), the coefficient of determination (<inline-formula><mml:math id="mm27"><mml:semantics><mml:mrow><mml:mrow><mml:msup><mml:mrow><mml:mi>R</mml:mi></mml:mrow><mml:mrow><mml:mn>2</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula>), and Pearson correlation coefficient (r). Metrics were computed separately for each movement cycle and each predicted joint-angle trajectory across the normalized movement cycle. Cycle-level metrics were then averaged within each subject. Final performance was reported as the mean &#xB1; standard deviation across test subjects, thereby preventing participants with more movement cycles from disproportionately influencing the reported results.</p>
+      </sec>
+      <sec id="sec2dot7-bioengineering-13-01112">
+        <title>2.7. Control Analyses</title>
+        <p>Several exploratory control analyses were conducted to evaluate whether the reconstruction results reflected muscle-synergy information rather than dimensionality reduction, movement-phase regularity, or the selected number of synergies. To ensure comparability, all prediction-based controls used the same task-specific model family and parameter configuration, together with identical fixed participant-wise five-fold cross-validation assignments. All data-dependent preprocessing transformations were estimated exclusively from the training participants within each outer fold and subsequently applied unchanged to the held-out participants.</p>
+        <p>First, a phase-only baseline was constructed to quantify the kinematic information available from the normalized movement phase without sEMG input. For each outer fold, task, and joint, trajectories were first averaged across cycles within each training participant. The 96 participant-specific mean trajectories were then averaged with equal participant weights to obtain the fold-specific 101-point baseline trajectory.</p>
+        <p>Second, a temporal circular-shift control was used to disrupt the phase correspondence between sEMG and joint kinematics while preserving the amplitude distribution, temporal structure, and intermuscular relationships of the sEMG signals. Each complete sEMG cycle was circularly shifted by an independently sampled integer offset of 20&#x2013;81 samples, with the same offset applied to all 12 channels within that cycle. The analysis was repeated 10 times using deterministic task- and repeat-specific random seeds generated from the base seed 20260824. Activation coefficients were recalculated from the shifted sEMG using the fold-specific shared dictionary, and the task-specific regressors were retrained and evaluated using the shifted training and test inputs.</p>
+        <p>Third, four-component principal component analysis PCA-4 was used as a dimensionally matched linear control. Within each outer fold, a StandardScaler was fitted exclusively to the pooled sEMG observations from the five locomotor tasks of the training participants. PCA-4 was then fitted to the standardized training data. The fitted scaler and PCA transformation were applied unchanged to the training and held-out participants. The resulting PCA scores were supplied to the same task-specific regressors used for the four-dimensional synergy activation representation.</p>
+        <p>Fourth, a strict muscle-label permutation analysis was performed to examine whether the correspondence between muscle identity and the columns of the shared synergy dictionary contributed to reconstruction performance. For each outer fold, 200 randomly generated nonidentity permutations of the 12 muscle columns were evaluated. Within each permutation, the same column order was applied to all rows of the fold-specific shared dictionary, preserving its dimensionality, non-negativity, row norms, and distribution of synergy weights while disrupting their association with muscle labels. For each permuted dictionary, activation coefficients were re-estimated for both training and held-out participants, and the task-specific regressors were retrained before evaluation.</p>
+        <p>Finally, sensitivity to synergy number was examined by independently repeating the NMF decomposition, fold-specific shared-dictionary estimation, activation projection, and prediction procedures for <inline-formula><mml:math id="mm28"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 3, 4, 5, and 6. Within-participant cross-task synergy similarity was also recalculated at each <inline-formula><mml:math id="mm29"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula>, with synergies matched between task pairs using cosine similarity and the Hungarian algorithm.</p>
+      </sec>
+      <sec id="sec2dot8-bioengineering-13-01112">
+        <title>2.8. Statistical Analysis</title>
+        <p>The participant was the statistical unit. For all non-permutation comparisons, mean paired differences and unadjusted pointwise 95% confidence intervals were estimated using 10,000 participant-level percentile bootstrap resamples. Cohen&#x2019;s <inline-formula><mml:math id="mm30"><mml:semantics><mml:mrow><mml:mrow><mml:msub><mml:mrow><mml:mi>d</mml:mi></mml:mrow><mml:mrow><mml:mi>z</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula> was calculated as the mean paired difference divided by the sample standard deviation of the paired differences. For comparisons evaluated using the Wilcoxon signed-rank test, the test provided rank-based inference on whether the paired differences were centered at zero, whereas the mean paired differences, bootstrap confidence intervals, and Cohen&#x2019;s <inline-formula><mml:math id="mm31"><mml:semantics><mml:mrow><mml:mrow><mml:msub><mml:mrow><mml:mi>d</mml:mi></mml:mrow><mml:mrow><mml:mi>z</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula> values were reported as complementary estimation statistics describing the magnitude and uncertainty of the mean differences.</p>
+        <p>Raw sEMG and <inline-formula><mml:math id="mm32"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> were compared across the 15 task&#x2013;joint combinations using two-sided Wilcoxon signed-rank tests. Differences were defined as raw-sEMG RMSE minus <inline-formula><mml:math id="mm33"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> RMSE, such that positive values favored <inline-formula><mml:math id="mm34"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula>. <italic>p</italic>-values were Holm-adjusted across the 15 comparisons.</p>
+        <p>For the mean-trajectory and temporal circular-shift controls, the normality of the paired differences was assessed using the Shapiro&#x2013;Wilk test. Two-sided paired <italic>t</italic>-tests were used when normality was not rejected (<inline-formula><mml:math id="mm35"><mml:semantics><mml:mrow><mml:mrow><mml:mi>p</mml:mi><mml:mo>&#x2265;</mml:mo><mml:mn>0.05</mml:mn></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula>); otherwise, two-sided Wilcoxon signed-rank tests were applied. RMSE reductions were defined as the phase-only baseline RMSE minus the model RMSE for the mean-trajectory control and as the circularly shifted RMSE minus the temporally aligned RMSE for the temporal control. Positive values therefore indicated lower errors for the original temporally aligned model. Within each control analysis, Holm correction was applied across 40 comparisons comprising five tasks, four targets (hip, knee, ankle, and their mean), and two input representations.</p>
+        <p>PCA-4 and <inline-formula><mml:math id="mm36"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> were compared across the 15 task&#x2013;joint combinations using two-sided Wilcoxon signed-rank tests. Paired differences were defined as PCA-4 RMSE minus <inline-formula><mml:math id="mm37"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> RMSE, such that positive values indicated lower errors for <inline-formula><mml:math id="mm38"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula>, whereas negative values indicated lower errors for PCA-4. Mean paired differences, participant-level bootstrap 95% confidence intervals, and Cohen&#x2019;s <inline-formula><mml:math id="mm39"><mml:semantics><mml:mrow><mml:mrow><mml:msub><mml:mrow><mml:mi>d</mml:mi></mml:mrow><mml:mrow><mml:mi>z</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula> were reported as complementary estimation statistics. <italic>p</italic>-values were adjusted across the 15 comparisons using the Holm procedure.</p>
+        <p>For the strict muscle-label permutation analysis, held-out participant-level RMSEs were pooled across the five nonoverlapping outer test folds, with each participant contributing once. The corresponding fold-specific results for each permutation index were combined to form one complete permutation replicate. Task-level statistics were averaged across the hip, knee, and ankle, whereas joint-specific statistics were calculated separately. One-sided empirical <italic>p</italic>-values were determined from the proportion of permutations, yielding an RMSE no greater than that obtained with the original muscle-label organization, with 1 added to both the numerator and denominator. Holm correction was applied separately across the 5 task-level and 15 task&#x2013;joint comparisons. The outer folds were treated as test partitions rather than independent replicates.</p>
+        <p>Statistical significance was set at Holm-adjusted <italic>p</italic> &lt; 0.05. Analyses were conducted in Python 3.12.13 using scikit-learn 1.9.0 and PyTorch 2.2.2.</p>
+      </sec>
+    </sec>
+    <sec id="sec3-bioengineering-13-01112" sec-type="results">
+      <title>3. Results</title>
+      <sec id="sec3dot1-bioengineering-13-01112">
+        <title>3.1. Selection of the Number of Muscle Synergies</title>
+        <p>Participant- and task-specific NMF decompositions were performed for <inline-formula><mml:math id="mm40"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 1&#x2013;8 to determine the number of muscle synergies required to reconstruct the sEMG signals. As shown in <xref ref-type="fig" rid="bioengineering-13-01112-f001">Figure 1</xref>a, the mean total VAF increased monotonically with <inline-formula><mml:math id="mm41"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> across all seven tasks. The largest improvements occurred between one and four synergies, after which the curves gradually approached a plateau. From <inline-formula><mml:math id="mm42"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 3 onward, the mean total VAF exceeded 0.90 for all tasks. For each participant and task, we then identified the minimum <inline-formula><mml:math id="mm43"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> at which the total VAF was at least 0.90 and the muscle-specific VAF was at least 0.75 for every recorded muscle (<xref ref-type="fig" rid="bioengineering-13-01112-f001">Figure 1</xref>b). For most tasks, the median required <inline-formula><mml:math id="mm44"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> ranged from three to four, although some participant&#x2013;task decompositions required more than four synergies to satisfy both criteria.</p>
+        <p>At <inline-formula><mml:math id="mm45"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 4, all participants with available data satisfied the total VAF threshold in every task. The percentages for whom all 12 muscles also satisfied the muscle-specific VAF threshold were 83.3% for level walking, 62.5% for stair ascent, 55.0% for stair descent, 67.5% for slope ascent, 66.7% for slope descent, 88.0% for sit-to-stand, and 81.7% for stand-to-sit. Because the total VAF criterion was satisfied in all cases, these percentages also represent the proportions satisfying both criteria.</p>
+        <p>Considering the plateau in mean total VAF, the median participant-level requirements, and the need for a common dimensionality for comparisons across participants and tasks, <inline-formula><mml:math id="mm46"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 4 was adopted as the primary representation. This choice provided adequate overall sEMG reconstruction for all participants, although it did not satisfy the muscle-specific VAF criterion for every participant and task. Among the 6584 participant&#x2013;task VAF decompositions performed for <inline-formula><mml:math id="mm47"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 1&#x2013;8, 841 reached the 30,000-iteration limit and generated a convergence warning. Of these, 819 occurred at <inline-formula><mml:math id="mm48"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 1, whereas only 22 occurred across <inline-formula><mml:math id="mm49"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 3&#x2013;8, including 6 of 823 decompositions at <inline-formula><mml:math id="mm50"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 4. All retained factor matrices were finite and nonnegative.</p>
+      </sec>
+      <sec id="sec3dot2-bioengineering-13-01112">
+        <title>3.2. Task-Specific Muscle Synergy Structures and Cross-Task Similarity</title>
+        <p>At <inline-formula><mml:math id="mm51"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 4, all seven task-template decompositions converged. Participant-specific muscle synergies were extracted separately for each participant and task. After within-task alignment using cosine similarity and the Hungarian assignment algorithm, the aligned muscle-weighting vectors were averaged to obtain task-average synergy structures. For consistent presentation, the task-average synergies were reordered by matching them to the level walking reference (<xref ref-type="fig" rid="bioengineering-13-01112-f002">Figure 2</xref>).</p>
+        <p>The five locomotor tasks exhibited broadly similar synergy structures. Matched S1 was dominated by the plantar-flexor muscles, with additional contributions from the hamstrings in some tasks. Matched S2 was characterized by dominant contributions from the quadriceps muscles, particularly VL, RF, and VM, with variable contributions from the hamstrings across tasks. Matched S3 was mainly associated with the distal lower-leg muscles, particularly PL and PB, whereas matched S4 consistently exhibited the largest muscle weighting for TA across tasks. In contrast, sit-to-stand and stand-to-sit exhibited more task-specific weighting patterns. The quadriceps made prominent contributions to matched S2 and S3, although the relative weighting patterns differed between the two transitional tasks. Matched S1 showed more distributed contributions across thigh and lower-leg muscles, while the TA dominant structure of matched S4 was preserved.</p>
+        <p>Within-participant cross-task comparisons revealed a task-dependent pattern in muscle synergy similarity (<xref ref-type="fig" rid="bioengineering-13-01112-f003">Figure 3</xref>). For each participant and task pair, the four task-specific synergy vectors were matched one-to-one using the Hungarian algorithm, and the mean cosine similarity across the four matched synergies was used as the participant-level estimate. Across the 21 task pairs, the pair-specific mean similarities ranged from 0.621 to 0.907. For the 10 comparisons among the five locomotor tasks, all of which included 120 participants, mean similarities ranged from 0.775 to 0.907. The highest similarity was observed between stair ascent and slope ascent (mean &#xB1; SD: 0.907 &#xB1; 0.080; median [IQR]: 0.940 [0.845&#x2013;0.972]; bootstrap 95% CI of the mean: 0.892&#x2013;0.921), followed by level walking versus slope ascent (0.866 &#xB1; 0.086; 95% CI: 0.851&#x2013;0.881) and level walking versus stair ascent (0.857 &#xB1; 0.090; 95% CI: 0.842&#x2013;0.873). Comparisons between locomotor and transitional tasks generally showed lower and more variable participant-level similarities, with the lowest mean observed for stair descent versus sit-to-stand (0.621 &#xB1; 0.091). The sit-to-stand versus stand-to-sit comparison showed greater similarity than the locomotor&#x2013;transition comparisons, although substantial inter-participant variability remained. Task pairs involving transitional movements included 107&#x2013;115 participants because only participants with valid synergy estimates for both tasks were retained. Overall, the participant-level distributions indicate relatively greater similarity among locomotor tasks than between locomotor and transitional movements, while also demonstrating appreciable inter-participant variability in cross-task synergy structure.</p>
+      </sec>
+      <sec id="sec3dot3-bioengineering-13-01112">
+        <title>3.3. Kinematic Reconstruction Using Shared Locomotor Synergy Activation</title>
+        <p>Six prediction models were evaluated using raw sEMG, shared-synergy activation <inline-formula><mml:math id="mm52"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula>, and their concatenation. Separate task-specific regressors were trained using identical participant-wise cross-validation partitions for all input representations.</p>
+        <p>As shown in <xref ref-type="fig" rid="bioengineering-13-01112-f004">Figure 4</xref>, reconstruction performance varied across joints, tasks, and model families. ExtraTrees achieved the lowest RMSE in 13 of the 15 task&#x2013;joint combinations. Based on this descriptive comparison, ExtraTrees was retained for exploratory participant-level comparisons of the input representations and subsequent control analyses. Results for all six model families and three input representations are presented in <xref ref-type="fig" rid="bioengineering-13-01112-f004">Figure 4</xref>. After averaging across the three joints, <inline-formula><mml:math id="mm53"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> yielded a numerically lower RMSE than raw sEMG in 24 of the 30 task&#x2013;model combinations. When further averaged across tasks, its RMSE was lower for five of the six model families and nearly identical for ExtraTrees. Concatenating raw sEMG with <inline-formula><mml:math id="mm54"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> did not provide a consistent additional improvement. The corresponding joint-specific Pearson correlation coefficients are presented in <xref ref-type="app" rid="app1-bioengineering-13-01112">Supplementary Figure S1</xref>.</p>
+        <p>In the exploratory ExtraTrees analysis, no statistically significant RMSE difference between raw sEMG and <italic>H</italic> was detected in 14 of the 15 task&#x2013;joint combinations after Holm correction. The only significant difference occurred for the ankle during slope ascent, where <inline-formula><mml:math id="mm55"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> yielded a lower RMSE. The raw-sEMG minus <inline-formula><mml:math id="mm56"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> difference was 0.139&#xB0; (unadjusted bootstrap 95% CI: 0.060&#x2013;0.222&#xB0;; Cohen&#x2019;s <inline-formula><mml:math id="mm57"><mml:semantics><mml:mrow><mml:mrow><mml:msub><mml:mrow><mml:mi>d</mml:mi></mml:mrow><mml:mrow><mml:mi>z</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula> = 0.309; Holm-adjusted <italic>p</italic> = 0.028). Across all 15 combinations, mean paired differences ranged from &#x2212;0.182&#xB0; to 0.164&#xB0;, and the absolute Cohen&#x2019;s <inline-formula><mml:math id="mm58"><mml:semantics><mml:mrow><mml:mrow><mml:msub><mml:mrow><mml:mi>d</mml:mi></mml:mrow><mml:mrow><mml:mi>z</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula> values ranged from 0.022 to 0.309 (<xref ref-type="app" rid="app1-bioengineering-13-01112">Supplementary Table S2</xref>). Thus, the observed differences were generally small and varied across tasks and joints, although formal equivalence was not established.</p>
+        <p>Within the offline whole-cycle ExtraTrees framework, <inline-formula><mml:math id="mm59"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> reduced the dimensionality of the representation supplied to the regressor from <inline-formula><mml:math id="mm60"><mml:semantics><mml:mrow><mml:mrow><mml:mn>101</mml:mn><mml:mo>&#xD7;</mml:mo><mml:mn>12</mml:mn><mml:mo>=</mml:mo><mml:mn>1212</mml:mn></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula> to <inline-formula><mml:math id="mm61"><mml:semantics><mml:mrow><mml:mrow><mml:mn>101</mml:mn><mml:mo>&#xD7;</mml:mo><mml:mn>4</mml:mn><mml:mo>=</mml:mo><mml:mn>404</mml:mn></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula> features per movement cycle, corresponding to a 66.7% reduction. This reduction concerned model-input dimensionality rather than the number of recorded signals, because all 12 sEMG channels remained necessary to calculate the four activation coefficients and an additional fixed-dictionary projection step was required.</p>
+      </sec>
+      <sec id="sec3dot4-bioengineering-13-01112">
+        <title>3.4. Sensitivity to the Number of Muscle Synergies</title>
+        <p>Sensitivity analyses across <inline-formula><mml:math id="mm62"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 3&#x2013;6 were conducted to assess the robustness of the cross-task similarity and kinematic reconstruction findings to the selected number of synergies. Participant- and task-specific NMF decompositions were repeated independently for each value of <inline-formula><mml:math id="mm63"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula>. In the main <inline-formula><mml:math id="mm64"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 4 similarity analysis, 40 of 823 participant&#x2013;task decompositions reached the 10,000-iteration limit and generated a convergence warning. In the independent <inline-formula><mml:math id="mm65"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 3&#x2013;6 sensitivity analysis, the corresponding numbers were 11, 37, 72, and 75 of 823 at <inline-formula><mml:math id="mm66"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 3, 4, 5, and 6, respectively. These decompositions were retained and flagged, and the similarity results were computed using the resulting factors.</p>
+        <p>The cross-task similarity pattern remained stable across the examined values of <inline-formula><mml:math id="mm67"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> (<xref ref-type="fig" rid="bioengineering-13-01112-f005">Figure 5</xref>). Across the 10 pairs formed by the five locomotor tasks, the mean within-participant matched cosine similarities were 0.810, 0.824, 0.824, and 0.825 for <inline-formula><mml:math id="mm68"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 3, 4, 5, and 6, respectively. The corresponding ranges across task pairs were 0.748&#x2013;0.922, 0.775&#x2013;0.907, 0.795&#x2013;0.899, and 0.794&#x2013;0.883. Across all values of <inline-formula><mml:math id="mm69"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula>, similarities among the locomotor tasks remained relatively high, similarities between locomotor and transitional tasks remained lower, and sit-to-stand and stand-to-sit remained relatively similar to each other.</p>
+        <p>In the exploratory ExtraTrees sensitivity analysis, reconstruction performance was broadly stable across <inline-formula><mml:math id="mm70"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 3&#x2013;6 (<xref ref-type="fig" rid="bioengineering-13-01112-f006">Figure 6</xref>). All 20 fold-specific shared-dictionary decompositions across <inline-formula><mml:math id="mm71"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 3&#x2013;6 converged. All 25 fixed-dictionary projections used in the <inline-formula><mml:math id="mm72"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 4 prediction analysis also converged. The mean RMSEs averaged across the 15 task&#x2013;joint combinations were 5.982&#xB0;, 5.947&#xB0;, 5.897&#xB0;, and 5.889&#xB0; for <inline-formula><mml:math id="mm73"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 3, 4, 5, and 6, respectively. Relative to <inline-formula><mml:math id="mm74"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 4, the mean RMSE changed by +0.035&#xB0; at <inline-formula><mml:math id="mm75"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 3, &#x2212;0.050&#xB0; at <inline-formula><mml:math id="mm76"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 5, and &#x2212;0.058&#xB0; at <inline-formula><mml:math id="mm77"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 6. Across individual task&#x2013;joint combinations, the range between the highest and lowest RMSEs over <inline-formula><mml:math id="mm78"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 3&#x2013;6 was 0.018&#x2013;0.264&#xB0;. Although <inline-formula><mml:math id="mm79"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 5 and <inline-formula><mml:math id="mm80"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 6 yielded slightly lower RMSEs on average, the magnitude of these changes was small.</p>
+        <p>Overall, the cross-task similarity structure and kinematic reconstruction performance were broadly stable across <inline-formula><mml:math id="mm81"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 3&#x2013;6. These findings indicate that the main results were not specific to <inline-formula><mml:math id="mm82"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 4, while also showing a modest trade-off between representational compactness and prediction accuracy at larger values of <inline-formula><mml:math id="mm83"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula>.</p>
+      </sec>
+      <sec id="sec3dot5-bioengineering-13-01112">
+        <title>3.5. Control Analyses of Input Representation and Temporal Information</title>
+        <p>Based on its descriptive performance across the six prespecified model families, ExtraTrees was used for exploratory follow-up analyses. These analyses evaluated whether reconstruction performance was associated with dimensionality reduction, muscle-label organization, task- and phase-dependent regularity, or temporal alignment.</p>
+        <sec id="sec3dot5dot1-bioengineering-13-01112">
+          <title>3.5.1. Four-Dimensional PCA Control</title>
+          <p>PCA-4 yielded task-level mean RMSEs of 5.55&#x2013;6.30&#xB0;, compared with 5.60&#x2013;6.29&#xB0; for the shared-synergy activation coefficients <inline-formula><mml:math id="mm84"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula>. The corresponding task-level <inline-formula><mml:math id="mm85"><mml:semantics><mml:mrow><mml:mrow><mml:msup><mml:mrow><mml:mi>R</mml:mi></mml:mrow><mml:mrow><mml:mn>2</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula> values were 0.583&#x2013;0.829 for PCA-4 and 0.568&#x2013;0.829 for <inline-formula><mml:math id="mm86"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula>, while Pearson&#x2019;s r values were 0.946&#x2013;0.971 and 0.946&#x2013;0.971, respectively. Across the 15 task&#x2013;joint combinations, paired differences defined as PCA-4 RMSE minus <inline-formula><mml:math id="mm87"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> RMSE ranged from &#x2212;0.256&#xB0; to 0.114&#xB0;. Seven differences numerically favored the shared-synergy representation, whereas eight favored PCA-4. The absolute Cohen&#x2019;s <inline-formula><mml:math id="mm88"><mml:semantics><mml:mrow><mml:mrow><mml:msub><mml:mrow><mml:mi>d</mml:mi></mml:mrow><mml:mrow><mml:mi>z</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula> values ranged from &lt;0.001 to 0.219, and pointwise bootstrap 95% confidence intervals included zero in 12 of the 15 comparisons. Although three pointwise confidence intervals excluded zero, none of the corresponding comparisons remained statistically significant after Holm correction across the 15 task&#x2013;joint combinations (adjusted <italic>p</italic> = 0.061&#x2013;1.000, <xref ref-type="app" rid="app1-bioengineering-13-01112">Supplementary Table S3</xref>). Thus, no statistically detectable RMSE advantage specific to <inline-formula><mml:math id="mm89"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> was identified. Nevertheless, <inline-formula><mml:math id="mm90"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> retained a nonnegative muscle-synergy structure and provided components that were more directly interpretable in terms of coordinated muscle recruitment than the variance-based PCA features.</p>
+        </sec>
+        <sec id="sec3dot5dot2-bioengineering-13-01112">
+          <title>3.5.2. Muscle-Label Permutation Control</title>
+          <p>To determine whether reconstruction performance depended on the original correspondence between muscle labels and synergy weights, a strict muscle-label permutation control was performed using 200 nonidentity permutations within each outer fold. The original dictionary yielded a lower three-joint mean RMSE than the permutation distribution for stair ascent (5.787&#xB0; versus 5.907 &#xB1; 0.041&#xB0;; Holm-adjusted empirical <italic>p</italic> = 0.0249) and slope ascent (5.771&#xB0; versus 5.909 &#xB1; 0.037&#xB0;; Holm-adjusted empirical <italic>p</italic> = 0.0249). No statistically significant advantage was detected for level walking, stair descent, or slope descent. Complete task-level results are provided in <xref ref-type="app" rid="app1-bioengineering-13-01112">Supplementary Table S4</xref>. At the joint-specific level, none of the 15 comparisons remained significant after Holm correction (minimum adjusted <italic>p</italic> = 0.0746). These results provide evidence that the original muscle-label organization contributed to reconstruction performance in selected ascent tasks, but not consistently across all locomotor conditions.</p>
+        </sec>
+        <sec id="sec3dot5dot3-bioengineering-13-01112">
+          <title>3.5.3. Phase-Only Mean-Trajectory Control</title>
+          <p>To determine whether raw sEMG and <inline-formula><mml:math id="mm91"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> improved reconstruction beyond task- and phase-dependent trajectory regularity, their ExtraTrees predictions were compared with fold-specific mean joint-angle trajectories calculated exclusively from the outer-training participants. For the three-joint mean RMSE, the reductions relative to the phase-only baseline ranged from 0.585&#xB0; to 1.126&#xB0; (8.5&#x2013;16.3%) across the four stair and slope tasks and were statistically significant for both input representations after Holm correction (all adjusted <italic>p</italic> &lt; 0.001). During level walking, the reductions were smaller and nonsignificant for both raw sEMG (0.150&#xB0;, 95% CI: &#x2212;0.057&#xB0; to 0.348&#xB0;; adjusted <italic>p</italic> = 0.901) and <inline-formula><mml:math id="mm92"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> (0.062&#xB0;, 95% CI: &#x2212;0.181&#xB0; to 0.293&#xB0;; adjusted <italic>p</italic> = 0.988). Complete task- and joint-specific results are provided in <xref ref-type="app" rid="app1-bioengineering-13-01112">Supplementary Table S5</xref>.</p>
+        </sec>
+        <sec id="sec3dot5dot4-bioengineering-13-01112">
+          <title>3.5.4. Temporal Circular-Shift Control</title>
+          <p>To determine whether reconstruction performance depended on temporal correspondence between the sEMG-derived inputs and joint-angle trajectories, ExtraTrees models using temporally aligned inputs were compared with models trained and evaluated using circularly shifted inputs. For the three-joint mean RMSE, the aligned inputs reduced error by 0.328&#x2013;0.828&#xB0; (5.0&#x2013;12.5%) across the four stair and slope tasks, with all differences remaining statistically significant after Holm correction (all adjusted <italic>p</italic> &lt; 0.001). During level walking, the aligned raw sEMG reduced the RMSE by 0.110&#xB0; (95% CI: 0.016&#xB0; to 0.203&#xB0;; adjusted <italic>p</italic> = 0.004), whereas the reduction for aligned <inline-formula><mml:math id="mm93"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> was smaller and nonsignificant (0.030&#xB0;, 95% CI: &#x2212;0.093&#xB0; to 0.151&#xB0;; adjusted <italic>p</italic> = 0.658). Complete task- and joint-specific results are provided in <xref ref-type="app" rid="app1-bioengineering-13-01112">Supplementary Table S6</xref>.</p>
+        </sec>
+      </sec>
+    </sec>
+    <sec id="sec4-bioengineering-13-01112" sec-type="discussion">
+      <title>4. Discussion</title>
+      <p>This study examined whether shared muscle-synergy activation could provide a compact and interpretable representation for lower-limb kinematic reconstruction across five predefined locomotor tasks. Participant-level analyses showed relatively high similarity among the muscle-synergy structures of the locomotor tasks. ExtraTrees achieved the lowest RMSE in 13 of the 15 task&#x2013;joint combinations. In the exploratory ExtraTrees analysis, <inline-formula><mml:math id="mm94"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> produced generally small RMSE differences relative to raw sEMG: 14 comparisons were not statistically significant after Holm correction, while 1 favored <inline-formula><mml:math id="mm95"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula>. The main advantages of <inline-formula><mml:math id="mm96"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> therefore lie in compactness and interpretability rather than superior prediction accuracy.</p>
+      <p>The greater similarity among locomotor tasks than between locomotor and transitional tasks is consistent with the muscle-synergy framework, in which related movements recruit partially shared muscle-weighting modules [<xref ref-type="bibr" rid="B31-bioengineering-13-01112">31</xref>,<xref ref-type="bibr" rid="B34-bioengineering-13-01112">34</xref>]. The distinct biomechanical requirements of sit-to-stand and stand-to-sit may explain their more task-specific structures [<xref ref-type="bibr" rid="B44-bioengineering-13-01112">44</xref>]. Sensitivity analyses across <inline-formula><mml:math id="mm97"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 3 to <inline-formula><mml:math id="mm98"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 6 showed broadly stable similarity and prediction patterns, supporting <inline-formula><mml:math id="mm99"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 4 as a practical common representation. At <inline-formula><mml:math id="mm100"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 4, all participant&#x2013;task decompositions met the total VAF criterion, while the proportion satisfying all muscle-specific VAF thresholds varied across tasks, reflecting participant- and task-dependent differences in sEMG complexity.</p>
+      <p>The strong performance of ExtraTrees may reflect the fixed-length, phase-aligned structure of the present prediction problem, which allowed nonlinear muscle&#x2013;time-point interactions to be modeled directly. Under these conditions, the additional temporal modeling capacity of TCN and CNN&#x2013;LSTM may have provided limited benefit. Similar findings have been reported for tree-based models in sEMG-based joint-angle prediction [<xref ref-type="bibr" rid="B45-bioengineering-13-01112">45</xref>]. The present comparison reflects the performance of the prespecified model configurations under a common participant-wise cross-validation framework. Moreover, the 66.7% reduction concerned only the dimensionality supplied to the regressor. All 12 sEMG channels remained necessary to calculate <inline-formula><mml:math id="mm101"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula>, and an additional projection step was introduced; computational efficiency and reduced sensor requirements were not demonstrated.</p>
+      <p>PCA-4 produced reconstruction errors similar to those obtained using <inline-formula><mml:math id="mm102"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula>, indicating that the observed predictive performance was not unique to the synergy representation. However, <inline-formula><mml:math id="mm103"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> retained a nonnegative muscle-weighting structure that was more directly interpretable in terms of coordinated muscle recruitment. The original muscle-label organization outperformed the permutation distribution only for the three-joint mean RMSEs of stair and slope ascent, with no significant joint-specific comparisons. Its contribution therefore appeared task-dependent rather than universal. The phase-only and circular-shift controls further showed that raw sEMG and <inline-formula><mml:math id="mm104"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> provided temporally relevant information beyond the mean joint-angle trajectory in the stair and slope tasks, whereas their additional contribution during level walking was smaller.</p>
+      <p>Several limitations should be acknowledged. The Gait120 dataset included only healthy male participants, requiring external validation in female and clinical populations. Participant-wise cross-validation assessed generalization to unseen participants within predefined tasks, but not to unseen movement tasks, because all five tasks contributed to the shared dictionary and separate regressors were trained for each task. ExtraTrees was retained for detailed analysis after inspection of the same outer cross-validation results subsequently interpreted; therefore, the ExtraTrees-specific representation comparisons and control analyses should be considered exploratory. The within-analysis Holm corrections did not account for this model-family selection. Amplitude normalization incorporated task-specific sEMG from each test participant, while cycle normalization required access to complete movement cycles. Accordingly, the present evaluation should be interpreted as offline whole-cycle reconstruction rather than fully prospective real-time prediction. Future studies should examine leave-one-task-out transfer, normalization based exclusively on calibration data available before testing, and streaming sEMG windows for predicting future joint angles.</p>
+    </sec>
+    <sec id="sec5-bioengineering-13-01112" sec-type="conclusions">
+      <title>5. Conclusions</title>
+      <p>This study evaluated activation coefficients derived from a shared locomotor synergy dictionary as a four-dimensional input representation for whole-cycle lower-limb kinematic reconstruction across five predefined locomotor tasks. Participant-level analyses revealed relatively high cross-task similarity among the locomotor muscle-weighting structures. In the exploratory ExtraTrees comparison, paired RMSE differences between <inline-formula><mml:math id="mm105"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> and raw sEMG were generally small: No statistically significant difference was detected in 14 of the 15 task&#x2013;joint comparisons, while 1 favored <inline-formula><mml:math id="mm106"><mml:semantics><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula>. The activation representation reduced the dimensionality supplied to the prediction model by 66.7% and provided direct interpretation in terms of coordinated muscle recruitment, although all 12 sEMG channels remained necessary to calculate the activations. These findings support shared-synergy activation as a compact and interpretable representation for participant-independent kinematic reconstruction across the locomotor conditions examined.</p>
+    </sec>
+  </body>
+  <back>
+    <app-group>
+      <app id="app1-bioengineering-13-01112">
+        <title>Supplementary Materials</title>
+        <p>The following supporting information can be downloaded at: <uri>https://www.mdpi.com/article/10.3390/bioengineering13101112/s1</uri>, Table S1: Prespecified model configurations of the prediction models; Figure S1: Pearson correlations between reconstructed and reference joint-angle trajectories; Table S2: Participant-level paired comparisons of reconstruction RMSEs between raw sEMG and <inline-formula><mml:math id="mm107"><mml:semantics><mml:mrow><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula>; Table S3: Participant-level paired comparison of reconstruction RMSEs between PCA-4 and shared-synergy activation using ExtraTrees; Table S4: Task-level results of the strict muscle-label permutation analysis; Table S5: Comparison of ExtraTrees reconstruction performance with the fold-specific phase-only mean-trajectory baseline; Table S6: Effect of temporal circular shifting on ExtraTrees reconstruction performance.</p>
+        <supplementary-material xmlns:xlink="http://www.w3.org/1999/xlink" id="bioengineering-13-01112-s001" xlink:href="bioengineering-13-01112-s001.zip"/>
+      </app>
+    </app-group>
+    <notes>
+      <title>Author Contributions</title>
+      <p>Conceptualization, B.P. and Y.W.; methodology, B.P.; software, B.P.; validation, B.P., Y.W., and M.X.; formal analysis, B.P.; data curation, B.P. and M.X.; writing&#x2014;original draft preparation, B.P.; writing&#x2014;review and editing, B.P. and Y.W.; visualization, B.P.; project administration, B.P. All authors have read and agreed to the published version of the manuscript.</p>
+    </notes>
+    <notes>
+      <title>Institutional Review Board Statement</title>
+      <p>Not applicable. </p>
+    </notes>
+    <notes>
+      <title>Informed Consent Statement</title>
+      <p>Not applicable. </p>
+    </notes>
+    <notes>
+      <title>Data Availability Statement</title>
+      <p>The data presented in this study are openly available in Figshare at <uri>https://doi.org/10.6084/m9.figshare.27677016.v1</uri>, reference number 27677016.</p>
+    </notes>
+    <ack>
+      <title>Acknowledgments</title>
+      <p>The authors thank the creators of the Gait120 dataset for making the synchronized lower-limb sEMG and kinematic data publicly available. During the preparation of this manuscript, ChatGPT (OpenAI, version 5.5, San Francisco, CA, USA) was used for language editing purposes, including grammar and syntax improvement. The authors have reviewed and edited the output and take full responsibility for the content of this publication.</p>
+    </ack>
+    <notes notes-type="COI-statement">
+      <title>Conflicts of Interest</title>
+      <p>The authors declare no conflicts of interest.</p>
+    </notes>
+    <glossary>
+      <title>Abbreviations</title>
+      <p>The following abbreviations are used in this manuscript:
+        <array><tbody><tr><td align="left" valign="middle">CNN&#x2013;LSTM</td><td align="left" valign="middle">convolutional neural network&#x2013;long short-term memory</td></tr><tr><td align="left" valign="middle">EMG</td><td align="left" valign="middle">electromyography</td></tr><tr><td align="left" valign="middle">NMF</td><td align="left" valign="middle">non-negative matrix factorization</td></tr><tr><td align="left" valign="middle">RMSE</td><td align="left" valign="middle">root mean square error</td></tr><tr><td align="left" valign="middle">sEMG</td><td align="left" valign="middle">surface electromyography</td></tr><tr><td align="left" valign="middle">TCN</td><td align="left" valign="middle">temporal convolutional network</td></tr><tr><td align="left" valign="middle">VAF</td><td align="left" valign="middle">variance accounted for</td></tr></tbody></array></p>
+    </glossary>
+    <ref-list>
+      <title>References</title>
+      <ref id="B1-bioengineering-13-01112">
+        <label>1.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Baker</surname>
+              <given-names>R.</given-names>
+            </name>
+          </person-group>
+          <article-title>Gait analysis methods in rehabilitation</article-title>
+          <source>J. Neuroeng. Rehabil.</source>
+          <year>2006</year>
+          <volume>3</volume>
+          <fpage>4</fpage>
+          <pub-id pub-id-type="doi">10.1186/1743-0003-3-4</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B2-bioengineering-13-01112">
+        <label>2.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Wang</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Cheng</surname>
+              <given-names>X.</given-names>
+            </name>
+            <name>
+              <surname>Jabban</surname>
+              <given-names>L.</given-names>
+            </name>
+            <name>
+              <surname>Sui</surname>
+              <given-names>X.</given-names>
+            </name>
+            <name>
+              <surname>Zhang</surname>
+              <given-names>D.</given-names>
+            </name>
+          </person-group>
+          <article-title>Motion intention prediction and joint trajectories generation toward lower limb prostheses using EMG and IMU signals</article-title>
+          <source>IEEE Sens. J.</source>
+          <year>2022</year>
+          <volume>22</volume>
+          <fpage>10719</fpage>
+          <lpage>10729</lpage>
+          <pub-id pub-id-type="doi">10.1109/jsen.2022.3167686</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B3-bioengineering-13-01112">
+        <label>3.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Ju-Won</surname>
+              <given-names>L.</given-names>
+            </name>
+            <name>
+              <surname>Gun-Ki</surname>
+              <given-names>L.</given-names>
+            </name>
+          </person-group>
+          <article-title>Adaptive postural control for trans-femoral prostheses based on neural networks and EMG signals</article-title>
+          <source>Int. J. Precis. Eng. Manuf.</source>
+          <year>2005</year>
+          <volume>6</volume>
+          <fpage>37</fpage>
+          <lpage>44</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B4-bioengineering-13-01112">
+        <label>4.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Picerno</surname>
+              <given-names>P.</given-names>
+            </name>
+          </person-group>
+          <article-title>25 years of lower limb joint kinematics by using inertial and magnetic sensors: A review of methodological approaches</article-title>
+          <source>Gait Posture</source>
+          <year>2017</year>
+          <volume>51</volume>
+          <fpage>239</fpage>
+          <lpage>246</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.gaitpost.2016.11.008</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B5-bioengineering-13-01112">
+        <label>5.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Hernandez</surname>
+              <given-names>V.</given-names>
+            </name>
+            <name>
+              <surname>Dadkhah</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Babakeshizadeh</surname>
+              <given-names>V.</given-names>
+            </name>
+            <name>
+              <surname>Kuli&#x107;</surname>
+              <given-names>D.</given-names>
+            </name>
+          </person-group>
+          <article-title>Lower body kinematics estimation from wearable sensors for walking and running: A deep learning approach</article-title>
+          <source>Gait Posture</source>
+          <year>2021</year>
+          <volume>83</volume>
+          <fpage>185</fpage>
+          <lpage>193</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.gaitpost.2020.10.026</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B6-bioengineering-13-01112">
+        <label>6.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Seth</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Hicks</surname>
+              <given-names>J.L.</given-names>
+            </name>
+            <name>
+              <surname>Uchida</surname>
+              <given-names>T.K.</given-names>
+            </name>
+            <name>
+              <surname>Habib</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Dembia</surname>
+              <given-names>C.L.</given-names>
+            </name>
+            <name>
+              <surname>Dunne</surname>
+              <given-names>J.J.</given-names>
+            </name>
+            <name>
+              <surname>Ong</surname>
+              <given-names>C.F.</given-names>
+            </name>
+            <name>
+              <surname>DeMers</surname>
+              <given-names>M.S.</given-names>
+            </name>
+            <name>
+              <surname>Rajagopal</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Millard</surname>
+              <given-names>M.</given-names>
+            </name>
+          </person-group>
+          <article-title>OpenSim: Simulating musculoskeletal dynamics and neuromuscular control to study human and animal movement</article-title>
+          <source>PLoS Comput. Biol.</source>
+          <year>2018</year>
+          <volume>14</volume>
+          <elocation-id>e1006223</elocation-id>
+          <pub-id pub-id-type="doi">10.1371/journal.pcbi.1006223</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B7-bioengineering-13-01112">
+        <label>7.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Moghadam</surname>
+              <given-names>S.M.</given-names>
+            </name>
+            <name>
+              <surname>Yeung</surname>
+              <given-names>T.</given-names>
+            </name>
+            <name>
+              <surname>Choisne</surname>
+              <given-names>J.</given-names>
+            </name>
+          </person-group>
+          <article-title>A comparison of machine learning models&#x2019; accuracy in predicting lower-limb joints&#x2019; kinematics, kinetics, and muscle forces from wearable sensors</article-title>
+          <source>Sci. Rep.</source>
+          <year>2023</year>
+          <volume>13</volume>
+          <fpage>5046</fpage>
+          <pub-id pub-id-type="doi">10.1038/s41598-023-31906-z</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B8-bioengineering-13-01112">
+        <label>8.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Truong</surname>
+              <given-names>M.T.N.</given-names>
+            </name>
+            <name>
+              <surname>Ali</surname>
+              <given-names>A.E.A.</given-names>
+            </name>
+            <name>
+              <surname>Owaki</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Hayashibe</surname>
+              <given-names>M.</given-names>
+            </name>
+          </person-group>
+          <article-title>EMG-based estimation of lower limb joint angles and moments using long short-term memory network</article-title>
+          <source>Sensors</source>
+          <year>2023</year>
+          <volume>23</volume>
+          <elocation-id>3331</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/s23063331</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B9-bioengineering-13-01112">
+        <label>9.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Qin</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Shi</surname>
+              <given-names>X.</given-names>
+            </name>
+          </person-group>
+          <article-title>A novel method for lower limb joint angle estimation based on sEMG signal</article-title>
+          <source>IEEE Trans. Instrum. Meas.</source>
+          <year>2021</year>
+          <volume>70</volume>
+          <fpage>2511909</fpage>
+          <pub-id pub-id-type="doi">10.1109/tim.2021.3096789</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B10-bioengineering-13-01112">
+        <label>10.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Oskoei</surname>
+              <given-names>M.A.</given-names>
+            </name>
+            <name>
+              <surname>Hu</surname>
+              <given-names>H.</given-names>
+            </name>
+          </person-group>
+          <article-title>Myoelectric control systems&#x2014;A survey</article-title>
+          <source>Biomed. Signal Process. Control</source>
+          <year>2007</year>
+          <volume>2</volume>
+          <fpage>275</fpage>
+          <lpage>294</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.bspc.2007.07.009</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B11-bioengineering-13-01112">
+        <label>11.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Xu</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Xiong</surname>
+              <given-names>A.</given-names>
+            </name>
+          </person-group>
+          <article-title>Advances and disturbances in sEMG-based intentions and movements recognition: A review</article-title>
+          <source>IEEE Sens. J.</source>
+          <year>2021</year>
+          <volume>21</volume>
+          <fpage>13019</fpage>
+          <lpage>13028</lpage>
+          <pub-id pub-id-type="doi">10.1109/jsen.2021.3068521</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B12-bioengineering-13-01112">
+        <label>12.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Kotov-Smolenskiy</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Khizhnikova</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Klochkov</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Suponeva</surname>
+              <given-names>N.</given-names>
+            </name>
+            <name>
+              <surname>Piradov</surname>
+              <given-names>M.</given-names>
+            </name>
+          </person-group>
+          <article-title>Surface EMG: Applicability in the motion analysis and opportunities for practical rehabilitation</article-title>
+          <source>Hum. Physiol.</source>
+          <year>2021</year>
+          <volume>47</volume>
+          <fpage>237</fpage>
+          <lpage>247</lpage>
+          <pub-id pub-id-type="doi">10.1134/s0362119721020043</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B13-bioengineering-13-01112">
+        <label>13.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Chen</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Zhang</surname>
+              <given-names>X.</given-names>
+            </name>
+            <name>
+              <surname>Cheng</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Xi</surname>
+              <given-names>N.</given-names>
+            </name>
+          </person-group>
+          <article-title>Surface EMG based continuous estimation of human lower limb joint angles by using deep belief networks</article-title>
+          <source>Biomed. Signal Process. Control</source>
+          <year>2018</year>
+          <volume>40</volume>
+          <fpage>335</fpage>
+          <lpage>342</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.bspc.2017.10.002</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B14-bioengineering-13-01112">
+        <label>14.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Xiao</surname>
+              <given-names>F.</given-names>
+            </name>
+            <name>
+              <surname>Wang</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Gao</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Zhu</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Zhao</surname>
+              <given-names>J.</given-names>
+            </name>
+          </person-group>
+          <article-title>Continuous estimation of joint angle from electromyography using multiple time-delayed features and random forests</article-title>
+          <source>Biomed. Signal Process. Control</source>
+          <year>2018</year>
+          <volume>39</volume>
+          <fpage>303</fpage>
+          <lpage>311</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.bspc.2017.08.015</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B15-bioengineering-13-01112">
+        <label>15.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Fleming</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Stafford</surname>
+              <given-names>N.</given-names>
+            </name>
+            <name>
+              <surname>Huang</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Hu</surname>
+              <given-names>X.</given-names>
+            </name>
+            <name>
+              <surname>Ferris</surname>
+              <given-names>D.P.</given-names>
+            </name>
+            <name>
+              <surname>Huang</surname>
+              <given-names>H.</given-names>
+            </name>
+          </person-group>
+          <article-title>Myoelectric control of robotic lower limb prostheses: A review of electromyography interfaces, control paradigms, challenges and future directions</article-title>
+          <source>J. Neural Eng.</source>
+          <year>2021</year>
+          <volume>18</volume>
+          <fpage>041004</fpage>
+          <pub-id pub-id-type="doi">10.1088/1741-2552/ac1176</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B16-bioengineering-13-01112">
+        <label>16.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Hermens</surname>
+              <given-names>H.J.</given-names>
+            </name>
+            <name>
+              <surname>Freriks</surname>
+              <given-names>B.</given-names>
+            </name>
+            <name>
+              <surname>Disselhorst-Klug</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Rau</surname>
+              <given-names>G.</given-names>
+            </name>
+          </person-group>
+          <article-title>Development of recommendations for SEMG sensors and sensor placement procedures</article-title>
+          <source>J. Electromyogr. Kinesiol.</source>
+          <year>2000</year>
+          <volume>10</volume>
+          <fpage>361</fpage>
+          <lpage>374</lpage>
+          <pub-id pub-id-type="doi">10.1016/s1050-6411(00)00027-4</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B17-bioengineering-13-01112">
+        <label>17.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Farina</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Merletti</surname>
+              <given-names>R.</given-names>
+            </name>
+            <name>
+              <surname>Enoka</surname>
+              <given-names>R.M.</given-names>
+            </name>
+          </person-group>
+          <article-title>The extraction of neural strategies from the surface EMG</article-title>
+          <source>J. Appl. Physiol.</source>
+          <year>2004</year>
+          <volume>96</volume>
+          <fpage>1486</fpage>
+          <lpage>1495</lpage>
+          <pub-id pub-id-type="doi">10.1152/japplphysiol.01070.2003</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B18-bioengineering-13-01112">
+        <label>18.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Buchanan</surname>
+              <given-names>T.S.</given-names>
+            </name>
+            <name>
+              <surname>Lloyd</surname>
+              <given-names>D.G.</given-names>
+            </name>
+            <name>
+              <surname>Manal</surname>
+              <given-names>K.</given-names>
+            </name>
+            <name>
+              <surname>Besier</surname>
+              <given-names>T.F.</given-names>
+            </name>
+          </person-group>
+          <article-title>Neuromusculoskeletal modeling: Estimation of muscle forces and joint moments and movements from measurements of neural command</article-title>
+          <source>J. Appl. Biomech.</source>
+          <year>2004</year>
+          <volume>20</volume>
+          <fpage>367</fpage>
+          <lpage>395</lpage>
+          <pub-id pub-id-type="doi">10.1123/jab.20.4.367</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B19-bioengineering-13-01112">
+        <label>19.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Coker</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Chen</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Schall</surname>
+              <given-names>M.C.</given-names>
+              <suffix>Jr.</suffix>
+            </name>
+            <name>
+              <surname>Gallagher</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Zabala</surname>
+              <given-names>M.</given-names>
+            </name>
+          </person-group>
+          <article-title>EMG and joint angle-based machine learning to predict future joint angles at the knee</article-title>
+          <source>Sensors</source>
+          <year>2021</year>
+          <volume>21</volume>
+          <elocation-id>3622</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/s21113622</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B20-bioengineering-13-01112">
+        <label>20.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Zhao</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Qiu</surname>
+              <given-names>Z.</given-names>
+            </name>
+            <name>
+              <surname>Peng</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Wang</surname>
+              <given-names>F.</given-names>
+            </name>
+            <name>
+              <surname>Wang</surname>
+              <given-names>Z.</given-names>
+            </name>
+            <name>
+              <surname>Qiu</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Shi</surname>
+              <given-names>X.</given-names>
+            </name>
+            <name>
+              <surname>Chu</surname>
+              <given-names>Q.</given-names>
+            </name>
+          </person-group>
+          <article-title>Prediction of joint angles based on human lower limb surface electromyography</article-title>
+          <source>Sensors</source>
+          <year>2023</year>
+          <volume>23</volume>
+          <elocation-id>5404</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/s23125404</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B21-bioengineering-13-01112">
+        <label>21.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>d&#x2019;Avella</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Saltiel</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Bizzi</surname>
+              <given-names>E.</given-names>
+            </name>
+          </person-group>
+          <article-title>Combinations of muscle synergies in the construction of a natural motor behavior</article-title>
+          <source>Nat. Neurosci.</source>
+          <year>2003</year>
+          <volume>6</volume>
+          <fpage>300</fpage>
+          <lpage>308</lpage>
+          <pub-id pub-id-type="doi">10.1038/nn1010</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B22-bioengineering-13-01112">
+        <label>22.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Ivanenko</surname>
+              <given-names>Y.P.</given-names>
+            </name>
+            <name>
+              <surname>Poppele</surname>
+              <given-names>R.E.</given-names>
+            </name>
+            <name>
+              <surname>Lacquaniti</surname>
+              <given-names>F.</given-names>
+            </name>
+          </person-group>
+          <article-title>Five basic muscle activation patterns account for muscle activity during human locomotion</article-title>
+          <source>J. Physiol.</source>
+          <year>2004</year>
+          <volume>556</volume>
+          <fpage>267</fpage>
+          <lpage>282</lpage>
+          <pub-id pub-id-type="doi">10.1113/jphysiol.2003.057174</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B23-bioengineering-13-01112">
+        <label>23.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Ting</surname>
+              <given-names>L.H.</given-names>
+            </name>
+            <name>
+              <surname>McKay</surname>
+              <given-names>J.L.</given-names>
+            </name>
+          </person-group>
+          <article-title>Neuromechanics of muscle synergies for posture and movement</article-title>
+          <source>Curr. Opin. Neurobiol.</source>
+          <year>2007</year>
+          <volume>17</volume>
+          <fpage>622</fpage>
+          <lpage>628</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.conb.2008.01.002</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B24-bioengineering-13-01112">
+        <label>24.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Clark</surname>
+              <given-names>D.J.</given-names>
+            </name>
+            <name>
+              <surname>Ting</surname>
+              <given-names>L.H.</given-names>
+            </name>
+            <name>
+              <surname>Zajac</surname>
+              <given-names>F.E.</given-names>
+            </name>
+            <name>
+              <surname>Neptune</surname>
+              <given-names>R.R.</given-names>
+            </name>
+            <name>
+              <surname>Kautz</surname>
+              <given-names>S.A.</given-names>
+            </name>
+          </person-group>
+          <article-title>Merging of healthy motor modules predicts reduced locomotor performance and muscle coordination complexity post-stroke</article-title>
+          <source>J. Neurophysiol.</source>
+          <year>2010</year>
+          <volume>103</volume>
+          <fpage>844</fpage>
+          <lpage>857</lpage>
+          <pub-id pub-id-type="doi">10.1152/jn.00825.2009</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B25-bioengineering-13-01112">
+        <label>25.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Lee</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Kim</surname>
+              <given-names>K.</given-names>
+            </name>
+            <name>
+              <surname>Cho</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Kim</surname>
+              <given-names>H.</given-names>
+            </name>
+          </person-group>
+          <article-title>Application of muscle synergies for gait rehabilitation after stroke: Implications for future research</article-title>
+          <source>Neurol. Int.</source>
+          <year>2024</year>
+          <volume>16</volume>
+          <fpage>1451</fpage>
+          <lpage>1463</lpage>
+          <pub-id pub-id-type="doi">10.3390/neurolint16060108</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B26-bioengineering-13-01112">
+        <label>26.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Van Criekinge</surname>
+              <given-names>T.</given-names>
+            </name>
+            <name>
+              <surname>Vermeulen</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Wagemans</surname>
+              <given-names>K.</given-names>
+            </name>
+            <name>
+              <surname>Schr&#xF6;der</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Embrechts</surname>
+              <given-names>E.</given-names>
+            </name>
+            <name>
+              <surname>Truijen</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Hallemans</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Saeys</surname>
+              <given-names>W.</given-names>
+            </name>
+          </person-group>
+          <article-title>Lower limb muscle synergies during walking after stroke: A systematic review</article-title>
+          <source>Disabil. Rehabil.</source>
+          <year>2020</year>
+          <volume>42</volume>
+          <fpage>2836</fpage>
+          <lpage>2845</lpage>
+          <pub-id pub-id-type="doi">10.1080/09638288.2019.1578421</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B27-bioengineering-13-01112">
+        <label>27.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Routson</surname>
+              <given-names>R.L.</given-names>
+            </name>
+            <name>
+              <surname>Clark</surname>
+              <given-names>D.J.</given-names>
+            </name>
+            <name>
+              <surname>Bowden</surname>
+              <given-names>M.G.</given-names>
+            </name>
+            <name>
+              <surname>Kautz</surname>
+              <given-names>S.A.</given-names>
+            </name>
+            <name>
+              <surname>Neptune</surname>
+              <given-names>R.R.</given-names>
+            </name>
+          </person-group>
+          <article-title>The influence of locomotor rehabilitation on module quality and post-stroke hemiparetic walking performance</article-title>
+          <source>Gait Posture</source>
+          <year>2013</year>
+          <volume>38</volume>
+          <fpage>511</fpage>
+          <lpage>517</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.gaitpost.2013.01.020</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B28-bioengineering-13-01112">
+        <label>28.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Boo</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Seo</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Kim</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Koo</surname>
+              <given-names>S.</given-names>
+            </name>
+          </person-group>
+          <article-title>Comprehensive human locomotion and electromyography dataset: Gait120</article-title>
+          <source>Sci. Data</source>
+          <year>2025</year>
+          <volume>12</volume>
+          <fpage>1023</fpage>
+          <pub-id pub-id-type="doi">10.1038/s41597-025-05391-0</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B29-bioengineering-13-01112">
+        <label>29.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Lee</surname>
+              <given-names>D.D.</given-names>
+            </name>
+            <name>
+              <surname>Seung</surname>
+              <given-names>H.S.</given-names>
+            </name>
+          </person-group>
+          <article-title>Learning the parts of objects by non-negative matrix factorization</article-title>
+          <source>Nature</source>
+          <year>1999</year>
+          <volume>401</volume>
+          <fpage>788</fpage>
+          <lpage>791</lpage>
+          <pub-id pub-id-type="doi">10.1038/44565</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B30-bioengineering-13-01112">
+        <label>30.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Rabbi</surname>
+              <given-names>M.F.</given-names>
+            </name>
+            <name>
+              <surname>Pizzolato</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Lloyd</surname>
+              <given-names>D.G.</given-names>
+            </name>
+            <name>
+              <surname>Carty</surname>
+              <given-names>C.P.</given-names>
+            </name>
+            <name>
+              <surname>Devaprakash</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Diamond</surname>
+              <given-names>L.E.</given-names>
+            </name>
+          </person-group>
+          <article-title>Non-negative matrix factorisation is the most appropriate method for extraction of muscle synergies in walking and running</article-title>
+          <source>Sci. Rep.</source>
+          <year>2020</year>
+          <volume>10</volume>
+          <fpage>8266</fpage>
+          <pub-id pub-id-type="doi">10.1038/s41598-020-65257-w</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B31-bioengineering-13-01112">
+        <label>31.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Neptune</surname>
+              <given-names>R.R.</given-names>
+            </name>
+            <name>
+              <surname>Clark</surname>
+              <given-names>D.J.</given-names>
+            </name>
+            <name>
+              <surname>Kautz</surname>
+              <given-names>S.A.</given-names>
+            </name>
+          </person-group>
+          <article-title>Modular control of human walking: A simulation study</article-title>
+          <source>J. Biomech.</source>
+          <year>2009</year>
+          <volume>42</volume>
+          <fpage>1282</fpage>
+          <lpage>1287</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.jbiomech.2009.03.009</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B32-bioengineering-13-01112">
+        <label>32.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Wojtara</surname>
+              <given-names>T.</given-names>
+            </name>
+            <name>
+              <surname>Alnajjar</surname>
+              <given-names>F.</given-names>
+            </name>
+            <name>
+              <surname>Shimoda</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Kimura</surname>
+              <given-names>H.</given-names>
+            </name>
+          </person-group>
+          <article-title>Muscle synergy stability and human balance maintenance</article-title>
+          <source>J. Neuroeng. Rehabil.</source>
+          <year>2014</year>
+          <volume>11</volume>
+          <fpage>129</fpage>
+          <pub-id pub-id-type="doi">10.1186/1743-0003-11-129</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B33-bioengineering-13-01112">
+        <label>33.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Ballarini</surname>
+              <given-names>R.</given-names>
+            </name>
+            <name>
+              <surname>Ghislieri</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Knaflitz</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Agostini</surname>
+              <given-names>V.</given-names>
+            </name>
+          </person-group>
+          <article-title>An algorithm for choosing the optimal number of muscle synergies during walking</article-title>
+          <source>Sensors</source>
+          <year>2021</year>
+          <volume>21</volume>
+          <elocation-id>3311</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/s21103311</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B34-bioengineering-13-01112">
+        <label>34.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Chvatal</surname>
+              <given-names>S.A.</given-names>
+            </name>
+            <name>
+              <surname>Ting</surname>
+              <given-names>L.H.</given-names>
+            </name>
+          </person-group>
+          <article-title>Common muscle synergies for balance and walking</article-title>
+          <source>Front. Comput. Neurosci.</source>
+          <year>2013</year>
+          <volume>7</volume>
+          <elocation-id>48</elocation-id>
+          <pub-id pub-id-type="doi">10.3389/fncom.2013.00048</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B35-bioengineering-13-01112">
+        <label>35.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Chvatal</surname>
+              <given-names>S.A.</given-names>
+            </name>
+            <name>
+              <surname>Ting</surname>
+              <given-names>L.H.</given-names>
+            </name>
+          </person-group>
+          <article-title>Voluntary and reactive recruitment of locomotor muscle synergies during perturbed walking</article-title>
+          <source>J. Neurosci.</source>
+          <year>2012</year>
+          <volume>32</volume>
+          <fpage>12237</fpage>
+          <lpage>12250</lpage>
+          <pub-id pub-id-type="doi">10.1523/jneurosci.6344-11.2012</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B36-bioengineering-13-01112">
+        <label>36.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Zhao</surname>
+              <given-names>K.</given-names>
+            </name>
+            <name>
+              <surname>Zhang</surname>
+              <given-names>Z.</given-names>
+            </name>
+            <name>
+              <surname>Wen</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Wang</surname>
+              <given-names>Z.</given-names>
+            </name>
+            <name>
+              <surname>Wu</surname>
+              <given-names>J.</given-names>
+            </name>
+          </person-group>
+          <article-title>Modular organization of muscle synergies to achieve movement behaviors</article-title>
+          <source>J. Healthc. Eng.</source>
+          <year>2019</year>
+          <volume>2019</volume>
+          <fpage>8130297</fpage>
+          <pub-id pub-id-type="doi">10.1155/2019/8130297</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B37-bioengineering-13-01112">
+        <label>37.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Kuhn</surname>
+              <given-names>H.W.</given-names>
+            </name>
+          </person-group>
+          <article-title>The Hungarian method for the assignment problem</article-title>
+          <source>Nav. Res. Logist. Q.</source>
+          <year>1955</year>
+          <volume>2</volume>
+          <fpage>83</fpage>
+          <lpage>97</lpage>
+          <pub-id pub-id-type="doi">10.1002/nav.3800020109</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B38-bioengineering-13-01112">
+        <label>38.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Hoerl</surname>
+              <given-names>A.E.</given-names>
+            </name>
+            <name>
+              <surname>Kennard</surname>
+              <given-names>R.W.</given-names>
+            </name>
+          </person-group>
+          <article-title>Ridge regression: Biased estimation for nonorthogonal problems</article-title>
+          <source>Technometrics</source>
+          <year>1970</year>
+          <volume>12</volume>
+          <fpage>55</fpage>
+          <lpage>67</lpage>
+          <pub-id pub-id-type="doi">10.1080/00401706.1970.10488634</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B39-bioengineering-13-01112">
+        <label>39.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Wold</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Sj&#xF6;str&#xF6;m</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Eriksson</surname>
+              <given-names>L.</given-names>
+            </name>
+          </person-group>
+          <article-title>PLS-regression: A basic tool of chemometrics</article-title>
+          <source>Chemom. Intell. Lab. Syst.</source>
+          <year>2001</year>
+          <volume>58</volume>
+          <fpage>109</fpage>
+          <lpage>130</lpage>
+          <pub-id pub-id-type="doi">10.1016/s0169-7439(01)00155-1</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B40-bioengineering-13-01112">
+        <label>40.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Stone</surname>
+              <given-names>C.J.</given-names>
+            </name>
+          </person-group>
+          <article-title>Consistent nonparametric regression</article-title>
+          <source>Ann. Stat.</source>
+          <year>1977</year>
+          <volume>5</volume>
+          <fpage>595</fpage>
+          <lpage>620</lpage>
+          <pub-id pub-id-type="doi">10.1214/aos/1176343886</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B41-bioengineering-13-01112">
+        <label>41.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Geurts</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Ernst</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Wehenkel</surname>
+              <given-names>L.</given-names>
+            </name>
+          </person-group>
+          <article-title>Extremely randomized trees</article-title>
+          <source>Mach. Learn.</source>
+          <year>2006</year>
+          <volume>63</volume>
+          <fpage>3</fpage>
+          <lpage>42</lpage>
+          <pub-id pub-id-type="doi">10.1007/s10994-006-6226-1</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B42-bioengineering-13-01112">
+        <label>42.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Wan</surname>
+              <given-names>R.</given-names>
+            </name>
+            <name>
+              <surname>Mei</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Wang</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Liu</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Yang</surname>
+              <given-names>F.</given-names>
+            </name>
+          </person-group>
+          <article-title>Multivariate temporal convolutional network: A deep neural networks approach for multivariate time series forecasting</article-title>
+          <source>Electronics</source>
+          <year>2019</year>
+          <volume>8</volume>
+          <elocation-id>876</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/electronics8080876</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B43-bioengineering-13-01112">
+        <label>43.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Ord&#xF3;&#xF1;ez</surname>
+              <given-names>F.J.</given-names>
+            </name>
+            <name>
+              <surname>Roggen</surname>
+              <given-names>D.</given-names>
+            </name>
+          </person-group>
+          <article-title>Deep convolutional and LSTM recurrent neural networks for multimodal wearable activity recognition</article-title>
+          <source>Sensors</source>
+          <year>2016</year>
+          <volume>16</volume>
+          <elocation-id>115</elocation-id>
+        </element-citation>
+      </ref>
+      <ref id="B44-bioengineering-13-01112">
+        <label>44.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Doorenbosch</surname>
+              <given-names>C.A.</given-names>
+            </name>
+            <name>
+              <surname>Harlaar</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Roebroeck</surname>
+              <given-names>M.E.</given-names>
+            </name>
+            <name>
+              <surname>Lankhorst</surname>
+              <given-names>G.J.</given-names>
+            </name>
+          </person-group>
+          <article-title>Two strategies of transferring from sit-to-stand; the activation of monoarticular and biarticular muscles</article-title>
+          <source>J. Biomech.</source>
+          <year>1994</year>
+          <volume>27</volume>
+          <fpage>1299</fpage>
+          <lpage>1307</lpage>
+          <pub-id pub-id-type="doi">10.1016/0021-9290(94)90039-6</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B45-bioengineering-13-01112">
+        <label>45.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Lu</surname>
+              <given-names>Z.</given-names>
+            </name>
+            <name>
+              <surname>Chen</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Yang</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Liu</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Zhao</surname>
+              <given-names>H.</given-names>
+            </name>
+          </person-group>
+          <article-title>Prediction of lower limb joint angles from surface electromyography using XGBoost</article-title>
+          <source>Expert Syst. Appl.</source>
+          <year>2025</year>
+          <volume>264</volume>
+          <fpage>125930</fpage>
+          <pub-id pub-id-type="doi">10.1016/j.eswa.2024.125930</pub-id>
+        </element-citation>
+      </ref>
+    </ref-list>
+    <sec sec-type="display-objects">
+      <title>Figures</title>
+      <fig id="bioengineering-13-01112-f001" position="float">
+        <label>Figure 1</label>
+        <caption>
+          <p>Variance-accounted-for analysis for selection of the number of muscle synergies. (<bold>a</bold>) Subject-wise total VAF across <inline-formula><mml:math id="mm108"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 1&#x2013;8 for each task. Solid lines indicate the mean, and shaded bands represent &#xB1;1 standard deviation across participants.  (<bold>b</bold>) Distribution of the minimum <inline-formula><mml:math id="mm109"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> satisfying a total VAF of <inline-formula><mml:math id="mm110"><mml:semantics><mml:mrow><mml:mrow><mml:mo>&#x2265;</mml:mo></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula>0.90 and a muscle-specific VAF of <inline-formula><mml:math id="mm111"><mml:semantics><mml:mrow><mml:mrow><mml:mo>&#x2265;</mml:mo></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula>0.75 across participants and tasks.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="bioengineering-13-01112-g001.tif"/>
+      </fig>
+      <fig id="bioengineering-13-01112-f002" position="float">
+        <label>Figure 2</label>
+        <caption>
+          <p>Task-average muscle-weighting patterns for <inline-formula><mml:math id="mm112"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 4 across the seven movement tasks. Rows represent tasks, and columns represent the four matched synergies (S1&#x2013;S4). Within each task, participant-specific muscle-weighting vectors were aligned using cosine similarity and the Hungarian algorithm and then averaged. Task-average synergies were reordered relative to level walking. Bars show the relative weights of the 12 muscles.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="bioengineering-13-01112-g002.tif"/>
+      </fig>
+      <fig id="bioengineering-13-01112-f003" position="float">
+        <label>Figure 3</label>
+        <caption>
+          <p>Within-participant cross-task similarity of task-specific muscle synergy weights. Boxes show the median and interquartile range, whiskers represent 1.5 times the interquartile range, and light-colored dots represent participants. Black dots and lines indicate the mean and bootstrap 95% confidence interval. Colors distinguish the three task-pair classes.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="bioengineering-13-01112-g003.tif"/>
+      </fig>
+      <fig id="bioengineering-13-01112-f004" position="float">
+        <label>Figure 4</label>
+        <caption>
+          <p>Joint-angle reconstruction RMSEs across five locomotor tasks. Columns represent the hip, knee, and ankle, and rows represent the five tasks. Points and error bars show the participant-level mean &#xB1; SD for six models using raw sEMG, <inline-formula><mml:math id="mm113"><mml:semantics><mml:mrow><mml:mrow><mml:mi>H</mml:mi></mml:mrow></mml:mrow></mml:semantics></mml:math></inline-formula>, or their combination. Black-edged circles indicate the model with the lowest mean RMSE within each input representation for each task&#x2013;joint combination. Lower values indicate better performance. Each task-specific estimate included 120 participants.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="bioengineering-13-01112-g004.tif"/>
+      </fig>
+      <fig id="bioengineering-13-01112-f005" position="float">
+        <label>Figure 5</label>
+        <caption>
+          <p>Sensitivity of within-participant cross-task synergy similarity to K. Cells show mean cosine similarity across participants after Hungarian matching. NMF was repeated independently for <italic>K</italic> = 3&#x2013;6.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="bioengineering-13-01112-g005.tif"/>
+      </fig>
+      <fig id="bioengineering-13-01112-f006" position="float">
+        <label>Figure 6</label>
+        <caption>
+          <p>Sensitivity of ExtraTrees reconstruction RMSE to the synergy number. Rows represent tasks and columns represent joints. Points show participant means, and error bars show bootstrap 95% confidence intervals (<inline-formula><mml:math id="mm114"><mml:semantics><mml:mrow><mml:mi>n</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 120). Orange markers indicate <inline-formula><mml:math id="mm115"><mml:semantics><mml:mrow><mml:mi>K</mml:mi></mml:mrow></mml:semantics></mml:math></inline-formula> = 4.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="bioengineering-13-01112-g006.tif"/>
+      </fig>
+    </sec>
+    <fn-group>
+      <fn>
+        <p><bold>Disclaimer/Publisher&#x2019;s Note:</bold> The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.</p>
+      </fn>
+    </fn-group>
+  </back>
+</article>

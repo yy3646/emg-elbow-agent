@@ -1,0 +1,3232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.3 20210610//EN" "JATS-journalpublishing1-3.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" article-type="research-article" dtd-version="1.3" xml:lang="en">
+  <front>
+    <journal-meta>
+      <journal-id journal-id-type="publisher-id">actuators</journal-id>
+      <journal-title-group>
+        <journal-title>Actuators</journal-title>
+        <abbrev-journal-title abbrev-type="publisher">Actuators</abbrev-journal-title>
+        <abbrev-journal-title abbrev-type="pubmed">Actuators</abbrev-journal-title>
+      </journal-title-group>
+      <issn pub-type="epub">2076-0825</issn>
+      <publisher>
+        <publisher-name>MDPI</publisher-name>
+      </publisher>
+    </journal-meta>
+    <article-meta>
+      <article-id pub-id-type="doi">10.3390/act14080378</article-id>
+      <article-id pub-id-type="publisher-id">actuators-14-00378</article-id>
+      <article-categories>
+        <subj-group>
+          <subject>Article</subject>
+        </subj-group>
+      </article-categories>
+      <title-group>
+        <article-title>Continuous Estimation of sEMG-Based Upper-Limb Joint Angles in the Time&#x2013;Frequency Domain Using a Scale Temporal&#x2013;Channel Cross-Encoder</article-title>
+      </title-group>
+      <contrib-group>
+        <contrib contrib-type="author">
+          <contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0009-0001-5557-4824</contrib-id>
+          <name>
+            <surname>Han</surname>
+            <given-names>Xu</given-names>
+          </name>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Software" vocab-term-identifier="https://credit.niso.org/contributor-roles/software/">Software</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Validation" vocab-term-identifier="https://credit.niso.org/contributor-roles/validation/">Validation</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Investigation" vocab-term-identifier="https://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; original draft" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-original-draft/">Writing &#x2013; original draft</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing &#x2013; review &amp; editing</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Visualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/visualization/">Visualization</role>
+          <xref rid="af1-actuators-14-00378" ref-type="aff">1</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0003-2428-870X</contrib-id>
+          <name>
+            <surname>Chen</surname>
+            <given-names>Haodong</given-names>
+          </name>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology/">Methodology</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Supervision" vocab-term-identifier="https://credit.niso.org/contributor-roles/supervision/">Supervision</role>
+          <xref rid="af2-actuators-14-00378" ref-type="aff">2</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <name>
+            <surname>Cheng</surname>
+            <given-names>Xinyu</given-names>
+          </name>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Validation" vocab-term-identifier="https://credit.niso.org/contributor-roles/validation/">Validation</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Investigation" vocab-term-identifier="https://credit.niso.org/contributor-roles/investigation/">Investigation</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Data curation" vocab-term-identifier="https://credit.niso.org/contributor-roles/data-curation/">Data curation</role>
+          <xref rid="af1-actuators-14-00378" ref-type="aff">1</xref>
+        </contrib>
+        <contrib contrib-type="author">
+          <contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0001-5775-7571</contrib-id>
+          <name>
+            <surname>Zhao</surname>
+            <given-names>Ping</given-names>
+          </name>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing &#x2013; review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/">Writing &#x2013; review &amp; editing</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Supervision" vocab-term-identifier="https://credit.niso.org/contributor-roles/supervision/">Supervision</role>
+          <role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Funding acquisition" vocab-term-identifier="https://credit.niso.org/contributor-roles/funding-acquisition/">Funding acquisition</role>
+          <xref rid="af1-actuators-14-00378" ref-type="aff">1</xref>
+          <xref rid="c1-actuators-14-00378" ref-type="corresp">*</xref>
+        </contrib>
+      </contrib-group>
+      <contrib-group>
+        <contrib contrib-type="editor">
+          <name>
+            <surname>Shin</surname>
+            <given-names>Duk</given-names>
+          </name>
+          <role>Academic Editor</role>
+        </contrib>
+        <contrib contrib-type="editor">
+          <name>
+            <surname>Kim</surname>
+            <given-names>JaeHyo</given-names>
+          </name>
+          <role>Academic Editor</role>
+        </contrib>
+        <contrib contrib-type="editor">
+          <name>
+            <surname>Belkacem</surname>
+            <given-names>Abdelkader Nasreddine</given-names>
+          </name>
+          <role>Academic Editor</role>
+        </contrib>
+      </contrib-group>
+      <aff id="af1-actuators-14-00378"><label>1</label>School of Mechanical Engineering, Hefei University of Technology, Hefei 230009, China; <email>xuhan2021@mail.hfut.edu.cn</email> (X.H.); <email>chengxy@mail.hfut.edu.cn</email> (X.C.)</aff>
+      <aff id="af2-actuators-14-00378"><label>2</label>Seattle Children&#x2019;s Hospital, Seattle, WA 98144, USA; <email>h.chen@mst.edu</email></aff>
+      <author-notes>
+        <corresp id="c1-actuators-14-00378"><label>*</label>Correspondence: <email>ping.zhao@hfut.edu.cn</email></corresp>
+      </author-notes>
+      <pub-date pub-type="epub">
+        <day>31</day>
+        <month>07</month>
+        <year>2025</year>
+      </pub-date>
+      <pub-date pub-type="collection">
+        <month>08</month>
+        <year>2025</year>
+      </pub-date>
+      <volume>14</volume>
+      <issue>8</issue>
+      <elocation-id>378</elocation-id>
+      <history>
+        <date date-type="received">
+          <day>20</day>
+          <month>06</month>
+          <year>2025</year>
+        </date>
+        <date date-type="rev-recd">
+          <day>29</day>
+          <month>07</month>
+          <year>2025</year>
+        </date>
+        <date date-type="accepted">
+          <day>30</day>
+          <month>07</month>
+          <year>2025</year>
+        </date>
+      </history>
+      <permissions>
+        <copyright-statement>&#xA9; 2025 by the authors.</copyright-statement>
+        <copyright-year>2025</copyright-year>
+        <license license-type="open-access">
+          <license-p>Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (<ext-link ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p>
+        </license>
+      </permissions>
+      <abstract>
+        <p>Surface electromyographic (sEMG) signal-driven joint-angle estimation plays a critical role in intelligent rehabilitation systems, as its accuracy directly affects both control performance and rehabilitation efficacy. This study proposes a continuous elbow joint angle estimation method based on time&#x2013;frequency domain analysis. Raw sEMG signals were processed using the Short-Time Fourier Transform (STFT) to extract time&#x2013;frequency features. A Scale Temporal&#x2013;Channel Cross-Encoder (STCCE) network was developed, integrating temporal and channel attention mechanisms to enhance feature representation and establish the mapping from sEMG signals to elbow joint angles. The model was trained and evaluated on a dataset comprising approximately 103,000 samples collected from seven subjects. In the single-subject test set, the proposed STCCE model achieved an average Mean Absolute Error (MAE) of <inline-formula><mml:math id="mm1"><mml:semantics><mml:mrow><mml:mn>2.96</mml:mn><mml:mo>&#xB1;</mml:mo><mml:msup><mml:mn>0.24</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>, Root Mean Square Error (RMSE) of <inline-formula><mml:math id="mm2"><mml:semantics><mml:mrow><mml:mn>4.41</mml:mn><mml:mo>&#xB1;</mml:mo><mml:msup><mml:mn>0.45</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>, Coefficient of Determination (<inline-formula><mml:math id="mm3"><mml:semantics><mml:msup><mml:mi>R</mml:mi><mml:mn>2</mml:mn></mml:msup></mml:semantics></mml:math></inline-formula>) of <inline-formula><mml:math id="mm4"><mml:semantics><mml:mrow><mml:mn>0.9924</mml:mn><mml:mo>&#xB1;</mml:mo><mml:mn>0.0020</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula>, and Correlation Coefficient (CC) of <inline-formula><mml:math id="mm5"><mml:semantics><mml:mrow><mml:mn>0.9963</mml:mn><mml:mo>&#xB1;</mml:mo><mml:mn>0.0010</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula>. It achieved a MAE of <inline-formula><mml:math id="mm6"><mml:semantics><mml:mrow><mml:msup><mml:mn>3.30</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>, RMSE of <inline-formula><mml:math id="mm7"><mml:semantics><mml:mrow><mml:msup><mml:mn>4.75</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>, <inline-formula><mml:math id="mm8"><mml:semantics><mml:msup><mml:mi>R</mml:mi><mml:mn>2</mml:mn></mml:msup></mml:semantics></mml:math></inline-formula> of 0.9915, and CC of 0.9962 on the multi-subject test set, and an average MAE of <inline-formula><mml:math id="mm9"><mml:semantics><mml:mrow><mml:mn>15.53</mml:mn><mml:mo>&#xB1;</mml:mo><mml:msup><mml:mn>1.80</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>, RMSE of <inline-formula><mml:math id="mm10"><mml:semantics><mml:mrow><mml:mn>21.72</mml:mn><mml:mo>&#xB1;</mml:mo><mml:msup><mml:mn>2.85</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>, <inline-formula><mml:math id="mm11"><mml:semantics><mml:msup><mml:mi>R</mml:mi><mml:mn>2</mml:mn></mml:msup></mml:semantics></mml:math></inline-formula> of <inline-formula><mml:math id="mm12"><mml:semantics><mml:mrow><mml:mn>0.8141</mml:mn><mml:mo>&#xB1;</mml:mo><mml:mn>0.0540</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula>, and CC of <inline-formula><mml:math id="mm13"><mml:semantics><mml:mrow><mml:mn>0.9100</mml:mn><mml:mo>&#xB1;</mml:mo><mml:mn>0.0306</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula> on the inter-subject test set. These results demonstrated that the STCCE model enabled accurate joint-angle estimation in the time&#x2013;frequency domain, contributing to a better motion intent perception for upper-limb rehabilitation.</p>
+      </abstract>
+      <kwd-group>
+        <kwd>surface electromyography</kwd>
+        <kwd>continuous angle estimation</kwd>
+        <kwd>Short-Time Fourier Transform</kwd>
+        <kwd>temporal&#x2013;channel attention</kwd>
+        <kwd>deep learning</kwd>
+      </kwd-group>
+      <funding-group>
+        <award-group>
+          <funding-source>Fundamental Research Funds for the Central Universities of China</funding-source>
+          <award-id>PA2025GDSK0060</award-id>
+        </award-group>
+        <funding-statement>The research was funded by the Fundamental Research Funds for the Central Universities of China (Grant No. PA2025GDSK0060)&#x2014;Anhui Province Key Laboratory of Digital Design and Manufacturing. All findings and results presented in this paper are by those of the authors and do not represent the funding agencies.</funding-statement>
+      </funding-group>
+    </article-meta>
+  </front>
+  <body>
+    <sec sec-type="intro" id="sec1-actuators-14-00378">
+      <title>1. Introduction</title>
+      <p>According to the World Stroke Organization (WSO), stroke is the second leading cause of death and disability worldwide [<xref ref-type="bibr" rid="B1-actuators-14-00378">1</xref>]. Upper-limb hemiparesis is one of the most common motor impairments following stroke [<xref ref-type="bibr" rid="B2-actuators-14-00378">2</xref>], and regaining upper-limb function is critical for restoring patients&#x2019; independence in daily life [<xref ref-type="bibr" rid="B3-actuators-14-00378">3</xref>]. Intelligent rehabilitation systems [<xref ref-type="bibr" rid="B4-actuators-14-00378">4</xref>,<xref ref-type="bibr" rid="B5-actuators-14-00378">5</xref>,<xref ref-type="bibr" rid="B6-actuators-14-00378">6</xref>,<xref ref-type="bibr" rid="B7-actuators-14-00378">7</xref>,<xref ref-type="bibr" rid="B8-actuators-14-00378">8</xref>], particularly upper-limb rehabilitation robots [<xref ref-type="bibr" rid="B9-actuators-14-00378">9</xref>,<xref ref-type="bibr" rid="B10-actuators-14-00378">10</xref>,<xref ref-type="bibr" rid="B11-actuators-14-00378">11</xref>,<xref ref-type="bibr" rid="B12-actuators-14-00378">12</xref>], have shown great potential in promoting neuroplasticity and functional recovery by delivering intensive, repetitive, and quantifiable training [<xref ref-type="bibr" rid="B13-actuators-14-00378">13</xref>,<xref ref-type="bibr" rid="B14-actuators-14-00378">14</xref>,<xref ref-type="bibr" rid="B15-actuators-14-00378">15</xref>,<xref ref-type="bibr" rid="B16-actuators-14-00378">16</xref>]. Achieving efficient and natural human&#x2013;robot interactions is central to improving rehabilitation outcomes, and accurately perceiving the user&#x2019;s motion intention is fundamental to this goal [<xref ref-type="bibr" rid="B17-actuators-14-00378">17</xref>].</p>
+      <p>sEMG, as an electrophysiological representation of muscle activity on the skin surface, contains rich information about limb movement intention [<xref ref-type="bibr" rid="B18-actuators-14-00378">18</xref>,<xref ref-type="bibr" rid="B19-actuators-14-00378">19</xref>]. Its non-invasive and wearable characteristics, along with its ability to reflect movement intention at an early stage, makes it particularly valuable in fields such as rehabilitation robotics, prosthetic control, and human&#x2013;machine interaction [<xref ref-type="bibr" rid="B20-actuators-14-00378">20</xref>,<xref ref-type="bibr" rid="B21-actuators-14-00378">21</xref>]. In particular, for upper-limb exoskeletons and rehabilitation robotic systems, sEMG signals are widely regarded as a crucial input source for achieving natural and compliant control [<xref ref-type="bibr" rid="B22-actuators-14-00378">22</xref>,<xref ref-type="bibr" rid="B23-actuators-14-00378">23</xref>]. Among these applications, continuously estimating joint angles is critical for assisting in the execution of various functional movements [<xref ref-type="bibr" rid="B24-actuators-14-00378">24</xref>].</p>
+      <p>In recent years, significant progress has been made in estimating joint motion information using surface sEMG. Early studies primarily focused on gesture recognition and discrete state estimation [<xref ref-type="bibr" rid="B25-actuators-14-00378">25</xref>,<xref ref-type="bibr" rid="B26-actuators-14-00378">26</xref>,<xref ref-type="bibr" rid="B27-actuators-14-00378">27</xref>]. With the advancement of research, continuous joint angle estimation has attracted increasing attention due to its ability to provide more refined motion control information [<xref ref-type="bibr" rid="B28-actuators-14-00378">28</xref>]. In terms of feature extraction, researchers have explored various approaches to obtain more expressive and task-relevant features. For example, Xiao et al. extracted multiple time-domain features, including Mean Absolute Value (MAV), Zero Crossing (ZC), Waveform Length (WL), Slope Sign Changes (SSC), and Difference Absolute Standard Deviation Value (DASDV), and demonstrated their effectiveness in joint-angle estimation tasks [<xref ref-type="bibr" rid="B29-actuators-14-00378">29</xref>]. Raj et al. used Integrated EMG (IEMG) and ZC as model inputs to estimate elbow joint displacement and velocity [<xref ref-type="bibr" rid="B30-actuators-14-00378">30</xref>]. Time&#x2013;frequency features, by simultaneously analyzing the variations of signals in both the time and frequency domains, can provide a more comprehensive description of the dynamic characteristics of sEMG signals, making them particularly suitable for decoding tasks involving non-stationary and continuous movements [<xref ref-type="bibr" rid="B31-actuators-14-00378">31</xref>]. Several comparative studies have demonstrated that the incorporation of time&#x2013;frequency information significantly improves classification accuracy and robustness in continuous motion estimation tasks [<xref ref-type="bibr" rid="B32-actuators-14-00378">32</xref>]. Wen et al. extracted latent motion information from multi-scale time&#x2013;frequency features using Variational Mode Decomposition (VMD) and Wavelet Packet Transform (WPT) and significantly improved continuous angle estimation performance through a Bidirectional LSTM (BiLSTM) network [<xref ref-type="bibr" rid="B33-actuators-14-00378">33</xref>]. Alazrai et al. employed Discrete Wavelet Transform (DWT) to construct time&#x2013;frequency representations of surface EMG signals and extracted time&#x2013;frequency features to estimate the joint angles of the wrist and fingers [<xref ref-type="bibr" rid="B34-actuators-14-00378">34</xref>]. Jiang et al. combined raw time-domain signals with frequency-domain features to achieve the high-precision continuous estimation of multi-joint angles, providing a promising solution for myoelectric prosthesis control [<xref ref-type="bibr" rid="B35-actuators-14-00378">35</xref>]. Overall, the evolution of sEMG feature extraction, from basic time-domain descriptors to time&#x2013;frequency analysis and multi-domain feature fusion, has greatly enhanced our ability to capture motion-related information embedded in the signals, laying a solid foundation for continuous joint-angle estimation.</p>
+      <p>In terms of estimation methods, advancements in machine learning and deep learning have significantly improved the accuracy of sEMG-based joint-angle estimation. Nonlinear models have demonstrated stronger fitting capabilities. For example, Zhang et al. employed the Whale Optimization Algorithm (WOA) to optimize a Support Vector Regression (SVR) model, reducing the RMSE of elbow-joint-angle estimation to <inline-formula><mml:math id="mm14"><mml:semantics><mml:mrow><mml:msup><mml:mn>10.86</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula> [<xref ref-type="bibr" rid="B36-actuators-14-00378">36</xref>]. Artificial Neural Networks (ANNs) have also been widely explored to establish nonlinear mappings between sEMG features and joint angles [<xref ref-type="bibr" rid="B37-actuators-14-00378">37</xref>,<xref ref-type="bibr" rid="B38-actuators-14-00378">38</xref>]. Subsequently, deep learning models have shown better performance. In particular, Recurrent Neural Networks (RNNs) and their variants, such as Long Short-Term Memory (LSTM) [<xref ref-type="bibr" rid="B39-actuators-14-00378">39</xref>] and BiLSTM [<xref ref-type="bibr" rid="B40-actuators-14-00378">40</xref>], have proven highly effective in modeling temporal dependencies, making them well-suited for processing temporally correlated signals like sEMG. Ruan et al. applied an LSTM-based model using multi-channel time-domain sEMG features to simultaneously estimate elbow and wrist joint angles, outperforming conventional neural networks in both accuracy and stability [<xref ref-type="bibr" rid="B41-actuators-14-00378">41</xref>]. To address the frequent synchronization issues between sEMG and joint-angle data during real-world acquisition, Ma et al. employed a BiLSTM model to estimate continuous shoulder and elbow joint movements under weakly synchronized conditions [<xref ref-type="bibr" rid="B42-actuators-14-00378">42</xref>]. Convolutional Neural Networks (CNNs) have been used to extract spatial and temporal features from multi-channel sEMG signals. Hajian et al. proposed a Two-stream multi-scale Convolutional Neural Network (TS-CNN) architecture, which directly extracts and fuses hierarchical features from raw high-density EMG signals using convolutional kernels of different scales, enabling the simultaneous estimation of elbow joint angle and velocity [<xref ref-type="bibr" rid="B43-actuators-14-00378">43</xref>]. Furthermore, due to variability in sEMG signals across individuals, various strategies have been explored to improve generalization. For example, some studies have explored fusing sEMG with EEG signals for multimodal learning [<xref ref-type="bibr" rid="B44-actuators-14-00378">44</xref>] and employed domain adaptation methods to capture subject-invariant features [<xref ref-type="bibr" rid="B45-actuators-14-00378">45</xref>]. Generally, deep learning models have gradually become the prevailing method for continuous sEMG-based joint-angle estimation and have showed significant advantages in terms of accuracy.</p>
+      <p>This study aims to develop a continuous elbow-joint-angle decoding method based on the time&#x2013;frequency features of sEMG signals. A dataset is constructed using time&#x2013;frequency features extracted by STFT. A Transformer-based [<xref ref-type="bibr" rid="B46-actuators-14-00378">46</xref>] regression model is constructed, consisting of two key modules: an independent per-channel temporal attention encoder, responsible for capturing the time&#x2013;frequency dynamics of each sEMG channel; and a cross-channel attention encoder, designed to model the spatial relationships among multiple channels. Additionally, to accelerate model convergence, a feature scaling module is introduced to amplify the input feature magnitudes. The proposed method is evaluated on a dataset including seven subjects and a total of about 103,000 samples. Evaluations were conducted using training and testing in three settings: single-subject datasets, a mixed multi-subject dataset, and a leave-one-subject-out dataset. The main contributions of this work can be summarized as follows:<list list-type="bullet"><list-item><p>This study constructs a sEMG&#x2013;elbow-angle dataset consisting of over 100,000 samples collected from seven healthy subjects, providing a valuable data resource for continuous joint-angle estimation research.</p></list-item><list-item><p>A fixed Input Scaling operation is applied to amplify the time&#x2013;frequency features, which accelerates model convergence and improves the accuracy of angle estimation.</p></list-item><list-item><p>We propose a novel STCCE, built upon a Transformer architecture, that integrates multi-scale temporal and channel attention mechanisms to effectively model the mapping from time&#x2013;frequency sEMG features to joint angles.</p></list-item></list></p>
+      <p>This paper is organized as follows: <xref ref-type="sec" rid="sec2-actuators-14-00378">Section 2</xref> provides a detailed description of the data acquisition platform, participant information, data collection procedures, and the steps for data trimming and preprocessing. <xref ref-type="sec" rid="sec3-actuators-14-00378">Section 3</xref> describes the construction of the dataset, the proposed STCCE model structure, and the implementation and training details, as well as the evaluation metrics. <xref ref-type="sec" rid="sec4-actuators-14-00378">Section 4</xref> comprehensively shows and analyzes the test results of the model under single-subject, multi-subject, and inter-subject scenarios, and compares these results to those from other related studies. <xref ref-type="sec" rid="sec5-actuators-14-00378">Section 5</xref> concludes this work and discusses its current limitations and future research opportunities.</p>
+    </sec>
+    <sec id="sec2-actuators-14-00378">
+      <title>2. Experiment Setup and Data Collection</title>
+      <sec id="sec2dot1-actuators-14-00378">
+        <title>2.1. Experiment Platform</title>
+        <p>The experiment platform setting in <xref ref-type="fig" rid="actuators-14-00378-f001">Figure 1</xref>a,b shows the sEMG and joint-angle sensors used in this study. The Myo armband (Thalmic Labs Inc., Kitchener, ON, Canada) contains eight sensors evenly distributed around the circumference. The sEMG signals are wirelessly transmitted to a computer, and real-time data at a sampling rate of 200 Hz can be obtained using the Myo Software Development Kit (SDK)v1.0-2014. For joint-angle collection, a measurement device was developed using 3D printing, as shown in <xref ref-type="fig" rid="actuators-14-00378-f001">Figure 1</xref>c. The length of the device components can be adjusted according to the subject&#x2019;s arm length to accommodate different individuals. Furthermore, a single-axis angle sensor (JY-ME02-CAN, WIT Motion, Shenzhen, China, as shown in <xref ref-type="fig" rid="actuators-14-00378-f001">Figure 1</xref>b) was equipped at the elbow joint to measure flexion-extension angles. The sampling frequency for this sensor was also set to 200 Hz. In the experiment, the device was fastened to the participant&#x2019;s arm with an elastic strap. The length of the adjustable components was set by aligning multiple fixed connection holes and sliding slots, ensuring that the angle sensor remained properly aligned with the elbow joint throughout the movement. Once aligned, the length was locked in place with bolts. This adjustment procedure was repeated for each participant.</p>
+      </sec>
+      <sec sec-type="subjects" id="sec2dot2-actuators-14-00378">
+        <title>2.2. Participants</title>
+        <p>In this study, seven healthy participants (three females and four males, 23&#x2013;27 years old) are chosen. None of the participants had a history of neurological or muscular disorders. Each participant is assigned a numerical ID from 1 to 7, and some of their information is summarized in <xref ref-type="table" rid="actuators-14-00378-t001">Table 1</xref>. Before the experiment, all participants were fully introduced to the experimental procedure and signed written informed consent forms. All the experimental procedures were approved by the Institutional Review Board (IRB) of Hefei University of Technology on 19 June 2025, with Protocol No. HFUT20250619001H.</p>
+      </sec>
+      <sec id="sec2dot3-actuators-14-00378">
+        <title>2.3. Data Acquisition</title>
+        <p>During the 6 h before the collection process, all subjects did not engage in any strenuous exercise. All the subjects were seated and instructed to remain relaxed to avoid muscle tension that could interfere with the sEMG signals. The measurement device was first adjusted to an appropriate length to ensure that the rotational center of the participant&#x2019;s elbow joint was aligned coaxially with the angle sensor. The MYO armband was worn on the upper arm, with Channel 4 positioned directly over the biceps and Channel 1 aligned with the medial head of the triceps. The specific movement process for each subject are described as follows and are illustrated in <xref ref-type="fig" rid="actuators-14-00378-f002">Figure 2</xref>.</p>
+        <list list-type="bullet">
+          <list-item>
+            <p>Preparation state: The forearm hangs naturally with the palm facing forward, and the elbow flexion angle is approximately <inline-formula><mml:math id="mm15"><mml:semantics><mml:mrow><mml:msup><mml:mn>10</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup><mml:mrow><mml:mo>&#x2013;</mml:mo></mml:mrow><mml:msup><mml:mn>20</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>.</p>
+          </list-item>
+          <list-item>
+            <p>Start mark state: The forearm is extended to <inline-formula><mml:math id="mm16"><mml:semantics><mml:msup><mml:mn>0</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:semantics></mml:math></inline-formula>.</p>
+          </list-item>
+          <list-item>
+            <p>Repeated flexion-extension: Starting from the Start mark state, perform the arm flexion and extension <italic>k</italic> times repeatedly. The maximum flexion angle is approximately 140&#xB0;&#x2013;150&#xB0;; the minimum angle is <inline-formula><mml:math id="mm17"><mml:semantics><mml:msup><mml:mn>0</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:semantics></mml:math></inline-formula> (some participants showed a brief hyperextension of the arm, with an actual angle less than <inline-formula><mml:math id="mm18"><mml:semantics><mml:msup><mml:mn>0</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:semantics></mml:math></inline-formula>; however, we still treated it as <inline-formula><mml:math id="mm19"><mml:semantics><mml:msup><mml:mn>0</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:semantics></mml:math></inline-formula>, because such a condition does not occur during rehabilitation exercises.).</p>
+          </list-item>
+          <list-item>
+            <p>End mark state: The last forearm extension to <inline-formula><mml:math id="mm20"><mml:semantics><mml:msup><mml:mn>0</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:semantics></mml:math></inline-formula> during the repetition process.</p>
+          </list-item>
+          <list-item>
+            <p>Restore to preparation state: The subject relaxes, and the elbow flexion angle is maintained at approximately <inline-formula><mml:math id="mm21"><mml:semantics><mml:mrow><mml:msup><mml:mn>10</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup><mml:mrow><mml:mo>&#x2013;</mml:mo></mml:mrow><mml:msup><mml:mn>20</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>.</p>
+          </list-item>
+        </list>
+        <p>Each completion of the above experiment process by a subject is defined as 1 record data, with <inline-formula><mml:math id="mm22"><mml:semantics><mml:mrow><mml:mi>k</mml:mi><mml:mo>=</mml:mo><mml:mn>12</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula>. Therefore, each record data contains 13 times (<inline-formula><mml:math id="mm23"><mml:semantics><mml:mrow><mml:mi>k</mml:mi><mml:mo>+</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula>) mark states. Each subject was required to perform and record 20 such records, with a 1 min rest interval between consecutive experiments to avoid muscle fatigue. It is particularly noted that we did not require the participants to perform strict speed control. Conversely, participants were instructed to perform forearm flexion and extension naturally at a comfortable speed, focusing on the feeling of muscle activation. As a result, the amount of data collected from each participant is not strictly the same.</p>
+      </sec>
+      <sec id="sec2dot4-actuators-14-00378">
+        <title>2.4. Data Trimming</title>
+        <p>Since the sEMG signals and joint-angle data are acquired independently and are not synchronized, trimming is required. For each record, we implement a Gaussian kernel function fitting on the absolute value of the sEMG signal from one channel (corresponding to the triceps), as shown in Equation (<xref ref-type="disp-formula" rid="FD1-actuators-14-00378">1</xref>). Here, <italic>K</italic> is the number of Gaussian kernel functions, which is set to 13 to match the number of mark states observed in the experiment. Each component is parameterized by its amplitude <inline-formula><mml:math id="mm24"><mml:semantics><mml:msub><mml:mi>A</mml:mi><mml:mi>k</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula>, center <inline-formula><mml:math id="mm25"><mml:semantics><mml:msub><mml:mi>&#x3BC;</mml:mi><mml:mi>k</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula>, and standard deviation <inline-formula><mml:math id="mm26"><mml:semantics><mml:msub><mml:mi>&#x3C3;</mml:mi><mml:mi>k</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula>, representing the weight, position, and spread of the <italic>k</italic>-th Gaussian kernel, respectively. The parameters (<inline-formula><mml:math id="mm27"><mml:semantics><mml:msubsup><mml:mrow><mml:mo>[</mml:mo><mml:msub><mml:mi>A</mml:mi><mml:mi>k</mml:mi></mml:msub><mml:mo>,</mml:mo><mml:msub><mml:mi>&#x3BC;</mml:mi><mml:mi>k</mml:mi></mml:msub><mml:mo>,</mml:mo><mml:msub><mml:mi>&#x3C3;</mml:mi><mml:mi>k</mml:mi></mml:msub><mml:mo>]</mml:mo></mml:mrow><mml:mrow><mml:mi>k</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>K</mml:mi></mml:msubsup></mml:semantics></mml:math></inline-formula>) are estimated using a nonlinear least squares fitting method to minimize the error between the fitted curve <inline-formula><mml:math id="mm28"><mml:semantics><mml:msubsup><mml:mrow><mml:mo>(</mml:mo><mml:msub><mml:mi>x</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>,</mml:mo><mml:mi>f</mml:mi><mml:mrow><mml:mo>(</mml:mo><mml:msub><mml:mi>x</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>)</mml:mo></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>N</mml:mi></mml:msubsup></mml:semantics></mml:math></inline-formula> and the observed data <inline-formula><mml:math id="mm29"><mml:semantics><mml:msubsup><mml:mrow><mml:mo>(</mml:mo><mml:msub><mml:mi>x</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>,</mml:mo><mml:msub><mml:mi>y</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>)</mml:mo></mml:mrow><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>N</mml:mi></mml:msubsup></mml:semantics></mml:math></inline-formula>, as shown in Equation (<xref ref-type="disp-formula" rid="FD2-actuators-14-00378">2</xref>). Based on the identified start and end marker state index, all irrelevant data before the first start marker and after the last end marker are deleted.<disp-formula id="FD1-actuators-14-00378"><label>(1)</label><mml:math id="mm30" display="block"><mml:semantics><mml:mrow><mml:mi>f</mml:mi><mml:mrow><mml:mo>(</mml:mo><mml:mi>x</mml:mi><mml:mo>)</mml:mo></mml:mrow><mml:mo>=</mml:mo><mml:munderover><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>k</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>K</mml:mi></mml:munderover><mml:msub><mml:mi>A</mml:mi><mml:mi>k</mml:mi></mml:msub><mml:mo>&#xB7;</mml:mo><mml:mo form="prefix">exp</mml:mo><mml:mfenced separators="" open="(" close=")"><mml:mo>&#x2212;</mml:mo><mml:mstyle scriptlevel="0" displaystyle="true"><mml:mfrac><mml:msup><mml:mrow><mml:mo>(</mml:mo><mml:mi>x</mml:mi><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi>&#x3BC;</mml:mi><mml:mi>k</mml:mi></mml:msub><mml:mo>)</mml:mo></mml:mrow><mml:mn>2</mml:mn></mml:msup><mml:mrow><mml:mn>2</mml:mn><mml:msubsup><mml:mi>&#x3C3;</mml:mi><mml:mi>k</mml:mi><mml:mn>2</mml:mn></mml:msubsup></mml:mrow></mml:mfrac></mml:mstyle></mml:mfenced></mml:mrow></mml:semantics></mml:math></disp-formula><disp-formula id="FD2-actuators-14-00378"><label>(2)</label><mml:math id="mm31" display="block"><mml:semantics><mml:mrow><mml:munder><mml:mo movablelimits="true" form="prefix">min</mml:mo><mml:mrow><mml:mo>{</mml:mo><mml:msub><mml:mi>A</mml:mi><mml:mi>k</mml:mi></mml:msub><mml:mo>,</mml:mo><mml:msub><mml:mi>&#x3BC;</mml:mi><mml:mi>k</mml:mi></mml:msub><mml:mo>,</mml:mo><mml:msub><mml:mi>&#x3C3;</mml:mi><mml:mi>k</mml:mi></mml:msub><mml:mo>}</mml:mo></mml:mrow></mml:munder><mml:munderover><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>N</mml:mi></mml:munderover><mml:msup><mml:mfenced separators="" open="(" close=")"><mml:msub><mml:mi>y</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>&#x2212;</mml:mo><mml:mi>f</mml:mi><mml:mrow><mml:mo>(</mml:mo><mml:msub><mml:mi>x</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>)</mml:mo></mml:mrow></mml:mfenced><mml:mn>2</mml:mn></mml:msup></mml:mrow></mml:semantics></mml:math></disp-formula></p>
+        <p>For angle data processing, we identified the index of 13 local minima. Similar to the sEMG processing, data outside the first and last minima are trimmed to match the sEMG signals. It should be noted that what we have achieved is not a strict temporal synchronization, but rather an alignment in terms of effect. That is, when the forearm was fully extended, the activation of the triceps muscle reached its peak.</p>
+      </sec>
+      <sec id="sec2dot5-actuators-14-00378">
+        <title>2.5. Data Preprocessing</title>
+        <p>The sEMG signals collected from the MYO armband are internally processed and normalized to the range of [&#x2212;1, 1], with a built-in 50 Hz notch filter integrated to effectively suppress power line interference. Subsequently, to remove low-frequency noise and baseline drift, a 20 Hz high-pass filter (fourth-order Butterworth) is applied to the signal, thereby preserving high-frequency sEMG features that are more physiologically meaningful. The angle data collected in this study theoretically share the same sampling frequency as the sEMG signals, but they are trimmed. Therefore, to ensure precise alignment between them, we applied interpolation to the angle data, and no additional processing is implemented.</p>
+      </sec>
+    </sec>
+    <sec id="sec3-actuators-14-00378">
+      <title>3. Method</title>
+      <sec id="sec3dot1-actuators-14-00378">
+        <title>3.1. Dataset Construction</title>
+        <p>Considering the non-stationarity of sEMG signals in the time domain, we do not adopt this approach of relying solely on time-domain features. Instead, STFT is applied to each of the 8 sEMG channels individually to capture the time&#x2013;frequency characteristics of the signals, as shown in Equations  (<xref ref-type="disp-formula" rid="FD3-actuators-14-00378">3</xref>) and (<xref ref-type="disp-formula" rid="FD4-actuators-14-00378">4</xref>).<disp-formula id="FD3-actuators-14-00378"><label>(3)</label><mml:math id="mm32" display="block"><mml:semantics><mml:mrow><mml:mi>X</mml:mi><mml:mrow><mml:mo>(</mml:mo><mml:mi>m</mml:mi><mml:mo>,</mml:mo><mml:mi>i</mml:mi><mml:mo>)</mml:mo></mml:mrow><mml:mo>=</mml:mo><mml:munderover><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>n</mml:mi><mml:mo>=</mml:mo><mml:mn>0</mml:mn></mml:mrow><mml:mrow><mml:mi>N</mml:mi><mml:mo>&#x2212;</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:munderover><mml:mi>x</mml:mi><mml:mrow><mml:mo>[</mml:mo><mml:mi>n</mml:mi><mml:mo>+</mml:mo><mml:mi>m</mml:mi><mml:mi>H</mml:mi><mml:mo>]</mml:mo></mml:mrow><mml:mo>&#xB7;</mml:mo><mml:mi>w</mml:mi><mml:mrow><mml:mo>[</mml:mo><mml:mi>n</mml:mi><mml:mo>]</mml:mo></mml:mrow><mml:mo>&#xB7;</mml:mo><mml:msup><mml:mi>e</mml:mi><mml:mrow><mml:mo>&#x2212;</mml:mo><mml:mi>j</mml:mi><mml:mstyle scriptlevel="0" displaystyle="true"><mml:mfrac><mml:mrow><mml:mn>2</mml:mn><mml:mi>&#x3C0;</mml:mi></mml:mrow><mml:mi>N</mml:mi></mml:mfrac></mml:mstyle><mml:mi>i</mml:mi><mml:mi>n</mml:mi></mml:mrow></mml:msup></mml:mrow></mml:semantics></mml:math></disp-formula><disp-formula id="FD4-actuators-14-00378"><label>(4)</label><mml:math id="mm33" display="block"><mml:semantics><mml:mrow><mml:mi>A</mml:mi><mml:mrow><mml:mo>(</mml:mo><mml:mi>m</mml:mi><mml:mo>,</mml:mo><mml:mi>i</mml:mi><mml:mo>)</mml:mo></mml:mrow><mml:mo>=</mml:mo><mml:mfenced separators="" open="|" close="|"><mml:mi>X</mml:mi><mml:mo>(</mml:mo><mml:mi>m</mml:mi><mml:mo>,</mml:mo><mml:mi>i</mml:mi><mml:mo>)</mml:mo></mml:mfenced></mml:mrow></mml:semantics></mml:math></disp-formula></p>
+        <p>The parameters are defined as follows: <inline-formula><mml:math id="mm34"><mml:semantics><mml:mrow><mml:mi>x</mml:mi><mml:mo>[</mml:mo><mml:mi>n</mml:mi><mml:mo>]</mml:mo></mml:mrow></mml:semantics></mml:math></inline-formula> denotes the raw EMG signal, <inline-formula><mml:math id="mm35"><mml:semantics><mml:mrow><mml:mi>w</mml:mi><mml:mo>[</mml:mo><mml:mi>n</mml:mi><mml:mo>]</mml:mo></mml:mrow></mml:semantics></mml:math></inline-formula> is the window function, <italic>N</italic> is the window length (the number of sampling points per frame), and <italic>H</italic> is the frame shift, representing the sliding step size between adjacent frames. <italic>m</italic> denotes the time frame index, and <italic>i</italic> is the frequency index. <inline-formula><mml:math id="mm36"><mml:semantics><mml:mrow><mml:mi>X</mml:mi><mml:mo>(</mml:mo><mml:mi>m</mml:mi><mml:mo>,</mml:mo><mml:mi>i</mml:mi><mml:mo>)</mml:mo></mml:mrow></mml:semantics></mml:math></inline-formula> represents the complex spectral coefficient at the <italic>i</italic>-th frequency in the <italic>m</italic>-th frame. In this study, the Hanning window is used as the window function, with a window length of 40 data points. To ensure spectral continuity of frequency domain features, a 75% overlap is applied between frames, resulting in a frame shift of 10 data points. We then extract the magnitude of each frequency component after the STFT as the features. And a sequence of 7 consecutive windows is used as the input. Each input has a shape of <inline-formula><mml:math id="mm37"><mml:semantics><mml:mrow><mml:mo>[</mml:mo><mml:mi>W</mml:mi><mml:mo>,</mml:mo><mml:mi>C</mml:mi><mml:mo>,</mml:mo><mml:mi>A</mml:mi><mml:mo>]</mml:mo></mml:mrow></mml:semantics></mml:math></inline-formula>, where <italic>W</italic> is the window dimension, <italic>C</italic> is the channel dimension, and <italic>A</italic> is the frequency magnitude dimension. The corresponding output is a single angle value aligned with the end timestamp of the input EMG segment.</p>
+        <p>It should be noted that, although the number of actions collected from each subject is the same, the speed of the actions varied. Therefore, the signal lengths of each subject are different, and, consequently, the sizes of their data sets are also different, as shown in <xref ref-type="table" rid="actuators-14-00378-t002">Table 2</xref>. All datasets are split into training, validation, and test sets in a ratio of 0.7:0.15:0.15. To eliminate temporal dependencies within the data, a random partitioning strategy is adopted. In addition, we construct a mixed dataset containing data from all subjects, as well as leave-one-subject-out (LOSO) datasets for each subject, to evaluate the proposed method&#x2019;s performance in both multi-subject and inter-subject scenarios.</p>
+      </sec>
+      <sec id="sec3dot2-actuators-14-00378">
+        <title>3.2. Proposed Model</title>
+        <p>Considering the significant non-stationarity and distributional differences of sEMG signals across both temporal and channel dimensions, this study proposes a STCCE model for the continuous estimation of upper-limb elbow joint angles. The model fully leverages the time&#x2013;frequency features of sEMG and the inter-channel correlations, integrating the global modeling capability of the Transformer Encoder architecture with the adaptive properties of attention mechanisms. The overall structure is illustrated in <xref ref-type="fig" rid="actuators-14-00378-f003">Figure 3</xref>, and the main modules are described as follows.</p>
+        <sec id="sec3dot2dot1-actuators-14-00378">
+          <title>3.2.1. Input Scaling</title>
+          <p>We visualized the distribution of all input features from the constructed dataset after flattening, as shown in <xref ref-type="fig" rid="actuators-14-00378-f004">Figure 4</xref>. In this figure, the horizontal axis is divided into many equal-width bins, each representing a range of amplitude values of the time&#x2013;frequency features. The vertical axis represents the ratio of the frequency to bin width. The frequency distribution histogram illustrates that the time&#x2013;frequency amplitudes of the sEMG signals are highly concentrated within a narrow range around zero. Such numerical imbalance may adversely affect gradient propagation and model optimization, especially in the early training stages. To address this issue, a fixed linear scaling operation is applied to the raw time&#x2013;frequency features extracted by STFT. This operation preserves the original distribution shape of the features while amplifying their magnitude distribution, thereby enhancing the numerical expressiveness of the inputs. As a result, the Input Scaling facilitates more stable gradient propagation and accelerates model convergence during training.</p>
+        </sec>
+        <sec id="sec3dot2dot2-actuators-14-00378">
+          <title>3.2.2. Per-Channel Temporal Attention Encoder</title>
+          <p>Considering the relative independence of sEMG signals across different channels, the model first performs separate encoding for each channel. Specifically, for the time-series input of each channel, a linear layer is applied to map the input into a high-dimensional representation space, followed by positional encoding to retain temporal order information. The encoded sequence is then modeled using a stack of Transformer Encoder layers. To more effectively extract information from a key frame, an attention-based temporal weighted pooling mechanism is further introduced to adaptively model the importance of different time frames, thereby compressing the feature into a single-channel.</p>
+        </sec>
+        <sec id="sec3dot2dot3-actuators-14-00378">
+          <title>3.2.3. Cross-Channel Attention Encoder</title>
+          <p>The high-dimensional representations of all channels obtained in the per-channel temporal attention encoder are concatenated to form a parallel channel feature, which is then put into the second-stage cross-channel attention encoder. This module is designed to model the synergistic relationships among multiple sEMG channels and further extract fused features along the channel dimension. To more precisely control the weight of each channel during the fusion stage, a channel attention pooling mechanism, similar to the temporal one described earlier, is employed. This mechanism adaptively integrates channel features by computing attention-based channel importance weights.</p>
+        </sec>
+        <sec id="sec3dot2dot4-actuators-14-00378">
+          <title>3.2.4. Regression Head</title>
+          <p>The fused channel features are put into a regression head, which consists of two fully connected layers for nonlinear transformation, ultimately producing a one-dimensional angle estimation output. A ReLU activation function and a dropout mechanism are applied between the two linear layers to prevent overfitting and enhance the model&#x2019;s generalization capability.</p>
+        </sec>
+      </sec>
+      <sec id="sec3dot3-actuators-14-00378">
+        <title>3.3. Implementation and Training</title>
+        <p>The proposed STCCE network architecture was implemented in a PyTorch 2.7.1-based environment, with all model training and analysis conducted on an NVIDIA RTX 3080 Ti GPU (NVIDIA, Santa Clara, CA, USA). In terms of model design, the Input Scaling is fixed at a value of 50. The Per-Channel Temporal Attention Encoder consists of 2 stacked Transformer Encoder layers, with independent parameters for each channel. Similarly, the Cross-Channel Attention Encoder employs two stacked Transformer encoder layers to enhance inter-channel modeling. Each encoder uses a feature dimension of 512 to improve the model&#x2019;s representational capacity and nonlinear fitting ability. Additionally, dropout operations with a dropout rate of 0.2 are applied throughout all encoder layers and the MLP regression head to prevent overfitting.</p>
+        <p>During model training, the network weights are updated using the Adaptive Moment Estimation (Adam) optimizer through backpropagation, with a fixed learning rate of <inline-formula><mml:math id="mm38"><mml:semantics><mml:mrow><mml:mn>1</mml:mn><mml:mo>&#xD7;</mml:mo><mml:msup><mml:mn>10</mml:mn><mml:mrow><mml:mo>&#x2212;</mml:mo><mml:mn>5</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula> and no learning rate decay strategy applied. The exponential decay rates for the first and second moment estimates in Adam were set to <inline-formula><mml:math id="mm39"><mml:semantics><mml:mrow><mml:msub><mml:mi>&#x3B2;</mml:mi><mml:mn>1</mml:mn></mml:msub><mml:mo>=</mml:mo><mml:mn>0.9</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula> and <inline-formula><mml:math id="mm40"><mml:semantics><mml:mrow><mml:msub><mml:mi>&#x3B2;</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mo>=</mml:mo><mml:mn>0.999</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula>, respectively. The batch size is set to 64, and the number of training epochs is set to 500.</p>
+        <p>To comprehensively evaluate the performance of the STCCE model, we first construct individualized models for each subject by training separately on their respective datasets in order to assess intra-subject performance. Next, we combine the dataset from all subjects to train a unified model, thereby evaluating the performance in multi-subject setting. Finally, to evaluate the model&#x2019;s inter-subject generalization capability, we employ a leave-one-subject-out strategy: all data from one subject are reserved as the validation and test sets (1:1), while the data from the other subjects are combined to form the training set.</p>
+      </sec>
+      <sec id="sec3dot4-actuators-14-00378">
+        <title>3.4. Evaluation Metric</title>
+        <p>To evaluate the proposed method, 4 commonly used regression performance metrics are adopted: Mean Absolute Error (MAE), Root Mean Square Error (RMSE), Coefficient of Determination (<inline-formula><mml:math id="mm41"><mml:semantics><mml:msup><mml:mi>R</mml:mi><mml:mn>2</mml:mn></mml:msup></mml:semantics></mml:math></inline-formula>), and Pearson Correlation Coefficient (CC), as defined in Equations (<xref ref-type="disp-formula" rid="FD5-actuators-14-00378">5</xref>)&#x2013;(<xref ref-type="disp-formula" rid="FD8-actuators-14-00378">8</xref>). MAE and RMSE reflect the overall error magnitude; <inline-formula><mml:math id="mm42"><mml:semantics><mml:msup><mml:mi>R</mml:mi><mml:mn>2</mml:mn></mml:msup></mml:semantics></mml:math></inline-formula> shows the performance of regression, with a range of [0, 1], where a value closer to 1 indicate stronger explanatory power of the model. CC quantifies the linear correlation between the predicted and true data, ranging from &#x2212;1 to 1, where 1 indicates positive correlation, 0 indicates no correlation, and &#x2212;1 indicates negative correlation.<disp-formula id="FD5-actuators-14-00378"><label>(5)</label><mml:math id="mm43" display="block"><mml:semantics><mml:mrow><mml:mi>MAE</mml:mi><mml:mo>=</mml:mo><mml:mstyle scriptlevel="0" displaystyle="true"><mml:mfrac><mml:mn>1</mml:mn><mml:mi>N</mml:mi></mml:mfrac></mml:mstyle><mml:munderover><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>N</mml:mi></mml:munderover><mml:mfenced separators="" open="|" close="|"><mml:msub><mml:mi>y</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi>x</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:mfenced></mml:mrow></mml:semantics></mml:math></disp-formula><disp-formula id="FD6-actuators-14-00378"><label>(6)</label><mml:math id="mm44" display="block"><mml:semantics><mml:mrow><mml:mi>RMSE</mml:mi><mml:mo>=</mml:mo><mml:msqrt><mml:mrow><mml:mstyle scriptlevel="0" displaystyle="true"><mml:mfrac><mml:mn>1</mml:mn><mml:mi>N</mml:mi></mml:mfrac></mml:mstyle><mml:munderover><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>N</mml:mi></mml:munderover><mml:msup><mml:mrow><mml:mo>(</mml:mo><mml:msub><mml:mi>y</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi>x</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>)</mml:mo></mml:mrow><mml:mn>2</mml:mn></mml:msup></mml:mrow></mml:msqrt></mml:mrow></mml:semantics></mml:math></disp-formula><disp-formula id="FD7-actuators-14-00378"><label>(7)</label><mml:math id="mm45" display="block"><mml:semantics><mml:mrow><mml:msup><mml:mi>R</mml:mi><mml:mn>2</mml:mn></mml:msup><mml:mo>=</mml:mo><mml:mn>1</mml:mn><mml:mo>&#x2212;</mml:mo><mml:mstyle scriptlevel="0" displaystyle="true"><mml:mfrac><mml:mrow><mml:msubsup><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>N</mml:mi></mml:msubsup><mml:msup><mml:mrow><mml:mo>(</mml:mo><mml:msub><mml:mi>x</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi>y</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>)</mml:mo></mml:mrow><mml:mn>2</mml:mn></mml:msup></mml:mrow><mml:mrow><mml:msubsup><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>N</mml:mi></mml:msubsup><mml:msup><mml:mrow><mml:mo>(</mml:mo><mml:msub><mml:mi>x</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>&#x2212;</mml:mo><mml:mover accent="true"><mml:mi>x</mml:mi><mml:mo>&#xAF;</mml:mo></mml:mover><mml:mo>)</mml:mo></mml:mrow><mml:mn>2</mml:mn></mml:msup></mml:mrow></mml:mfrac></mml:mstyle></mml:mrow></mml:semantics></mml:math></disp-formula><disp-formula id="FD8-actuators-14-00378"><label>(8)</label><mml:math id="mm46" display="block"><mml:semantics><mml:mrow><mml:mi>CC</mml:mi><mml:mo>=</mml:mo><mml:mstyle scriptlevel="0" displaystyle="true"><mml:mfrac><mml:mrow><mml:msubsup><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>N</mml:mi></mml:msubsup><mml:mrow><mml:mo>(</mml:mo><mml:msub><mml:mi>x</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>&#x2212;</mml:mo><mml:mover accent="true"><mml:mi>x</mml:mi><mml:mo>&#xAF;</mml:mo></mml:mover><mml:mo>)</mml:mo></mml:mrow><mml:mrow><mml:mo>(</mml:mo><mml:msub><mml:mi>y</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>&#x2212;</mml:mo><mml:mover accent="true"><mml:mi>y</mml:mi><mml:mo>&#xAF;</mml:mo></mml:mover><mml:mo>)</mml:mo></mml:mrow></mml:mrow><mml:mrow><mml:msqrt><mml:mrow><mml:msubsup><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>N</mml:mi></mml:msubsup><mml:msup><mml:mrow><mml:mo>(</mml:mo><mml:msub><mml:mi>x</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>&#x2212;</mml:mo><mml:mover accent="true"><mml:mi>x</mml:mi><mml:mo>&#xAF;</mml:mo></mml:mover><mml:mo>)</mml:mo></mml:mrow><mml:mn>2</mml:mn></mml:msup></mml:mrow></mml:msqrt><mml:mo>&#xB7;</mml:mo><mml:msqrt><mml:mrow><mml:msubsup><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>N</mml:mi></mml:msubsup><mml:msup><mml:mrow><mml:mo>(</mml:mo><mml:msub><mml:mi>y</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>&#x2212;</mml:mo><mml:mover accent="true"><mml:mi>y</mml:mi><mml:mo>&#xAF;</mml:mo></mml:mover><mml:mo>)</mml:mo></mml:mrow><mml:mn>2</mml:mn></mml:msup></mml:mrow></mml:msqrt></mml:mrow></mml:mfrac></mml:mstyle></mml:mrow></mml:semantics></mml:math></disp-formula>
+        where <inline-formula><mml:math id="mm47"><mml:semantics><mml:msub><mml:mi>x</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula> denotes the ground truth angle of the <italic>i</italic>-th sample, <inline-formula><mml:math id="mm48"><mml:semantics><mml:msub><mml:mi>y</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:semantics></mml:math></inline-formula> denotes the corresponding predicted value, <inline-formula><mml:math id="mm49"><mml:semantics><mml:mover accent="true"><mml:mi>x</mml:mi><mml:mo>&#xAF;</mml:mo></mml:mover></mml:semantics></mml:math></inline-formula> and <inline-formula><mml:math id="mm50"><mml:semantics><mml:mover accent="true"><mml:mi>y</mml:mi><mml:mo>&#xAF;</mml:mo></mml:mover></mml:semantics></mml:math></inline-formula> represent the mean values of all ground truth and predicted values, respectively, and <italic>N</italic> denotes the total number of samples in the test set.</p>
+      </sec>
+    </sec>
+    <sec sec-type="results" id="sec4-actuators-14-00378">
+      <title>4. Results and Discussion</title>
+      <p>In this section, we present the results of elbow joint angle estimation using the proposed method under three scenarios: single-subject, multi-subject, and inter-subject. In the multi-subject, we further discuss the effect of the Input Scaling module on the training performance of the STCCE. Finally, the results are quantitatively compared and analyzed using evaluation metrics, and the model&#x2019;s performance is benchmarked against some existing methods.</p>
+      <sec id="sec4dot1-actuators-14-00378">
+        <title>4.1. Single-Subject</title>
+        <p>To evaluate the model&#x2019;s ability to learn the mapping between sEMG signals and elbow joint angles within individual subjects, experiments were first conducted in single-subject training and testing scenarios. <xref ref-type="fig" rid="actuators-14-00378-f005">Figure 5</xref> illustrates the training and validation loss curves for the seven individual models. The black line represents the training loss, while the dark blue line represents the validation loss. It can be observed that the model converges rapidly without signs of overfitting. <xref ref-type="fig" rid="actuators-14-00378-f006">Figure 6</xref> illustrates the variation trends of the MAE and RMSE on the validation set during training for individually trained models corresponding to 7 subjects. It can be observed that the errors for all the subjects decrease rapidly in the early training stages and gradually stabilize. Although there are slight differences in initial error levels and convergence speeds among subjects, both MAE and RMSE remain at low levels.</p>
+        <p><xref ref-type="table" rid="actuators-14-00378-t003">Table 3</xref> shows the evaluation results under this setting. The seven subjects achieved a MAE of <inline-formula><mml:math id="mm51"><mml:semantics><mml:mrow><mml:mn>2.96</mml:mn><mml:mo>&#xB1;</mml:mo><mml:msup><mml:mn>0.24</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>, RMSE of <inline-formula><mml:math id="mm52"><mml:semantics><mml:mrow><mml:mn>4.41</mml:mn><mml:mo>&#xB1;</mml:mo><mml:msup><mml:mn>0.45</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>, <inline-formula><mml:math id="mm53"><mml:semantics><mml:msup><mml:mi>R</mml:mi><mml:mn>2</mml:mn></mml:msup></mml:semantics></mml:math></inline-formula> of <inline-formula><mml:math id="mm54"><mml:semantics><mml:mrow><mml:mn>0.9924</mml:mn><mml:mo>&#xB1;</mml:mo><mml:mn>0.0020</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula>, and CC of <inline-formula><mml:math id="mm55"><mml:semantics><mml:mrow><mml:mn>0.9963</mml:mn><mml:mo>&#xB1;</mml:mo><mml:mn>0.0010</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula> on the test set. These demonstrate that the proposed STCCE model achieves high estimation accuracy and consistency in the single-subject scenario.</p>
+      </sec>
+      <sec id="sec4dot2-actuators-14-00378">
+        <title>4.2. Multi-Subject</title>
+        <p>To further evaluate the model&#x2019;s performance in multi-subject scenarios, training experiment using data from multiple subjects was conducted. Similar to the single-subject training process, both training and validation loss converge rapidly, and the validation error eventually stabilized without signs of overfitting, as shown in <xref ref-type="fig" rid="actuators-14-00378-f007">Figure 7</xref>. <xref ref-type="table" rid="actuators-14-00378-t004">Table 4</xref> presents the evaluation metrics under the multi-subject training scenario, with a MAE of <inline-formula><mml:math id="mm56"><mml:semantics><mml:mrow><mml:msup><mml:mn>3.30</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>, RMSE of <inline-formula><mml:math id="mm57"><mml:semantics><mml:mrow><mml:msup><mml:mn>4.75</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>, <inline-formula><mml:math id="mm58"><mml:semantics><mml:msup><mml:mi>R</mml:mi><mml:mn>2</mml:mn></mml:msup></mml:semantics></mml:math></inline-formula> of 0.9915, and CC of 0.9962 on the test set. The results are similar to those obtained in the single-subject scenario, indicating that the proposed method maintains high estimation accuracy even in multi-subject settings. To further visualize the elbow angle estimation performance, a segment of continuous data are randomly selected for comparison, as shown in <xref ref-type="fig" rid="actuators-14-00378-f008">Figure 8</xref>. It can be observed that the estimated values closely match the ground truth, demonstrating the model&#x2019;s excellent accuracy and stability in angle estimation.</p>
+        <p>To evaluate the effectiveness of the Input Scaling module during training, this section compares the training and validation loss with and without the module. As shown in <xref ref-type="fig" rid="actuators-14-00378-f009">Figure 9</xref>, the model incorporating the Input Scaling converges more rapidly in the early stages of training, exhibits more stable validation loss throughout, and ultimately achieves a lower final loss than the model without the module. Obviously, in the later stages of training, the model without Input Scaling continues to show a decreasing training loss, while the validation loss has already converged, resulting in an increasing gap between the two. In contrast, the model with Input Scaling maintains consistent trends in both training and validation losses, with both converging to the lower values. These findings indicate that the Input Scaling module not only accelerates convergence, but also improves the model&#x2019;s regression performance and enhances generalization capability.</p>
+      </sec>
+      <sec id="sec4dot3-actuators-14-00378">
+        <title>4.3. Inter-Subject</title>
+        <p>In the inter-subject scenario, the LOSO cross-validation strategy is adopted, where data from one subject are entirely excluded for validation and testing in each round, while the remaining subjects&#x2019; data are used for training. This setting is intended to evaluate the model&#x2019;s generalization ability to unseen individuals. To avoid overfitting, an early stopping mechanism was employed, and the number of training epochs was limited to fewer than 15.</p>
+        <p><xref ref-type="fig" rid="actuators-14-00378-f010">Figure 10</xref> presents the test results of the model corresponding to L3. As shown in <xref ref-type="table" rid="actuators-14-00378-t005">Table 5</xref>, compared to the single-subject and multi-subject tasks, the estimation accuracy in the cross-subject scenario declined, with an average MAE of <inline-formula><mml:math id="mm59"><mml:semantics><mml:mrow><mml:mn>15.62</mml:mn><mml:mo>&#xB1;</mml:mo><mml:msup><mml:mn>1.73</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>, RMSE of <inline-formula><mml:math id="mm60"><mml:semantics><mml:mrow><mml:mn>21.79</mml:mn><mml:mo>&#xB1;</mml:mo><mml:msup><mml:mn>2.76</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>, <inline-formula><mml:math id="mm61"><mml:semantics><mml:msup><mml:mi>R</mml:mi><mml:mn>2</mml:mn></mml:msup></mml:semantics></mml:math></inline-formula> of <inline-formula><mml:math id="mm62"><mml:semantics><mml:mrow><mml:mn>0.8128</mml:mn><mml:mo>&#xB1;</mml:mo><mml:mn>0.0532</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula>, and CC of <inline-formula><mml:math id="mm63"><mml:semantics><mml:mrow><mml:mn>0.9114</mml:mn><mml:mo>&#xB1;</mml:mo><mml:mn>0.0317</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula> on the test set. Specifically, RMSE and MAE increased significantly, and <inline-formula><mml:math id="mm64"><mml:semantics><mml:msup><mml:mi>R</mml:mi><mml:mn>2</mml:mn></mml:msup></mml:semantics></mml:math></inline-formula> and CC exhibited greater fluctuations. These results indicate that substantial differences exist in the distribution of sEMG signals across subjects, and the current model has not yet fully captured the common representations of inter-subjects within the time&#x2013;frequency feature space.</p>
+        <p>The notable decline in inter-subject performance is primarily attributed to the differences in sEMG signals across individuals, including variations in amplitude distribution, time&#x2013;frequency patterns, and movement execution. These discrepancies cause the model to learn subject-dependent features during training, which limits its generalization ability when tested on unseen individuals. To address this issue, future work may consider incorporating strategies with stronger generalization capabilities to enhance model robustness to unseen subjects. On one hand, normalization methods (e.g., z-score normalization) can help reduce inter-subject amplitude variance. On the other hand, domain adaptation techniques (e.g., Transfer Component Analysis (TCA) [<xref ref-type="bibr" rid="B47-actuators-14-00378">47</xref>], Domain-Adversarial Neural Network (DANN) [<xref ref-type="bibr" rid="B48-actuators-14-00378">48</xref>]) may be employed to align feature distributions across subjects.</p>
+      </sec>
+      <sec id="sec4dot4-actuators-14-00378">
+        <title>4.4. Compared to Other Methods</title>
+        <p>To enable a rigorous and consistent comparison, we reimplemented and evaluated the commonly used LSTM and BiLSTM models on our dataset using identical input features and evaluation protocols. <xref ref-type="table" rid="actuators-14-00378-t006">Table 6</xref> summarizes the average performance under three experimental scenarios: single-subject, multi-subject, and inter-subject estimation. All methods were trained and tested under the same settings.</p>
+        <p>As shown in <xref ref-type="table" rid="actuators-14-00378-t006">Table 6</xref>, the proposed STCCE model achieves the best overall performance across all evaluation metrics, including MAE, RMSE, <inline-formula><mml:math id="mm65"><mml:semantics><mml:msup><mml:mi>R</mml:mi><mml:mn>2</mml:mn></mml:msup></mml:semantics></mml:math></inline-formula>, and CC, under the three scenarios. In the single-subject and multi-subject settings, STCCE exhibits significant improvements over LSTM and BiLSTM, with notably lower estimation errors and stronger consistency with the ground truth, reflecting superior accuracy and stability. Although the inter-subject scenario presents greater challenges due to individual variability, STCCE still maintains a consistent advantage, outperforming the baselines across all metrics. However, the margin of improvement is less pronounced in this case, suggesting that, while the model generalizes well across subjects, inter-subject differences remain a limiting factor. These results collectively confirm the robustness and generalization ability of STCCE across diverse experimental conditions.</p>
+        <p>To further verify the statistical significance of the performance improvement, we conducted paired <italic>t</italic>-tests between STCCE and the baseline models based on MAE, as shown in <xref ref-type="table" rid="actuators-14-00378-t007">Table 7</xref>. It is worth noting that, in the single-subject and inter-subject scenarios, one MAE value is computed per model for each subject, and these paired values are used to perform the <italic>t</italic>-test. In contrast, the multi-subject results are obtained through five-fold cross-validation, and the averaged MAE of each fold is used as a sample, resulting in five paired values per comparison. The results demonstrate that STCCE significantly outperforms both LSTM and BiLSTM across all three evaluation scenarios. Specifically, in the single-subject and multi-subject settings, extremely high t-statistics (<inline-formula><mml:math id="mm66"><mml:semantics><mml:mrow><mml:mi>T</mml:mi><mml:mo>&gt;</mml:mo><mml:mn>15</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula>) and <italic>p</italic>-values below <inline-formula><mml:math id="mm67"><mml:semantics><mml:mrow><mml:mn>1</mml:mn><mml:mo>&#xD7;</mml:mo><mml:msup><mml:mrow><mml:mn>10</mml:mn></mml:mrow><mml:mrow><mml:mo>&#x2212;</mml:mo><mml:mn>5</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula> indicate strong statistical significance, even in the more challenging inter-subject scenario, where individual variability is higher. The improvements in STCCE over LSTM (<inline-formula><mml:math id="mm68"><mml:semantics><mml:mrow><mml:mi>T</mml:mi><mml:mo>=</mml:mo><mml:mn>3.718</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula>, <inline-formula><mml:math id="mm69"><mml:semantics><mml:mrow><mml:mi>p</mml:mi><mml:mo>=</mml:mo><mml:mn>0.00494</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula>) and BiLSTM (<inline-formula><mml:math id="mm70"><mml:semantics><mml:mrow><mml:mi>T</mml:mi><mml:mo>=</mml:mo><mml:mn>3.73</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula>, <inline-formula><mml:math id="mm71"><mml:semantics><mml:mrow><mml:mi>p</mml:mi><mml:mo>=</mml:mo><mml:mn>0.00487</mml:mn></mml:mrow></mml:semantics></mml:math></inline-formula>) remain statistically significant. These statistical results further show the reliability and robustness of the proposed STCCE model, confirming its superiority over the baselines under various testing conditions.</p>
+      </sec>
+    </sec>
+    <sec sec-type="conclusions" id="sec5-actuators-14-00378">
+      <title>5. Conclusions</title>
+      <p>This study focuses on the continuous estimation of upper-limb elbow joint angles driven by sEMG signals and proposes a regression method based on time&#x2013;frequency domain features. To address the non-stationarity and multi-channel distribution variability of sEMG signals, STFT is employed to extract time&#x2013;frequency features. A multi-scale encoder network, termed STCCE, is designed by integrating temporal and channel attention mechanisms. The model includes a per-channel temporal modeling module and a cross-channel modeling module, enabling effective feature fusion across both temporal and spatial dimensions. Additionally, an input scaling module is introduced to enhance training efficiency and generalization performance.</p>
+      <p>Extensive experiments are conducted on a dataset comprising over 100,000 samples collected from seven subjects. The proposed method demonstrated strong performance in three representative scenarios: single-subject, multi-subject, and inter-subject. In the single-subject setting, the model achieved an average MAE of <inline-formula><mml:math id="mm72"><mml:semantics><mml:mrow><mml:msup><mml:mn>2.96</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>, RMSE of <inline-formula><mml:math id="mm73"><mml:semantics><mml:mrow><mml:msup><mml:mn>4.41</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>, <inline-formula><mml:math id="mm74"><mml:semantics><mml:msup><mml:mi>R</mml:mi><mml:mn>2</mml:mn></mml:msup></mml:semantics></mml:math></inline-formula> of 0.9924, and CC of 0.9963. In the multi-subject training scenario, the model maintained high estimation accuracy, achieving a MAE of <inline-formula><mml:math id="mm75"><mml:semantics><mml:mrow><mml:msup><mml:mn>3.30</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>, RMSE of <inline-formula><mml:math id="mm76"><mml:semantics><mml:mrow><mml:msup><mml:mn>4.75</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>, <inline-formula><mml:math id="mm77"><mml:semantics><mml:msup><mml:mi>R</mml:mi><mml:mn>2</mml:mn></mml:msup></mml:semantics></mml:math></inline-formula> of 0.9915, and CC of 0.9962. Although the estimation accuracy declined in the inter-subject scenario due to individual variability, the model still outperformed some existing methods, with an average MAE of <inline-formula><mml:math id="mm78"><mml:semantics><mml:mrow><mml:msup><mml:mn>15.62</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>, RMSE of <inline-formula><mml:math id="mm79"><mml:semantics><mml:mrow><mml:msup><mml:mn>21.79</mml:mn><mml:mo>&#x2218;</mml:mo></mml:msup></mml:mrow></mml:semantics></mml:math></inline-formula>, <inline-formula><mml:math id="mm80"><mml:semantics><mml:msup><mml:mi>R</mml:mi><mml:mn>2</mml:mn></mml:msup></mml:semantics></mml:math></inline-formula> of 0.8128, and CC of 0.9114.</p>
+      <p>Although the proposed model demonstrates high accuracy under controlled conditions, there are some limitations regarding its real-world applicability. Since sEMG signals are sensitive to electrode placement, deviations in electrode positioning may lead to distribution shifts in the input features, thereby affecting the model&#x2019;s performance. While the elastic design of the armband helps maintain a relatively consistent sensor layout, small variations in orientation or muscle contact may still introduce signal variability. These factors highlight the need for further robustness studies and adaptation mechanisms to ensure stable performance across different wearing conditions.</p>
+      <p>Moreover, inter-subject generalization remains a significant challenge. Differences in physiological factors, such as muscle geometry and skin impedance, can lead to substantial variability in sEMG patterns across subjects. These factors contribute to the performance gap observed when applying a model trained on some individuals to unseen ones. To mitigate this issue, potential solutions include transfer learning approaches that fine-tune the model using a small amount of data from the target subject and subject normalization techniques that reduce inter-subject variability at the feature level. In addition, lightweight calibration procedures or pretraining on large, diverse subject datasets may help improve robustness and facilitate practical deployment in real-world rehabilitation scenarios.</p>
+      <p>In conclusion, the proposed method effectively fuses the time&#x2013;frequency feature of sEMG signals and achieves continuous estimation of elbow joint angles. This contributes to more accurate and natural motion intention perception in upper-limb rehabilitation systems. Future research will aim to address the challenge of inter-subject generalization by exploring a range of learning frameworks, such as transfer learning, meta-learning, and domain generalization. Our approach will consider both data- and model-level strategies: at the data level, we will investigate normalization and alignment methods to reduce individual differences; and at the model level, we will explore techniques that promote the learning of subject-invariant and generalizable representations.</p>
+    </sec>
+  </body>
+  <back>
+    <notes>
+      <title>Author Contributions</title>
+      <p>Conceptualization, X.H. and P.Z.; methodology, X.H. and H.C.; software, X.H.; validation, X.H. and X.C.; investigation, X.H. and X.C.; data curation, X.C.; writing&#x2014;original draft preparation, X.H.; writing&#x2014;review and editing, X.H. and P.Z.; visualization, X.H.; supervision, P.Z. and H.C.; funding acquisition, P.Z. All authors have read and agreed to the published version of the manuscript.</p>
+    </notes>
+    <notes>
+      <title>Institutional Review Board Statement</title>
+      <p>The study was conducted in accordance with the Declaration of Helsinki and was approved by the Institutional Review Board of Hefei University of Technology (Protocol No. HFUT20250619001H from 19 June 2025).</p>
+    </notes>
+    <notes>
+      <title>Informed Consent Statement</title>
+      <p>Informed consent was obtained from all subjects involved in this study. Written informed consent has been obtained from the patient(s) to publish this paper.</p>
+    </notes>
+    <notes>
+      <title>Data Availability Statement</title>
+      <p>The data are available from the corresponding author on reasonable request.</p>
+    </notes>
+    <notes notes-type="COI-statement">
+      <title>Conflicts of Interest</title>
+      <p>The authors declared no potential conflicts of interest with respect to the research, authorship, and publication of this article.</p>
+    </notes>
+    <glossary>
+      <title>Abbreviations</title>
+      <p>The following abbreviations are used in this manuscript:<array><tbody><tr><td align="left" valign="middle">sEMG</td><td align="left" valign="middle">Surface electromyographic</td></tr><tr><td align="left" valign="middle">STFT</td><td align="left" valign="middle">Short-Time Fourier Transform</td></tr><tr><td align="left" valign="middle">STCCE</td><td align="left" valign="middle">Scale Temporal-Channel Cross Encoder</td></tr><tr><td align="left" valign="middle">ZC</td><td align="left" valign="middle">Zero Crossing</td></tr><tr><td align="left" valign="middle">MAV</td><td align="left" valign="middle">Mean Absolute Value</td></tr><tr><td align="left" valign="middle">WL</td><td align="left" valign="middle">Waveform Length</td></tr><tr><td align="left" valign="middle">SSC</td><td align="left" valign="middle">Slope Sign Changes</td></tr><tr><td align="left" valign="middle">DASDV</td><td align="left" valign="middle">Absolute Standard Deviation Value</td></tr><tr><td align="left" valign="middle">IEMG</td><td align="left" valign="middle">Integrated EMG</td></tr><tr><td align="left" valign="middle">VMD</td><td align="left" valign="middle">Variational Mode Decomposition</td></tr><tr><td align="left" valign="middle">WPT</td><td align="left" valign="middle">Wavelet Packet Transform</td></tr><tr><td align="left" valign="middle">DWT</td><td align="left" valign="middle">Wavelet Transform</td></tr><tr><td align="left" valign="middle">WOA</td><td align="left" valign="middle">Whale Optimization Algorithm</td></tr><tr><td align="left" valign="middle">SVR</td><td align="left" valign="middle">Support Vector Regression</td></tr><tr><td align="left" valign="middle">ANNs</td><td align="left" valign="middle">Artificial Neural Networks</td></tr><tr><td align="left" valign="middle">LSTM</td><td align="left" valign="middle">Long Short-Term Memory</td></tr><tr><td align="left" valign="middle">BiLSTM</td><td align="left" valign="middle">Bidirectional LSTM</td></tr><tr><td align="left" valign="middle">CNNs</td><td align="left" valign="middle">Convolutional Neural Networks</td></tr><tr><td align="left" valign="middle">TS-CNN</td><td align="left" valign="middle">Two-stream multi-scale Convolutional Neural Network</td></tr><tr><td align="left" valign="middle">SDK</td><td align="left" valign="middle">Myo Software Development Kit</td></tr><tr><td align="left" valign="middle">RMSE</td><td align="left" valign="middle">Mean Square Error</td></tr><tr><td align="left" valign="middle"><inline-formula><mml:math id="mm81"><mml:semantics><mml:msup><mml:mi>R</mml:mi><mml:mn>2</mml:mn></mml:msup></mml:semantics></mml:math></inline-formula></td><td align="left" valign="middle">Coefficient of Determination</td></tr><tr><td align="left" valign="middle">CC</td><td align="left" valign="middle">Pearson Correlation Coefficient</td></tr><tr><td align="left" valign="middle">TCA</td><td align="left" valign="middle">Transfer Component Analysis</td></tr><tr><td align="left" valign="middle">DANN</td><td align="left" valign="middle">Domain-Adversarial Neural Network</td></tr></tbody></array>
+	  </p>
+    </glossary>
+    <ref-list>
+      <title>References</title>
+      <ref id="B1-actuators-14-00378">
+        <label>1.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Feigin</surname>
+              <given-names>V.L.</given-names>
+            </name>
+            <name>
+              <surname>Brainin</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Norrving</surname>
+              <given-names>B.</given-names>
+            </name>
+            <name>
+              <surname>Martins</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Sacco</surname>
+              <given-names>R.L.</given-names>
+            </name>
+            <name>
+              <surname>Hacke</surname>
+              <given-names>W.</given-names>
+            </name>
+            <name>
+              <surname>Fisher</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Pandian</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Lindsay</surname>
+              <given-names>P.</given-names>
+            </name>
+          </person-group>
+          <article-title>World Stroke Organization (WSO): Global Stroke Fact Sheet 2022</article-title>
+          <source>Int. J. Stroke</source>
+          <year>2022</year>
+          <volume>17</volume>
+          <fpage>18</fpage>
+          <lpage>29</lpage>
+          <pub-id pub-id-type="doi">10.1177/17474930211065917</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B2-actuators-14-00378">
+        <label>2.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Ersoy</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Iyigun</surname>
+              <given-names>G.</given-names>
+            </name>
+          </person-group>
+          <article-title>Boxing Training in Patients with Stroke Causes Improvement of Upper Extremity, Balance, and Cognitive Functions but Should It Be Applied as Virtual or Real?</article-title>
+          <source>Top. Stroke Rehabil.</source>
+          <year>2021</year>
+          <volume>28</volume>
+          <fpage>112</fpage>
+          <lpage>126</lpage>
+          <pub-id pub-id-type="doi">10.1080/10749357.2020.1783918</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B3-actuators-14-00378">
+        <label>3.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Anwer</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Waris</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Gilani</surname>
+              <given-names>S.O.</given-names>
+            </name>
+            <name>
+              <surname>Iqbal</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Shaikh</surname>
+              <given-names>N.</given-names>
+            </name>
+            <name>
+              <surname>Pujari</surname>
+              <given-names>A.N.</given-names>
+            </name>
+            <name>
+              <surname>Niazi</surname>
+              <given-names>I.K.</given-names>
+            </name>
+          </person-group>
+          <article-title>Rehabilitation of Upper Limb Motor Impairment in Stroke: A Narrative Review on the Prevalence, Risk Factors, and Economic Statistics of Stroke and State of the Art Therapies</article-title>
+          <source>Healthcare</source>
+          <year>2022</year>
+          <volume>10</volume>
+          <elocation-id>190</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/healthcare10020190</pub-id>
+          <pub-id pub-id-type="pmid">35206805</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B4-actuators-14-00378">
+        <label>4.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Zhang</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Zhao</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Li</surname>
+              <given-names>X.</given-names>
+            </name>
+            <name>
+              <surname>Zhang</surname>
+              <given-names>L.</given-names>
+            </name>
+            <name>
+              <surname>Zhou</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Wang</surname>
+              <given-names>S.</given-names>
+            </name>
+          </person-group>
+          <article-title>Design of MMSD Six-Bar Rehab Device toward the Realization of Multiple Gait Trajectories with One Adjustable Parameter</article-title>
+          <source>IEEE/ASME Trans. Mechatron.</source>
+          <year>2024</year>
+          <volume>29</volume>
+          <fpage>4309</fpage>
+          <lpage>4319</lpage>
+          <pub-id pub-id-type="doi">10.1109/TMECH.2024.3375216</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B5-actuators-14-00378">
+        <label>5.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Song</surname>
+              <given-names>W.</given-names>
+            </name>
+            <name>
+              <surname>Zhao</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Li</surname>
+              <given-names>X.</given-names>
+            </name>
+            <name>
+              <surname>Zhang</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Wang</surname>
+              <given-names>S.</given-names>
+            </name>
+          </person-group>
+          <article-title>Data-Driven Design of a Six-Bar Lower-Limb Rehabilitation Mechanism Based on Gait Trajectory Prediction</article-title>
+          <source>IEEE Trans. Neural Syst. Rehabil. Eng.</source>
+          <year>2022</year>
+          <volume>31</volume>
+          <fpage>109</fpage>
+          <lpage>118</lpage>
+          <pub-id pub-id-type="doi">10.1109/TNSRE.2022.3217448</pub-id>
+          <pub-id pub-id-type="pmid">36288218</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B6-actuators-14-00378">
+        <label>6.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Zhao</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Zhang</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Guan</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Li</surname>
+              <given-names>X.</given-names>
+            </name>
+            <name>
+              <surname>Wang</surname>
+              <given-names>S.</given-names>
+            </name>
+          </person-group>
+          <article-title>Design of a Single-Degree-of-Freedom Immersive Rehabilitation Device for Clustered Upper-Limb Motion</article-title>
+          <source>J. Mech. Robot.</source>
+          <year>2021</year>
+          <volume>13</volume>
+          <fpage>031006</fpage>
+          <pub-id pub-id-type="doi">10.1115/1.4050150</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B7-actuators-14-00378">
+        <label>7.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Zhao</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Zhu</surname>
+              <given-names>L.</given-names>
+            </name>
+            <name>
+              <surname>Zi</surname>
+              <given-names>B.</given-names>
+            </name>
+            <name>
+              <surname>Zhang</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Wang</surname>
+              <given-names>S.</given-names>
+            </name>
+          </person-group>
+          <article-title>Design of Planar 1-DOF Cam-Linkages for Lower-Limb Rehabilitation via Kinematic-Mapping Motion Synthesis Framework</article-title>
+          <source>J. Mech. Robot.</source>
+          <year>2019</year>
+          <volume>11</volume>
+          <fpage>041006</fpage>
+          <pub-id pub-id-type="doi">10.1115/1.4043459</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B8-actuators-14-00378">
+        <label>8.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Chen</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Zhu</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Teng</surname>
+              <given-names>Z.</given-names>
+            </name>
+            <name>
+              <surname>Xie</surname>
+              <given-names>L.</given-names>
+            </name>
+            <name>
+              <surname>Song</surname>
+              <given-names>A.</given-names>
+            </name>
+          </person-group>
+          <article-title>Design of a Robotic Rehabilitation System for Mild Cognitive Impairment Based on Computer Vision</article-title>
+          <source>J. Eng. Sci. Med. Diagn. Ther.</source>
+          <year>2020</year>
+          <volume>3</volume>
+          <fpage>021108</fpage>
+          <pub-id pub-id-type="doi">10.1115/1.4046396</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B9-actuators-14-00378">
+        <label>9.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Inoue</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Kuroda</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Yamanoi</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Okajima</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Tsuji</surname>
+              <given-names>T.</given-names>
+            </name>
+          </person-group>
+          <article-title>Development of Wrist Separated Exoskeleton Socket of Myoelectric Prosthesis Hand for Symbrachydactyly</article-title>
+          <source>Cyborg Bionic Syst.</source>
+          <year>2024</year>
+          <volume>5</volume>
+          <elocation-id>0141</elocation-id>
+          <pub-id pub-id-type="doi">10.34133/cbsystems.0141</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B10-actuators-14-00378">
+        <label>10.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Kuroda</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Yamanoi</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Jiang</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Inoue</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Tsuji</surname>
+              <given-names>T.</given-names>
+            </name>
+          </person-group>
+          <article-title>Toward Cyborg: Exploring Long-Term Clinical Outcomes of a Multi-Degree-of-Freedom Myoelectric Prosthetic Hand</article-title>
+          <source>Cyborg Bionic Syst.</source>
+          <year>2025</year>
+          <volume>6</volume>
+          <elocation-id>0195</elocation-id>
+          <pub-id pub-id-type="doi">10.34133/cbsystems.0195</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B11-actuators-14-00378">
+        <label>11.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Hu</surname>
+              <given-names>K.</given-names>
+            </name>
+            <name>
+              <surname>Ma</surname>
+              <given-names>Z.</given-names>
+            </name>
+            <name>
+              <surname>Zou</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Zhu</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Tao</surname>
+              <given-names>B.</given-names>
+            </name>
+            <name>
+              <surname>Zhang</surname>
+              <given-names>D.</given-names>
+            </name>
+          </person-group>
+          <article-title>Impedance Sliding-Mode Control Based on Stiffness Scheduling for Rehabilitation Robot Systems</article-title>
+          <source>Cyborg Bionic Syst.</source>
+          <year>2024</year>
+          <volume>5</volume>
+          <elocation-id>0099</elocation-id>
+          <pub-id pub-id-type="doi">10.34133/cbsystems.0099</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B12-actuators-14-00378">
+        <label>12.</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Chen</surname>
+              <given-names>W.</given-names>
+            </name>
+            <name>
+              <surname>Song</surname>
+              <given-names>W.</given-names>
+            </name>
+            <name>
+              <surname>Chen</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Xie</surname>
+              <given-names>L.</given-names>
+            </name>
+            <name>
+              <surname>Wang</surname>
+              <given-names>S.</given-names>
+            </name>
+          </person-group>
+          <article-title>Motion Synthesis for Upper-Limb Rehabilitation Motion with Clustering-Based Machine Learning Method</article-title>
+          <source>Proceedings of the ASME International Mechanical Engineering Congress and Exposition</source>
+          <conf-loc>Salt Lake City, UT, USA</conf-loc>
+          <conf-date>8&#x2013;14 November 2019</conf-date>
+          <publisher-name>American Society of Mechanical Engineers</publisher-name>
+          <publisher-loc>New York, NY, USA</publisher-loc>
+          <year>2019</year>
+          <volume>Volume 59407</volume>
+          <fpage>V003T04A066</fpage>
+        </element-citation>
+      </ref>
+      <ref id="B13-actuators-14-00378">
+        <label>13.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Qassim</surname>
+              <given-names>H.M.</given-names>
+            </name>
+            <name>
+              <surname>Wan Hasan</surname>
+              <given-names>W.Z.</given-names>
+            </name>
+          </person-group>
+          <article-title>A Review on Upper Limb Rehabilitation Robots</article-title>
+          <source>Appl. Sci.</source>
+          <year>2020</year>
+          <volume>10</volume>
+          <elocation-id>6976</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/app10196976</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B14-actuators-14-00378">
+        <label>14.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Colombo</surname>
+              <given-names>R.</given-names>
+            </name>
+            <name>
+              <surname>Pisano</surname>
+              <given-names>F.</given-names>
+            </name>
+            <name>
+              <surname>Micera</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Mazzone</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Delconte</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Carrozza</surname>
+              <given-names>M.C.</given-names>
+            </name>
+            <name>
+              <surname>Dario</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Minuco</surname>
+              <given-names>G.</given-names>
+            </name>
+          </person-group>
+          <article-title>Robotic Techniques for Upper Limb Evaluation and Rehabilitation of Stroke Patients</article-title>
+          <source>IEEE Trans. Neural Syst. Rehabil. Eng.</source>
+          <year>2005</year>
+          <volume>13</volume>
+          <fpage>311</fpage>
+          <lpage>324</lpage>
+          <pub-id pub-id-type="doi">10.1109/TNSRE.2005.848352</pub-id>
+          <pub-id pub-id-type="pmid">16200755</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B15-actuators-14-00378">
+        <label>15.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Ghai</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Ghai</surname>
+              <given-names>I.</given-names>
+            </name>
+            <name>
+              <surname>Lamontagne</surname>
+              <given-names>A.</given-names>
+            </name>
+          </person-group>
+          <article-title>Virtual Reality Training Enhances Gait Poststroke: A Systematic Review and Meta-Analysis</article-title>
+          <source>Ann. N. Y. Acad. Sci.</source>
+          <year>2020</year>
+          <volume>1478</volume>
+          <fpage>18</fpage>
+          <lpage>42</lpage>
+          <pub-id pub-id-type="doi">10.1111/nyas.14420</pub-id>
+          <pub-id pub-id-type="pmid">32659041</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B16-actuators-14-00378">
+        <label>16.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Ghai</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Ghai</surname>
+              <given-names>I.</given-names>
+            </name>
+          </person-group>
+          <article-title>Effects of (Music-Based) Rhythmic Auditory Cueing Training on Gait and Posture Post-Stroke: A Systematic Review &amp; Dose-Response Meta-Analysis</article-title>
+          <source>Sci. Rep.</source>
+          <year>2019</year>
+          <volume>9</volume>
+          <elocation-id>2183</elocation-id>
+        </element-citation>
+      </ref>
+      <ref id="B17-actuators-14-00378">
+        <label>17.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Zhang</surname>
+              <given-names>T.</given-names>
+            </name>
+            <name>
+              <surname>Sun</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Zou</surname>
+              <given-names>Y.</given-names>
+            </name>
+          </person-group>
+          <article-title>An Electromyography Signals-Based Human-Robot Collaboration System for Human Motion Intention Recognition and Realization</article-title>
+          <source>Robot. Comput.-Integr. Manuf.</source>
+          <year>2022</year>
+          <volume>77</volume>
+          <fpage>102359</fpage>
+          <pub-id pub-id-type="doi">10.1016/j.rcim.2022.102359</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B18-actuators-14-00378">
+        <label>18.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Zhang</surname>
+              <given-names>X.</given-names>
+            </name>
+            <name>
+              <surname>Qu</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Zhang</surname>
+              <given-names>G.</given-names>
+            </name>
+            <name>
+              <surname>Wang</surname>
+              <given-names>Z.</given-names>
+            </name>
+            <name>
+              <surname>Chen</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Xu</surname>
+              <given-names>X.</given-names>
+            </name>
+          </person-group>
+          <article-title>Review of sEMG for Exoskeleton Robots: Motion Intention Recognition Techniques and Applications</article-title>
+          <source>Sensors</source>
+          <year>2025</year>
+          <volume>25</volume>
+          <elocation-id>2448</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/s25082448</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B19-actuators-14-00378">
+        <label>19.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Khairuddin</surname>
+              <given-names>I.M.</given-names>
+            </name>
+            <name>
+              <surname>Sidek</surname>
+              <given-names>S.N.</given-names>
+            </name>
+            <name>
+              <surname>Majeed</surname>
+              <given-names>A.P.P.A.</given-names>
+            </name>
+            <name>
+              <surname>Razman</surname>
+              <given-names>M.A.M.</given-names>
+            </name>
+            <name>
+              <surname>Puzi</surname>
+              <given-names>A.A.</given-names>
+            </name>
+            <name>
+              <surname>Yusof</surname>
+              <given-names>H.M.</given-names>
+            </name>
+          </person-group>
+          <article-title>The Classification of Movement Intention through Machine Learning Models: The Identification of Significant Time-Domain EMG Features</article-title>
+          <source>PeerJ Comput. Sci.</source>
+          <year>2021</year>
+          <volume>7</volume>
+          <fpage>e379</fpage>
+          <pub-id pub-id-type="doi">10.7717/peerj-cs.379</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B20-actuators-14-00378">
+        <label>20.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Li</surname>
+              <given-names>Z.Y.</given-names>
+            </name>
+            <name>
+              <surname>Zhao</surname>
+              <given-names>X.G.</given-names>
+            </name>
+            <name>
+              <surname>Zhang</surname>
+              <given-names>B.</given-names>
+            </name>
+            <name>
+              <surname>Ding</surname>
+              <given-names>Q.C.</given-names>
+            </name>
+            <name>
+              <surname>Zhang</surname>
+              <given-names>D.H.</given-names>
+            </name>
+            <name>
+              <surname>Han</surname>
+              <given-names>J.D.</given-names>
+            </name>
+          </person-group>
+          <article-title>Review of sEMG-Based Motion Intent Recognition Methods in Non-Ideal Conditions</article-title>
+          <source>Acta Autom. Sin.</source>
+          <year>2021</year>
+          <volume>47</volume>
+          <fpage>955</fpage>
+          <lpage>969</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B21-actuators-14-00378">
+        <label>21.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Li</surname>
+              <given-names>L.L.</given-names>
+            </name>
+            <name>
+              <surname>Cao</surname>
+              <given-names>G.Z.</given-names>
+            </name>
+            <name>
+              <surname>Liang</surname>
+              <given-names>H.J.</given-names>
+            </name>
+            <name>
+              <surname>Zhang</surname>
+              <given-names>Y.P.</given-names>
+            </name>
+            <name>
+              <surname>Cui</surname>
+              <given-names>F.</given-names>
+            </name>
+          </person-group>
+          <article-title>Human Lower Limb Motion Intention Recognition for Exoskeletons: A Review</article-title>
+          <source>IEEE Sens. J.</source>
+          <year>2023</year>
+          <volume>23</volume>
+          <fpage>30007</fpage>
+          <lpage>30036</lpage>
+          <pub-id pub-id-type="doi">10.1109/JSEN.2023.3328615</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B22-actuators-14-00378">
+        <label>22.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Liu</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Tao</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Lyu</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Tian</surname>
+              <given-names>F.</given-names>
+            </name>
+          </person-group>
+          <article-title>Human-Robot Cooperative Control Based on sEMG for the Upper Limb Exoskeleton Robot</article-title>
+          <source>Robot. Auton. Syst.</source>
+          <year>2020</year>
+          <volume>125</volume>
+          <fpage>103350</fpage>
+          <pub-id pub-id-type="doi">10.1016/j.robot.2019.103350</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B23-actuators-14-00378">
+        <label>23.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Kiguchi</surname>
+              <given-names>K.</given-names>
+            </name>
+            <name>
+              <surname>Hayashi</surname>
+              <given-names>Y.</given-names>
+            </name>
+          </person-group>
+          <article-title>An EMG-Based Control for an Upper-Limb Power-Assist Exoskeleton Robot</article-title>
+          <source>IEEE Trans. Syst. Man Cybern. Part B Cybern.</source>
+          <year>2012</year>
+          <volume>42</volume>
+          <fpage>1064</fpage>
+          <lpage>1071</lpage>
+          <pub-id pub-id-type="doi">10.1109/TSMCB.2012.2185843</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B24-actuators-14-00378">
+        <label>24.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Aung</surname>
+              <given-names>Y.M.</given-names>
+            </name>
+            <name>
+              <surname>Al-Jumaily</surname>
+              <given-names>A.</given-names>
+            </name>
+          </person-group>
+          <article-title>Estimation of Upper Limb Joint Angle Using Surface EMG Signal</article-title>
+          <source>Int. J. Adv. Robot. Syst.</source>
+          <year>2013</year>
+          <volume>10</volume>
+          <fpage>369</fpage>
+          <pub-id pub-id-type="doi">10.5772/56717</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B25-actuators-14-00378">
+        <label>25.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Ding</surname>
+              <given-names>Z.</given-names>
+            </name>
+            <name>
+              <surname>Yang</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Tian</surname>
+              <given-names>Z.</given-names>
+            </name>
+            <name>
+              <surname>Yi</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Fu</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Jiang</surname>
+              <given-names>F.</given-names>
+            </name>
+          </person-group>
+          <article-title>sEMG-Based Gesture Recognition with Convolution Neural Networks</article-title>
+          <source>Sustainability</source>
+          <year>2018</year>
+          <volume>10</volume>
+          <elocation-id>1865</elocation-id>
+          <pub-id pub-id-type="doi">10.3390/su10061865</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B26-actuators-14-00378">
+        <label>26.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Zhang</surname>
+              <given-names>L.</given-names>
+            </name>
+            <name>
+              <surname>Liu</surname>
+              <given-names>G.</given-names>
+            </name>
+            <name>
+              <surname>Han</surname>
+              <given-names>B.</given-names>
+            </name>
+            <name>
+              <surname>Wang</surname>
+              <given-names>Z.</given-names>
+            </name>
+            <name>
+              <surname>Zhang</surname>
+              <given-names>T.</given-names>
+            </name>
+          </person-group>
+          <article-title>sEMG-Based Human Motion Intention Recognition</article-title>
+          <source>J. Robot.</source>
+          <year>2019</year>
+          <volume>2019</volume>
+          <fpage>3679174</fpage>
+          <pub-id pub-id-type="doi">10.1155/2019/3679174</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B27-actuators-14-00378">
+        <label>27.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Wei</surname>
+              <given-names>W.</given-names>
+            </name>
+            <name>
+              <surname>Wong</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Du</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Hu</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Kankanhalli</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Geng</surname>
+              <given-names>W.</given-names>
+            </name>
+          </person-group>
+          <article-title>A Multi-Stream Convolutional Neural Network for sEMG-Based Gesture Recognition in Muscle-Computer Interface</article-title>
+          <source>Pattern Recognit. Lett.</source>
+          <year>2019</year>
+          <volume>119</volume>
+          <fpage>131</fpage>
+          <lpage>138</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.patrec.2017.12.005</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B28-actuators-14-00378">
+        <label>28.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Wei</surname>
+              <given-names>Z.</given-names>
+            </name>
+            <name>
+              <surname>Zhang</surname>
+              <given-names>Z.Q.</given-names>
+            </name>
+            <name>
+              <surname>Xie</surname>
+              <given-names>S.Q.</given-names>
+            </name>
+          </person-group>
+          <article-title>Continuous Motion Intention Prediction Using sEMG for Upper-Limb Rehabilitation: A Systematic Review of Model-Based and Model-Free Approaches</article-title>
+          <source>IEEE Trans. Neural Syst. Rehabil. Eng.</source>
+          <year>2024</year>
+          <volume>32</volume>
+          <fpage>1487</fpage>
+          <lpage>1504</lpage>
+          <pub-id pub-id-type="doi">10.1109/TNSRE.2024.3383857</pub-id>
+          <pub-id pub-id-type="pmid">38557618</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B29-actuators-14-00378">
+        <label>29.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Xiao</surname>
+              <given-names>F.</given-names>
+            </name>
+            <name>
+              <surname>Wang</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Gao</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Zhu</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Zhao</surname>
+              <given-names>J.</given-names>
+            </name>
+          </person-group>
+          <article-title>Continuous Estimation of Joint Angle from Electromyography Using Multiple Time-Delayed Features and Random Forests</article-title>
+          <source>Biomed. Signal Process. Control</source>
+          <year>2018</year>
+          <volume>39</volume>
+          <fpage>303</fpage>
+          <lpage>311</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.bspc.2017.08.015</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B30-actuators-14-00378">
+        <label>30.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Raj</surname>
+              <given-names>R.</given-names>
+            </name>
+            <name>
+              <surname>Sivanandan</surname>
+              <given-names>K.S.</given-names>
+            </name>
+          </person-group>
+          <article-title>Comparative Study on Estimation of Elbow Kinematics Based on EMG Time Domain Parameters Using Neural Network and ANFIS NARX Model</article-title>
+          <source>J. Intell. Fuzzy Syst.</source>
+          <year>2017</year>
+          <volume>32</volume>
+          <fpage>791</fpage>
+          <lpage>805</lpage>
+          <pub-id pub-id-type="doi">10.3233/JIFS-16070</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B31-actuators-14-00378">
+        <label>31.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Karheily</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Moukadem</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Courbot</surname>
+              <given-names>J.B.</given-names>
+            </name>
+            <name>
+              <surname>Abdeslam</surname>
+              <given-names>D.O.</given-names>
+            </name>
+          </person-group>
+          <article-title>sEMG time&#x2013;frequency features for hand movements classification</article-title>
+          <source>Expert Syst. Appl.</source>
+          <year>2022</year>
+          <volume>210</volume>
+          <fpage>118282</fpage>
+          <pub-id pub-id-type="doi">10.1016/j.eswa.2022.118282</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B32-actuators-14-00378">
+        <label>32.</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Adzkia</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Setiawan</surname>
+              <given-names>A.W.</given-names>
+            </name>
+            <name>
+              <surname>Arland</surname>
+              <given-names>F.</given-names>
+            </name>
+          </person-group>
+          <article-title>Comparation Classification of EMG Signals in the Time Domain and Time-Frequency Domain</article-title>
+          <source>Proceedings of the 2023 International Conference on Electrical Engineering and Informatics (ICEEI)</source>
+          <conf-loc>Bandung, Indonesia</conf-loc>
+          <conf-date>10&#x2013;11 October 2023</conf-date>
+          <publisher-name>IEEE</publisher-name>
+          <publisher-loc>New York, NY, USA</publisher-loc>
+          <year>2023</year>
+          <fpage>1</fpage>
+          <lpage>5</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B33-actuators-14-00378">
+        <label>33.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Wen</surname>
+              <given-names>L.</given-names>
+            </name>
+            <name>
+              <surname>Xu</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Li</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Pei</surname>
+              <given-names>X.</given-names>
+            </name>
+            <name>
+              <surname>Wang</surname>
+              <given-names>J.</given-names>
+            </name>
+          </person-group>
+          <article-title>Continuous Estimation of Upper Limb Joint Angle from sEMG Based on Multiple Decomposition Feature and BiLSTM Network</article-title>
+          <source>Biomed. Signal Process. Control</source>
+          <year>2023</year>
+          <volume>80</volume>
+          <elocation-id>104303</elocation-id>
+          <pub-id pub-id-type="doi">10.1016/j.bspc.2022.104303</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B34-actuators-14-00378">
+        <label>34.</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Alazrai</surname>
+              <given-names>R.</given-names>
+            </name>
+            <name>
+              <surname>Alabed</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Alnuman</surname>
+              <given-names>N.</given-names>
+            </name>
+            <name>
+              <surname>Khalifeh</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Mowafi</surname>
+              <given-names>Y.</given-names>
+            </name>
+          </person-group>
+          <article-title>Continuous Estimation of Hand&#x2019;s Joint Angles from sEMG Using Wavelet-Based Features and SVR</article-title>
+          <source>Proceedings of the 4th Workshop on ICTs for Improving Patients Rehabilitation Research Techniques</source>
+          <conf-loc>Lisbon, Portugal</conf-loc>
+          <conf-date>13&#x2013;14 October 2016</conf-date>
+          <fpage>65</fpage>
+          <lpage>68</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B35-actuators-14-00378">
+        <label>35.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Jiang</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Yamanoi</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Chen</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Wang</surname>
+              <given-names>X.</given-names>
+            </name>
+            <name>
+              <surname>Chen</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Xu</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Li</surname>
+              <given-names>G.</given-names>
+            </name>
+            <name>
+              <surname>Yokoi</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Jing</surname>
+              <given-names>X.</given-names>
+            </name>
+          </person-group>
+          <article-title>TF2AngleNet: Continuous Finger Joint Angle Estimation Based on Multidimensional Time&#x2013;Frequency Features of sEMG Signals</article-title>
+          <source>Biomed. Signal Process. Control</source>
+          <year>2025</year>
+          <volume>107</volume>
+          <elocation-id>107833</elocation-id>
+          <pub-id pub-id-type="doi">10.1016/j.bspc.2025.107833</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B36-actuators-14-00378">
+        <label>36.</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Zhang</surname>
+              <given-names>L.</given-names>
+            </name>
+            <name>
+              <surname>Wang</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Liu</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Chen</surname>
+              <given-names>W.</given-names>
+            </name>
+          </person-group>
+          <article-title>Estimation of Joint Angle Using sEMG Based on WOA-SVR Algorithm</article-title>
+          <source>Proceedings of the 2023 IEEE 18th Conference on Industrial Electronics and Applications (ICIEA)</source>
+          <conf-loc>Ningbo, China</conf-loc>
+          <conf-date>18&#x2013;22 August 2023</conf-date>
+          <publisher-name>IEEE</publisher-name>
+          <publisher-loc>New York, NY, USA</publisher-loc>
+          <year>2023</year>
+          <fpage>1674</fpage>
+          <lpage>1679</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B37-actuators-14-00378">
+        <label>37.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Aung</surname>
+              <given-names>Y.M.</given-names>
+            </name>
+            <name>
+              <surname>Al-Jumaily</surname>
+              <given-names>A.</given-names>
+            </name>
+          </person-group>
+          <article-title>sEMG Based ANN for Shoulder Angle Prediction</article-title>
+          <source>Procedia Eng.</source>
+          <year>2012</year>
+          <volume>41</volume>
+          <fpage>1009</fpage>
+          <lpage>1015</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.proeng.2012.07.276</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B38-actuators-14-00378">
+        <label>38.</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Li</surname>
+              <given-names>D.</given-names>
+            </name>
+            <name>
+              <surname>Zhang</surname>
+              <given-names>Y.</given-names>
+            </name>
+          </person-group>
+          <article-title>Artificial Neural Network Prediction of Angle Based on Surface Electromyography</article-title>
+          <source>Proceedings of the 2011 International Conference on Control, Automation and Systems Engineering (CASE)</source>
+          <conf-loc>Singapore</conf-loc>
+          <conf-date>30&#x2013;31 July 2011</conf-date>
+          <publisher-name>IEEE</publisher-name>
+          <publisher-loc>New York, NY, USA</publisher-loc>
+          <year>2011</year>
+          <fpage>1</fpage>
+          <lpage>3</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B39-actuators-14-00378">
+        <label>39.</label>
+        <element-citation publication-type="book">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Graves</surname>
+              <given-names>A.</given-names>
+            </name>
+          </person-group>
+          <article-title>Long Short-Term Memory</article-title>
+          <source>Supervised Sequence Labelling with Recurrent Neural Networks</source>
+          <publisher-name>Springer</publisher-name>
+          <publisher-loc>Berlin/Heidelberg, Germany</publisher-loc>
+          <year>2012</year>
+          <fpage>37</fpage>
+          <lpage>45</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B40-actuators-14-00378">
+        <label>40.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Graves</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Schmidhuber</surname>
+              <given-names>J.</given-names>
+            </name>
+          </person-group>
+          <article-title>Framewise Phoneme Classification with Bidirectional LSTM and Other Neural Network Architectures</article-title>
+          <source>Neural Netw.</source>
+          <year>2005</year>
+          <volume>18</volume>
+          <fpage>602</fpage>
+          <lpage>610</lpage>
+          <pub-id pub-id-type="doi">10.1016/j.neunet.2005.06.042</pub-id>
+          <pub-id pub-id-type="pmid">16112549</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B41-actuators-14-00378">
+        <label>41.</label>
+        <element-citation publication-type="confproc">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Ruan</surname>
+              <given-names>Z.</given-names>
+            </name>
+            <name>
+              <surname>Ai</surname>
+              <given-names>Q.</given-names>
+            </name>
+            <name>
+              <surname>Chen</surname>
+              <given-names>K.</given-names>
+            </name>
+            <name>
+              <surname>Ma</surname>
+              <given-names>L.</given-names>
+            </name>
+            <name>
+              <surname>Liu</surname>
+              <given-names>Q.</given-names>
+            </name>
+            <name>
+              <surname>Meng</surname>
+              <given-names>W.</given-names>
+            </name>
+          </person-group>
+          <article-title>Simultaneous and Continuous Motion Estimation of Upper Limb Based on sEMG and LSTM</article-title>
+          <source>Proceedings of the 14th International Conference on Intelligent Robotics and Applications (ICIRA 2021)</source>
+          <conf-loc>Yantai, China</conf-loc>
+          <conf-date>22&#x2013;25 October 2021</conf-date>
+          <publisher-name>Springer</publisher-name>
+          <publisher-loc>Cham, Switzerland</publisher-loc>
+          <year>2021</year>
+          <comment>Part I</comment>
+          <fpage>313</fpage>
+          <lpage>324</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B42-actuators-14-00378">
+        <label>42.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Ma</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Lin</surname>
+              <given-names>C.</given-names>
+            </name>
+            <name>
+              <surname>Samuel</surname>
+              <given-names>O.W.</given-names>
+            </name>
+            <name>
+              <surname>Guo</surname>
+              <given-names>W.</given-names>
+            </name>
+            <name>
+              <surname>Zhang</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Greenwald</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Xu</surname>
+              <given-names>L.</given-names>
+            </name>
+            <name>
+              <surname>Li</surname>
+              <given-names>G.</given-names>
+            </name>
+          </person-group>
+          <article-title>A Bi-Directional LSTM Network for Estimating Continuous Upper Limb Movement from Surface Electromyography</article-title>
+          <source>IEEE Robot. Autom. Lett.</source>
+          <year>2021</year>
+          <volume>6</volume>
+          <fpage>7217</fpage>
+          <lpage>7224</lpage>
+          <pub-id pub-id-type="doi">10.1109/LRA.2021.3097272</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B43-actuators-14-00378">
+        <label>43.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Hajian</surname>
+              <given-names>G.</given-names>
+            </name>
+            <name>
+              <surname>Morin</surname>
+              <given-names>E.</given-names>
+            </name>
+          </person-group>
+          <article-title>Deep Multi-Scale Fusion of Convolutional Neural Networks for EMG-Based Movement Estimation</article-title>
+          <source>IEEE Trans. Neural Syst. Rehabil. Eng.</source>
+          <year>2022</year>
+          <volume>30</volume>
+          <fpage>486</fpage>
+          <lpage>495</lpage>
+          <pub-id pub-id-type="doi">10.1109/TNSRE.2022.3153252</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B44-actuators-14-00378">
+        <label>44.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Silva-Acosta</surname>
+              <given-names>V.C.</given-names>
+            </name>
+            <name>
+              <surname>Rom&#xE1;n-God&#xED;nez</surname>
+              <given-names>I.</given-names>
+            </name>
+            <name>
+              <surname>Torres-Ramos</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Salido-Ruiz</surname>
+              <given-names>R.A.</given-names>
+            </name>
+          </person-group>
+          <article-title>Automatic Estimation of Continuous Elbow Flexion&#x2013;Extension Movement Based on Electromyographic and Electroencephalographic Signals</article-title>
+          <source>Biomed. Signal Process. Control</source>
+          <year>2021</year>
+          <volume>70</volume>
+          <elocation-id>102950</elocation-id>
+          <pub-id pub-id-type="doi">10.1016/j.bspc.2021.102950</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B45-actuators-14-00378">
+        <label>45.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Li</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Guo</surname>
+              <given-names>S.</given-names>
+            </name>
+            <name>
+              <surname>Wang</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Bu</surname>
+              <given-names>D.</given-names>
+            </name>
+          </person-group>
+          <article-title>Subject-Independent Continuous Estimation of sEMG-Based Joint Angles Using Both Multisource Domain Adaptation and BP Neural Network</article-title>
+          <source>IEEE Trans. Instrum. Meas.</source>
+          <year>2022</year>
+          <volume>72</volume>
+          <fpage>1</fpage>
+          <lpage>10</lpage>
+          <pub-id pub-id-type="doi">10.1109/TIM.2022.3225015</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B46-actuators-14-00378">
+        <label>46.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Vaswani</surname>
+              <given-names>A.</given-names>
+            </name>
+            <name>
+              <surname>Shazeer</surname>
+              <given-names>N.</given-names>
+            </name>
+            <name>
+              <surname>Parmar</surname>
+              <given-names>N.</given-names>
+            </name>
+            <name>
+              <surname>Uszkoreit</surname>
+              <given-names>J.</given-names>
+            </name>
+            <name>
+              <surname>Jones</surname>
+              <given-names>L.</given-names>
+            </name>
+            <name>
+              <surname>Gomez</surname>
+              <given-names>A.N.</given-names>
+            </name>
+            <name>
+              <surname>Kaiser</surname>
+              <given-names>&#x141;.</given-names>
+            </name>
+            <name>
+              <surname>Polosukhin</surname>
+              <given-names>I.</given-names>
+            </name>
+          </person-group>
+          <article-title>Attention Is All You Need</article-title>
+          <source>Adv. Neural Inf. Process. Syst.</source>
+          <year>2017</year>
+          <volume>30</volume>
+          <fpage>5998</fpage>
+          <lpage>6008</lpage>
+        </element-citation>
+      </ref>
+      <ref id="B47-actuators-14-00378">
+        <label>47.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Pan</surname>
+              <given-names>S.J.</given-names>
+            </name>
+            <name>
+              <surname>Tsang</surname>
+              <given-names>I.W.</given-names>
+            </name>
+            <name>
+              <surname>Kwok</surname>
+              <given-names>J.T.</given-names>
+            </name>
+            <name>
+              <surname>Yang</surname>
+              <given-names>Q.</given-names>
+            </name>
+          </person-group>
+          <article-title>Domain Adaptation via Transfer Component Analysis</article-title>
+          <source>IEEE Trans. Neural Netw.</source>
+          <year>2010</year>
+          <volume>22</volume>
+          <fpage>199</fpage>
+          <lpage>210</lpage>
+          <pub-id pub-id-type="doi">10.1109/TNN.2010.2091281</pub-id>
+        </element-citation>
+      </ref>
+      <ref id="B48-actuators-14-00378">
+        <label>48.</label>
+        <element-citation publication-type="journal">
+          <person-group person-group-type="author">
+            <name>
+              <surname>Ganin</surname>
+              <given-names>Y.</given-names>
+            </name>
+            <name>
+              <surname>Ustinova</surname>
+              <given-names>E.</given-names>
+            </name>
+            <name>
+              <surname>Ajakan</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Germain</surname>
+              <given-names>P.</given-names>
+            </name>
+            <name>
+              <surname>Larochelle</surname>
+              <given-names>H.</given-names>
+            </name>
+            <name>
+              <surname>Laviolette</surname>
+              <given-names>F.</given-names>
+            </name>
+            <name>
+              <surname>Marchand</surname>
+              <given-names>M.</given-names>
+            </name>
+            <name>
+              <surname>Lempitsky</surname>
+              <given-names>V.</given-names>
+            </name>
+          </person-group>
+          <article-title>Domain-Adversarial Training of Neural Networks</article-title>
+          <source>J. Mach. Learn. Res.</source>
+          <year>2016</year>
+          <volume>17</volume>
+          <fpage>1</fpage>
+          <lpage>35</lpage>
+        </element-citation>
+      </ref>
+    </ref-list>
+    <sec sec-type="display-objects">
+      <title>Figures and Tables</title>
+      <fig id="actuators-14-00378-f001" position="float">
+        <label>Figure 1</label>
+        <caption>
+          <p>Experiment platform setting: (<bold>a</bold>) Schematic of data acquisition. (<bold>b</bold>) Myo armband and single-axis angle sensor. (<bold>c</bold>) Angle measurement device.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="actuators-14-00378-g001.tif"/>
+      </fig>
+      <fig id="actuators-14-00378-f002" position="float">
+        <label>Figure 2</label>
+        <caption>
+          <p>Movement process for acquiring data.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="actuators-14-00378-g002.tif"/>
+      </fig>
+      <fig id="actuators-14-00378-f003" position="float">
+        <label>Figure 3</label>
+        <caption>
+          <p>Overview of proposed STCCE model.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="actuators-14-00378-g003.tif"/>
+      </fig>
+      <fig id="actuators-14-00378-f004" position="float">
+        <label>Figure 4</label>
+        <caption>
+          <p>Distribution of STFT feature values before scaling.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="actuators-14-00378-g004.tif"/>
+      </fig>
+      <fig id="actuators-14-00378-f005" position="float">
+        <label>Figure 5</label>
+        <caption>
+          <p>Single-subject model training and validation loss.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="actuators-14-00378-g005.tif"/>
+      </fig>
+      <fig id="actuators-14-00378-f006" position="float">
+        <label>Figure 6</label>
+        <caption>
+          <p>Single-subject model validation MAE and RMSE during training.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="actuators-14-00378-g006.tif"/>
+      </fig>
+      <fig id="actuators-14-00378-f007" position="float">
+        <label>Figure 7</label>
+        <caption>
+          <p>Training and validation performance in multi-subject scenarios.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="actuators-14-00378-g007.tif"/>
+      </fig>
+      <fig id="actuators-14-00378-f008" position="float">
+        <label>Figure 8</label>
+        <caption>
+          <p>Comparison between ground truth and estimation values.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="actuators-14-00378-g008.tif"/>
+      </fig>
+      <fig id="actuators-14-00378-f009" position="float">
+        <label>Figure 9</label>
+        <caption>
+          <p>Effect of the Input Scaling on model training and validation loss. Input Scaling: multiply the input data by a fixed scale.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="actuators-14-00378-g009.tif"/>
+      </fig>
+      <fig id="actuators-14-00378-f010" position="float">
+        <label>Figure 10</label>
+        <caption>
+          <p>L3 inter-subject angle estimation results.</p>
+        </caption>
+        <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="actuators-14-00378-g010.tif"/>
+      </fig>
+      <table-wrap id="actuators-14-00378-t001" position="float">
+        <object-id pub-id-type="pii">actuators-14-00378-t001_Table 1</object-id>
+        <label>Table 1</label>
+        <caption>
+          <p>Information of the subjects.</p>
+        </caption>
+        <table>
+          <thead>
+            <tr>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">Subjects</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">Gender</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">Age</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">Height (m)</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">Weight (kg)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td align="center" valign="middle">1</td>
+              <td align="center" valign="middle">male</td>
+              <td align="center" valign="middle">27</td>
+              <td align="center" valign="middle">1.86</td>
+              <td align="center" valign="middle">72</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">2</td>
+              <td align="center" valign="middle">male</td>
+              <td align="center" valign="middle">23</td>
+              <td align="center" valign="middle">1.80</td>
+              <td align="center" valign="middle">68</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">3</td>
+              <td align="center" valign="middle">male</td>
+              <td align="center" valign="middle">24</td>
+              <td align="center" valign="middle">1.68</td>
+              <td align="center" valign="middle">68</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">4</td>
+              <td align="center" valign="middle">male</td>
+              <td align="center" valign="middle">26</td>
+              <td align="center" valign="middle">1.75</td>
+              <td align="center" valign="middle">70</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">5</td>
+              <td align="center" valign="middle">female</td>
+              <td align="center" valign="middle">27</td>
+              <td align="center" valign="middle">1.70</td>
+              <td align="center" valign="middle">58</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">6</td>
+              <td align="center" valign="middle">female</td>
+              <td align="center" valign="middle">26</td>
+              <td align="center" valign="middle">1.63</td>
+              <td align="center" valign="middle">55</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle" style="border-bottom:solid thin">7</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">female</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">24</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">1.64</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">56</td>
+            </tr>
+          </tbody>
+        </table>
+      </table-wrap>
+      <table-wrap id="actuators-14-00378-t002" position="float">
+        <object-id pub-id-type="pii">actuators-14-00378-t002_Table 2</object-id>
+        <label>Table 2</label>
+        <caption>
+          <p>The size of datasets for each subject.</p>
+        </caption>
+        <table>
+          <thead>
+            <tr>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">Subjects</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">Training Set<break/>
+ (70%)</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">Validation Set <break/>
+(15%)</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">Test Set <break/>
+ (15%)</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">Shape</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td align="center" valign="middle">1</td>
+              <td align="center" valign="middle">11,089</td>
+              <td align="center" valign="middle">2376</td>
+              <td align="center" valign="middle">2377</td>
+              <td rowspan="7" align="center" valign="middle" style="border-bottom:solid thin">Input: [7, 8, 17]<break/>Output: [1]</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">2</td>
+              <td align="center" valign="middle">8354</td>
+              <td align="center" valign="middle">1790</td>
+              <td align="center" valign="middle">1791</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">3</td>
+              <td align="center" valign="middle">9696</td>
+              <td align="center" valign="middle">2078</td>
+              <td align="center" valign="middle">2078</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">4</td>
+              <td align="center" valign="middle">10,371</td>
+              <td align="center" valign="middle">2222</td>
+              <td align="center" valign="middle">2223</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">5</td>
+              <td align="center" valign="middle">9695</td>
+              <td align="center" valign="middle">2078</td>
+              <td align="center" valign="middle">2078</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">6</td>
+              <td align="center" valign="middle">10,977</td>
+              <td align="center" valign="middle">2352</td>
+              <td align="center" valign="middle">2353</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle" style="border-bottom:solid thin">7</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">12,019</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">2576</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">2576</td>
+            </tr>
+          </tbody>
+        </table>
+      </table-wrap>
+      <table-wrap id="actuators-14-00378-t003" position="float">
+        <object-id pub-id-type="pii">actuators-14-00378-t003_Table 3</object-id>
+        <label>Table 3</label>
+        <caption>
+          <p>Results of the single-subject test set.</p>
+        </caption>
+        <table>
+          <thead>
+            <tr>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">Subjects</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">MAE</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">RMSE</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">
+                <inline-formula>
+                  <mml:math id="mm82">
+                    <mml:semantics>
+                      <mml:mstyle mathvariant="bold">
+                        <mml:msup>
+                          <mml:mi mathvariant="bold-italic">R</mml:mi>
+                          <mml:mn>2</mml:mn>
+                        </mml:msup>
+                      </mml:mstyle>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">CC</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td align="center" valign="middle">1</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm83">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>2.85</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm84">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>4.55</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">0.9928</td>
+              <td align="center" valign="middle">0.9965</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">2</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm85">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>2.88</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm86">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>4.07</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">0.9926</td>
+              <td align="center" valign="middle">0.9964</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">3</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm87">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>2.99</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm88">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>4.64</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">0.9910</td>
+              <td align="center" valign="middle">0.9956</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">4</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm89">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>3.51</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm90">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>5.33</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">0.9884</td>
+              <td align="center" valign="middle">0.9942</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">5</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm91">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>2.77</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm92">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>3.95</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">0.9933</td>
+              <td align="center" valign="middle">0.9968</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">6</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm93">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>2.94</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm94">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>4.36</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">0.9933</td>
+              <td align="center" valign="middle">0.9969</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle" style="border-bottom:solid thin">7</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm95">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>2.79</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm96">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>3.99</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">0.9951</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">0.9977</td>
+            </tr>
+          </tbody>
+        </table>
+      </table-wrap>
+      <table-wrap id="actuators-14-00378-t004" position="float">
+        <object-id pub-id-type="pii">actuators-14-00378-t004_Table 4</object-id>
+        <label>Table 4</label>
+        <caption>
+          <p>Results of the multi-subject test set.</p>
+        </caption>
+        <table>
+          <thead>
+            <tr>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">Subjects</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">MAE</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">RMSE</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">
+                <inline-formula>
+                  <mml:math id="mm97">
+                    <mml:semantics>
+                      <mml:mstyle mathvariant="bold">
+                        <mml:msup>
+                          <mml:mi mathvariant="bold-italic">R</mml:mi>
+                          <mml:mn>2</mml:mn>
+                        </mml:msup>
+                      </mml:mstyle>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">CC</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td align="center" valign="middle" style="border-bottom:solid thin">Multi-subject</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm98">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>3.30</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm99">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>4.75</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">0.9915</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">0.9962</td>
+            </tr>
+          </tbody>
+        </table>
+      </table-wrap>
+      <table-wrap id="actuators-14-00378-t005" position="float">
+        <object-id pub-id-type="pii">actuators-14-00378-t005_Table 5</object-id>
+        <label>Table 5</label>
+        <caption>
+          <p>Results of the inter-subject test set.</p>
+        </caption>
+        <table>
+          <thead>
+            <tr>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">Subjects</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">MAE</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">RMSE</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">
+                <inline-formula>
+                  <mml:math id="mm100">
+                    <mml:semantics>
+                      <mml:mstyle mathvariant="bold">
+                        <mml:msup>
+                          <mml:mi mathvariant="bold-italic">R</mml:mi>
+                          <mml:mn>2</mml:mn>
+                        </mml:msup>
+                      </mml:mstyle>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">CC</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td align="center" valign="middle">L1</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm101">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>14.69</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm102">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>21.45</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">0.8397</td>
+              <td align="center" valign="middle">0.9178</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">L2</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm103">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>13.85</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm104">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>18.20</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">0.8542</td>
+              <td align="center" valign="middle">0.9314</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">L3</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm105">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>13.64</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm106">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>19.38</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">0.8445</td>
+              <td align="center" valign="middle">0.9408</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">L4</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm107">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>16.99</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm108">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>24.33</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">0.7572</td>
+              <td align="center" valign="middle">0.8909</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">L5</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm109">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>17.51</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm110">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>25.13</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">0.7315</td>
+              <td align="center" valign="middle">0.8569</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">L6</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm111">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>18.14</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm112">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>24.97</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">0.7799</td>
+              <td align="center" valign="middle">0.8861</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle" style="border-bottom:solid thin">L7</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm113">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>13.87</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm114">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>18.55</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">0.8915</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">0.9464</td>
+            </tr>
+          </tbody>
+        </table>
+        <table-wrap-foot>
+          <fn>
+            <p>L<italic>i</italic> means leaving out the dataset of subject <italic>i</italic> (<italic>i</italic> = 1&#x2013;7) for validation and testing.</p>
+          </fn>
+        </table-wrap-foot>
+      </table-wrap>
+      <table-wrap id="actuators-14-00378-t006" position="float">
+        <object-id pub-id-type="pii">actuators-14-00378-t006_Table 6</object-id>
+        <label>Table 6</label>
+        <caption>
+          <p>Comparison of estimation performance with other methods.</p>
+        </caption>
+        <table>
+          <thead>
+            <tr>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">Research</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">Method</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">Scenarios</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">MAE</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">RMSE</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">
+                <inline-formula>
+                  <mml:math id="mm115">
+                    <mml:semantics>
+                      <mml:mstyle mathvariant="bold">
+                        <mml:msup>
+                          <mml:mi mathvariant="bold-italic">R</mml:mi>
+                          <mml:mn>2</mml:mn>
+                        </mml:msup>
+                      </mml:mstyle>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">CC</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td rowspan="3" align="center" valign="middle">[<xref ref-type="bibr" rid="B44-actuators-14-00378">44</xref>]</td>
+              <td rowspan="3" align="center" valign="middle">LSTM</td>
+              <td align="center" valign="middle">Single-subject</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm116">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>10.40</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm117">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>14.08</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">0.9221</td>
+              <td align="center" valign="middle">0.9600</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">Multi-subject</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm118">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>10.54</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm119">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>14.94</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">0.9165</td>
+              <td align="center" valign="middle">0.9574</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">Inter-subject</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm120">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>18.47</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm121">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>23.79</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">0.8046</td>
+              <td align="center" valign="middle">0.8951</td>
+            </tr>
+            <tr>
+              <td rowspan="3" align="center" valign="middle">[<xref ref-type="bibr" rid="B33-actuators-14-00378">33</xref>]</td>
+              <td rowspan="3" align="center" valign="middle">BiLSTM</td>
+              <td align="center" valign="middle">Single-subject</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm122">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>10.41</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm123">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>14.06</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">0.9219</td>
+              <td align="center" valign="middle">0.9601</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">Multi-subject</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm124">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>10.64</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm125">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>15.03</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">0.9154</td>
+              <td align="center" valign="middle">0.9568</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">Inter-subject</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm126">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>18.48</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm127">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>23.76</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">0.7797</td>
+              <td align="center" valign="middle">0.8964</td>
+            </tr>
+            <tr>
+              <td rowspan="3" align="center" valign="middle" style="border-bottom:solid thin">This paper</td>
+              <td rowspan="3" align="center" valign="middle" style="border-bottom:solid thin">STCCE</td>
+              <td align="center" valign="middle">Single-subject</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm128">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>2.96</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm129">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>4.41</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">0.9924</td>
+              <td align="center" valign="middle">0.9963</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">Multi-subject</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm130">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>3.30</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm131">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>4.75</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">0.9915</td>
+              <td align="center" valign="middle">0.9962</td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle" style="border-bottom:solid thin">Inter-subject</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm132">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>15.53</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm133">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:msup>
+                          <mml:mn>21.72</mml:mn>
+                          <mml:mo>&#x2218;</mml:mo>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">0.8141</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">0.9100</td>
+            </tr>
+          </tbody>
+        </table>
+      </table-wrap>
+      <table-wrap id="actuators-14-00378-t007" position="float">
+        <object-id pub-id-type="pii">actuators-14-00378-t007_Table 7</object-id>
+        <label>Table 7</label>
+        <caption>
+          <p>Paired <italic>t</italic>-test results based on MAE.</p>
+        </caption>
+        <table>
+          <thead>
+            <tr>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">Methods</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">Scenarios</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin">T-Statistic</th>
+              <th align="center" valign="middle" style="border-bottom:solid thin;border-top:solid thin"><italic>p</italic>-Value</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td rowspan="3" align="center" valign="middle">LSTM vs. STCCE</td>
+              <td align="center" valign="middle">Single-subject</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm134">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:mn>15.41</mml:mn>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm135">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:mn>2.36</mml:mn>
+                        <mml:mo>&#xD7;</mml:mo>
+                        <mml:msup>
+                          <mml:mrow>
+                            <mml:mn>10</mml:mn>
+                          </mml:mrow>
+                          <mml:mrow>
+                            <mml:mo>&#x2212;</mml:mo>
+                            <mml:mn>6</mml:mn>
+                          </mml:mrow>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">Multi-subject</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm136">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:mn>87.02</mml:mn>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm137">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:mn>5.23</mml:mn>
+                        <mml:mo>&#xD7;</mml:mo>
+                        <mml:msup>
+                          <mml:mrow>
+                            <mml:mn>10</mml:mn>
+                          </mml:mrow>
+                          <mml:mrow>
+                            <mml:mo>&#x2212;</mml:mo>
+                            <mml:mn>8</mml:mn>
+                          </mml:mrow>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">Inter-subject</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm138">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:mn>3.718</mml:mn>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm139">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:mn>0.00494</mml:mn>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+            </tr>
+            <tr>
+              <td rowspan="3" align="center" valign="middle" style="border-bottom:solid thin">BiLSTM vs. STCCE</td>
+              <td align="center" valign="middle">Single-subject</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm140">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:mn>15.88</mml:mn>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm141">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:mn>1.98</mml:mn>
+                        <mml:mo>&#xD7;</mml:mo>
+                        <mml:msup>
+                          <mml:mrow>
+                            <mml:mn>10</mml:mn>
+                          </mml:mrow>
+                          <mml:mrow>
+                            <mml:mo>&#x2212;</mml:mo>
+                            <mml:mn>6</mml:mn>
+                          </mml:mrow>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle">Multi-subject</td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm142">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:mn>158.93</mml:mn>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle">
+                <inline-formula>
+                  <mml:math id="mm143">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:mn>4.70</mml:mn>
+                        <mml:mo>&#xD7;</mml:mo>
+                        <mml:msup>
+                          <mml:mrow>
+                            <mml:mn>10</mml:mn>
+                          </mml:mrow>
+                          <mml:mrow>
+                            <mml:mo>&#x2212;</mml:mo>
+                            <mml:mn>9</mml:mn>
+                          </mml:mrow>
+                        </mml:msup>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" valign="middle" style="border-bottom:solid thin">Inter-subject</td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm144">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:mn>3.73</mml:mn>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+              <td align="center" valign="middle" style="border-bottom:solid thin">
+                <inline-formula>
+                  <mml:math id="mm145">
+                    <mml:semantics>
+                      <mml:mrow>
+                        <mml:mn>0.00487</mml:mn>
+                      </mml:mrow>
+                    </mml:semantics>
+                  </mml:math>
+                </inline-formula>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </table-wrap>
+    </sec>
+    <fn-group>
+      <fn>
+        <p><bold>Disclaimer/Publisher&#x2019;s Note:</bold> The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.</p>
+      </fn>
+    </fn-group>
+  </back>
+</article>

@@ -1,0 +1,1821 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.1 20151215//EN" "JATS-journalpublishing1.dtd">
+<article article-type="research-article" dtd-version="1.1" xml:lang="en" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+<front>
+ <journal-meta>
+ <journal-id journal-id-type="nlm-ta">Mathematical Biosciences and Engineering</journal-id>
+ <journal-id journal-id-type="publisher-id">Mathematical Biosciences and Engineering</journal-id>
+ <journal-title-group>
+ <journal-title>Mathematical Biosciences and Engineering</journal-title>
+ <abbrev-journal-title>MBE</abbrev-journal-title>
+ </journal-title-group>
+ <issn pub-type="epub">1551-0018</issn>
+ <issn pub-type="ppub">1551-0018</issn>
+ <publisher>
+ <publisher-name>AIMS Press</publisher-name>
+ </publisher>
+ </journal-meta>
+ <article-meta>
+ <article-id pub-id-type="publisher-id">mbe-20-02-152</article-id>
+
+ <article-id pub-id-type="doi">10.3934/mbe.2023152</article-id>
+
+ <article-categories>
+ <subj-group>
+ <subject>Research article</subject>
+ </subj-group>
+ </article-categories>
+ <title-group>
+ <article-title>SE-TCN network for continuous estimation of upper limb joint angles</article-title>
+ </title-group>
+ <contrib-group>
+			 <contrib contrib-type="author">
+ <name>
+ <surname>Liu</surname>
+ <given-names>Xiaoguang</given-names>
+ </name>
+
+ <xref ref-type="aff" rid="aff1">1</xref>
+ <xref ref-type="aff" rid="aff2">2</xref>
+ </contrib>
+ <contrib contrib-type="author">
+ <name>
+ <surname>Wang</surname>
+ <given-names>Jiawei</given-names>
+ </name>
+
+ <xref ref-type="aff" rid="aff1">1</xref>
+ <xref ref-type="aff" rid="aff2">2</xref>
+ </contrib>
+ <contrib contrib-type="author">
+ <name>
+ <surname>Liang</surname>
+ <given-names>Tie</given-names>
+ </name>
+
+ <xref ref-type="aff" rid="aff1">1</xref>
+ <xref ref-type="aff" rid="aff2">2</xref>
+ </contrib>
+ <contrib contrib-type="author">
+ <name>
+ <surname>Lou</surname>
+ <given-names>Cunguang</given-names>
+ </name>
+
+ <xref ref-type="aff" rid="aff1">1</xref>
+ <xref ref-type="aff" rid="aff2">2</xref>
+ </contrib>
+ <contrib contrib-type="author">
+ <name>
+ <surname>Wang</surname>
+ <given-names>Hongrui</given-names>
+ </name>
+
+ <xref ref-type="aff" rid="aff1">1</xref>
+ <xref ref-type="aff" rid="aff2">2</xref>
+ </contrib>
+ <contrib contrib-type="author" corresp="yes">
+ <name>
+ <surname>Liu</surname>
+ <given-names>Xiuling</given-names>
+ </name>
+
+ <email>liuxiuling121@hotmail.com</email>
+ <xref ref-type="aff" rid="aff1">1</xref>
+ <xref ref-type="aff" rid="aff2">2</xref>
+ <xref ref-type="corresp" rid="cor1">&#42;</xref>
+ </contrib>
+ </contrib-group>
+	<aff id="aff1">
+			 <label>1</label>
+			 <addr-line>College of Electronic and Information Engineering, Hebei University, Baoding, Hebei, China</addr-line>
+		</aff>
+			<aff id="aff2">
+			 <label>2</label>
+			 <addr-line>Key Laboratory of Digital Medical Engineering of Hebei Province, Hebei University, Baoding, Hebei, China</addr-line>
+		</aff>
+
+ <author-notes>
+ <corresp id="cor1">Email: <email>liuxiuling121@hotmail.com</email></corresp>
+<fn id="fn1"><p>Academic Editor: Vladimir Mityushev</p></fn>
+ </author-notes>
+
+ <pub-date pub-type="ppub">
+ <day>2</day>
+ <month>12</month>
+ <year>2022</year>
+ </pub-date>
+
+ <volume>20</volume>
+ <issue>2</issue>
+ <fpage>3237</fpage>
+ <lpage>3260</lpage>
+
+ <history>
+ <date date-type="received">
+ <day>23</day>
+ <month>8</month>
+ <year>2022</year>
+ </date>
+<date date-type="rev-recd">
+ <day>22</day>
+ <month>11</month>
+ <year>2022</year>
+</date> 
+ <date date-type="accepted">
+ <day>23</day>
+ <month>11</month>
+ <year>2022</year>
+ </date>
+ </history>
+
+<permissions>
+ <copyright-statement>Copyright &#169; 2023 by Mathematical Biosciences and Engineering</copyright-statement>
+ <copyright-year>2023</copyright-year>
+ <license license-type="open-access" xlink:href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><?Pub Caret?>
+ <license-p>This work is licensed under a Creative Commons Attribution-NonCommercial-Share Alike 4.0 Unported License. To view a copy of this license, visit <ext-link ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by-nc-sa/4.0/">http://creativecommons.org/licenses/by-nc-sa/4.0/</ext-link></license-p>
+ </license>
+ </permissions>
+
+ <abstract>
+ <p>The maturity of human-computer interaction technology has made it possible to use surface electromyographic signals (sEMG) to control exoskeleton robots and intelligent prostheses. However, the available upper limb rehabilitation robots controlled by sEMG have the shortcoming of inflexible joints. This paper proposes a method based on a temporal convolutional network (TCN) to predict upper limb joint angles by sEMG. The raw TCN depth was expanded to extract the temporal features and save the original information. The timing sequence characteristics of the muscle blocks that dominate the upper limb movement are not apparent, leading to low accuracy of the joint angle estimation. Therefore, this study squeeze-and-excitation networks (SE-Net) to improve the network model of the TCN. Finally, seven movements of the human upper limb were selected for ten human subjects, recording elbow angle (EA), shoulder vertical angle (SVA), and shoulder horizontal angle (SHA) values during their movements. The designed experiment compared the proposed SE-TCN model with the backpropagation (BP) and long short-term memory (LSTM) networks. The proposed SE-TCN systematically outperformed the BP network and LSTM model by the mean <italic>RMSE</italic> values: by 25.0 and 36.8% for EA, by 38.6 and 43.6% for SHA, and by 45.6 and 49.5% for SVA, respectively. Consequently, its <italic>R</italic><sup>2</sup> values exceeded those of BP and LSTM by 13.6 and 39.20% for EA, 19.01 and 31.72% for SHA, and 29.22 and 31.89% for SVA, respectively. This indicates that the proposed SE-TCN model has good accuracy and can be used to estimate the angles of upper limb rehabilitation robots in the future.</p>
+ </abstract>
+
+ <kwd-group>
+		<kwd>continuous angle estimation</kwd>
+		<kwd>human-computer interaction</kwd>
+		<kwd>sEMG</kwd>
+		<kwd>SE-TCN network</kwd>
+ </kwd-group>
+
+
+ </article-meta>
+</front>
+
+<body>
+
+<sec id="s1">
+<label>1</label>
+<title>Introduction</title>
+<p>Population ageing has become a global social issue. Aged people are more susceptible to Parkinson's disease and accidents, which result in various types of physical disabilities. Clinical studies have shown that reasonable rehabilitation training can help patients restore some limb functions. It also helps patients regain some of their living and working abilities. At present, robotics has been widely used in various industries. Robots have also successively started to be used in social services, medical care, rehabilitation, and other fields.</p>
+
+<p>Surface electromyography (sEMG) has been considered a reliable source of biosignals for human-computer interaction control <sup>[<xref ref-type="bibr" rid="b1">1</xref>]</sup>. sEMG is not easily affected by the external environment, such as light and ambient sound changes. During human movement, sEMG is generated by the muscle groups associated with the movement. sEMG can reflect the specific movement intention of the body to some extent <sup>[<xref ref-type="bibr" rid="b2">2</xref>]</sup>, and it can better establish a human-machine collaborative control system for rehabilitation robots. Compared to inertial sensors, sEMG-based control systems have more potential to enable human-machine collaboration.</p>
+
+<p>In remote control, robots can be used as replacements for safe and diverse tasks. However, the performance of current robotic systems is far below the expected level compared to human control and interaction capabilities during task execution <sup>[<xref ref-type="bibr" rid="b3">3</xref>]</sup>. Therefore, human motion or control capabilities are transferred to the robot through a neural interface to enhance the robot's functionality and interaction capabilities <sup>[<xref ref-type="bibr" rid="b4">4</xref>]</sup>. SEMG decoding of the continuous joint angle provides a more natural and effective solution for the realization of human-computer interaction <sup>[<xref ref-type="bibr" rid="b5">5</xref>]</sup>. For example, sEMG signals can be used to control a robotic arm <sup>[<xref ref-type="bibr" rid="b6">6</xref>]</sup> remotely. A human activity-aware shared control solution for medical human-robot interaction is a hot research topic. Human-machine interactions based on sEMG can generate remote object operations that are more suitable for human perception. For example, shared human-robot control incorporates the advantages of both humans and robots and is an effective way to facilitate efficient surgical procedures <sup>[<xref ref-type="bibr" rid="b7">7</xref>]</sup>. sEMG-based perspective prediction for human activity-aware shared control solutions for medical human-computer interaction.</p>
+
+<p>Rehabilitation robots in the medical field are a successful example of human-robot interaction. Since rehabilitation robots can provide practical rehabilitation training, they can meet the shortage of rehabilitation resources while satisfying patients' rehabilitation training <sup>[<xref ref-type="bibr" rid="b8">8</xref>]</sup>. In addition, rehabilitation robots can improve the actual movement of human-robot interactions and provide behavioral predictions. Although the trigger control of traditional rehabilitation robots can meet training needs, the safety and comfort of control cannot be guaranteed to a certain extent <sup>[<xref ref-type="bibr" rid="b9">9</xref>]</sup>. Continuous control of the rehabilitation robot based on sEMG is a more feasible control strategy. The key is to obtain the shoulder and elbow angular motion by sEMG.</p>
+
+<p>Early on, only a small number of discrete motions could predict joint angles, which could have been more intuitive for implementing control schemes close to the natural hand. Continuous control of the upper limb rehabilitation robot using sEMG signals can simulate the continuous movement of human upper limbs and guide the rehabilitation training of patients. Therefore, continuous joint angle estimation by sEMG has become a hot topic of current research. The raw sEMG signal contains a large amount of information indicating the intention of upper limb movement. However, the random and nonsmooth nature of the raw signal cannot be directly applied to action recognition, so feature extraction of the sEMG signal is required <sup>[<xref ref-type="bibr" rid="b10">10</xref>]</sup>. The quality of feature extraction determines the output. Therefore, good feature engineering helps predict the upper limb's continuous angle <sup>[<xref ref-type="bibr" rid="b11">11</xref>]</sup>. Researchers usually choose time-domain, frequency-domain, and time-frequency domain features for sEMG feature extraction <sup>[<xref ref-type="bibr" rid="b12">12</xref>]</sup>. Time-domain features are commonly used, such as the mean absolute value (MAV), root mean square (RMS), and zero crossings (ZC). MAV is the average of the absolute values of the amplitude of the sEMG signal, RMS reflects the energy level of the sEMG during muscle activity, and ZC is the number of times the sEMG value crosses the transverse coordinate <sup>[<xref ref-type="bibr" rid="b13">13</xref>]</sup>.</p>
+
+<p>Researchers have used various regression models to establish a mapping relationship between sEMG and joint angles. Wang et al. <sup>[<xref ref-type="bibr" rid="b14">14</xref>]</sup> proposed using wavelet packet energy entropy in a particular subspace as a feature of the sEMG signal and using the Elman neural network optimized by a genetic algorithm to predict the shoulder and elbow joint angles. Jing et al. <sup>[<xref ref-type="bibr" rid="b15">15</xref>]</sup> used a BP artificial neural network to establish a mapping model between sEMG signals and elbow joint angles to predict elbow joint angles. Tang et al. <sup>[<xref ref-type="bibr" rid="b16">16</xref>]</sup> used the particle swarm optimization (PSO) algorithm to optimize the LSTM, and they used the optimized network to create a mapping between the sEMG signal and the joint angles.</p>
+
+<p>To improve the prediction of continuous motion angles of upper limb joints and the robustness of the model, we propose a neural network of SE-TCN. We improve the TCN network model to increase the accuracy of joint angle prediction. The experimental results indicate that the method proposed in this paper has high accuracy and robustness. The main contributions of this paper are as follows:</p>
+
+<p>1) We recorded sEMG of seven human upper limb movements as a dataset for the model.</p>
+
+<p>2) In this paper, the depth of TCN is extended to extract sEMG feature information while preserving the original data.</p>
+
+<p>3) The temporal features of the muscle blocks dominating upper limb movements are not obvious, resulting in low joint angle accuracy. In this paper, the SE-Net incorporated in the model can increase the weight of important feature information and improve the accuracy of joint angle prediction.</p>
+
+<p>4) To demonstrate the prediction performance of the SE-TCN model proposed in this paper in human-computer interaction. This paper plots the predicted joint angle curves and the corresponding actual joint angle curves to visualize the model performance. Each model's learning and generalization abilities were also analyzed using <italic>RMSE</italic>, <italic>R</italic><sup>2</sup>, and correlation coefficients.</p>
+
+<p>The rest of this paper is organized as follows. Section 2 describes the acquisition, presentation, and preprocessing process of sEMG signals in the dataset and introduces the basic principles of the SE-TCN. The experimental results obtained via the proposed and two reference models and their comparative analysis are presented in Section 3. The conclusions and future work are discussed in Section 4.</p>
+
+</sec>
+
+
+<sec id="s2">
+<label>2</label>
+<title>Materials and methods</title>
+<sec id="s2-1">
+<label>2.1</label>
+<title>Data acquisition</title>
+<p>A total of ten healthy subjects (five males and five females) were invited to participate in this data acquisition experiment to collect continuous motion angles and sEMG signals of the upper limb joints. The statistics on the subject's height, weight, and body mass index (BMI) are given in <xref ref-type="table" rid="Table1">Table 1</xref>.</p>
+
+<table-wrap id="Table1">
+<label>1</label><caption>
+<p>Subject information</p></caption>
+<table>
+<thead>
+<tr>
+<td style="class:table_top_border" align="left">Number of subjects</td>
+<td style="class:table_top_border" align="left">Male to female ratio</td>
+<td style="class:table_top_border" align="left">Average height (cm)</td>
+<td style="class:table_top_border" align="left">Average weight (kg)</td>
+<td style="class:table_top_border" align="left">Average<break/>BMI (kg/m<sup>2</sup>)</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="class:table_top_border2 table_bottom_border" align="left">10</td>
+<td style="class:table_top_border2 table_bottom_border" align="left">1:1</td>
+<td style="class:table_top_border2 table_bottom_border" align="left">170.6 ± 9.49</td>
+<td style="class:table_top_border2 table_bottom_border" align="left">62.19 ± 3.12</td>
+<td style="class:table_top_border2 table_bottom_border" align="left">21.37 ± 3.28</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>A 16-channel wireless electromyography (EMG) device from NORAXON, USA, was used to acquire sEMG signals and joint angles, with a sampling frequency of 1500 Hz. Wireless EMG sensors were placed on the anterior deltoid, middle deltoid, posterior deltoid, biceps, lateral triceps, and medial triceps. The position location of the electrodes is shown in <xref ref-type="fig" rid="Figure1">Figure 1</xref>. The sensor designations and sites are listed in <xref ref-type="table" rid="Table2">Table 2</xref>.</p>
+
+<fig id="Figure1">
+<label>1</label>
+<caption>
+<p>EMG sensor placement</p></caption>
+<graphic xlink:href="mbe-20-02-152-g001.jpg"></graphic>
+</fig>
+
+<table-wrap id="Table2">
+<label>2</label><caption>
+<p>Sensor names</p></caption>
+<table>
+<thead>
+<tr>
+<td style="class:table_top_border" align="left">Number</td>
+<td style="class:table_top_border" align="left">Maker Name</td>
+<td style="class:table_top_border" align="left">Location</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="class:table_top_border2" align="left">1.</td>
+<td style="class:table_top_border2" align="left">CH1</td>
+<td style="class:table_top_border2" align="left">ANT.DELTOID</td>
+</tr>
+<tr>
+<td align="left">2.</td>
+<td align="left">CH2</td>
+<td align="left">MID DELTOID.</td>
+</tr>
+<tr>
+<td align="left">3.</td>
+<td align="left">CH3</td>
+<td align="left">POST.DELTOID</td>
+</tr>
+<tr>
+<td align="left">4.</td>
+<td align="left">CH4</td>
+<td align="left">BICEPS BR.</td>
+</tr>
+<tr>
+<td align="left">5.</td>
+<td align="left">CH5</td>
+<td align="left">LAT. TRICEPS</td>
+</tr>
+<tr>
+<td style="class:table_bottom_border" align="left">6.</td>
+<td style="class:table_bottom_border" align="left">CH6</td>
+<td style="class:table_bottom_border" align="left">MED. TRICEPS</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>The angle acquisition device used NORAXON's angle sensors. As shown in <xref ref-type="fig" rid="Figure2">Figure 2</xref>, the angle sensors were placed on the shoulder and elbow joints of the subjects.</p>
+
+<fig id="Figure2">
+<label>2</label>
+<caption>
+<p>Angle sensor placement</p></caption>
+<graphic xlink:href="mbe-20-02-152-g002.jpg"></graphic>
+</fig>
+<p>Detailed information on the EMG and angle sensors used is given in <xref ref-type="table" rid="Table3">Table 3</xref>.</p>
+
+<table-wrap id="Table3">
+<label>3</label><caption>
+<p>Sensor information</p></caption>
+<table>
+<thead>
+<tr>
+<td style="class:table_top_border" align="left">Device</td>
+<td style="class:table_top_border" align="left">Information</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="class:table_top_border2" align="left"><inline-formula id="mbe-20-02-152-M1"><inline-graphic xlink:href="mbe-20-02-152-M1.jpg"/></inline-formula></td>
+<td style="class:table_top_border2" align="left">Wireless EMG Acquisition Sensors</td>
+</tr>
+<tr>
+<td align="left"><inline-formula id="mbe-20-02-152-M2"><inline-graphic xlink:href="mbe-20-02-152-M2.jpg"/></inline-formula></td>
+<td align="left">NORAXON double electrode patch (distance between electrodes is 18 mm)</td>
+</tr>
+<tr>
+<td align="left"><inline-formula id="mbe-20-02-152-M3"><inline-graphic xlink:href="mbe-20-02-152-M3.jpg"/></inline-formula></td>
+<td align="left">Two Inline 1D/2D Electrical Goniometer</td>
+</tr>
+<tr>
+<td style="class:table_bottom_border" align="left"><inline-formula id="mbe-20-02-152-M4"><inline-graphic xlink:href="mbe-20-02-152-M4.jpg"/></inline-formula></td>
+<td style="class:table_bottom_border" align="left">X-Y Goniometer Sensor</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>For good contact between the sensor and the arm muscles, the skin surface of the recording area was wiped clean with alcohol before placing the sensor. When the subject's skin was dehydrated, the area was tapped with medical tape to remove the skin cells. This helped to improve the quality of the obtained sEMG signal. In this paper, seven movements were designed, as shown in <xref ref-type="fig" rid="Figure3">Figure 3</xref>, to simulate the angle of the elbow and shoulder joints of the actual movement. These movements were (ⅰ) elbow joint flexion/extension, (ⅱ) shoulder joint flexion/extension, (ⅲ) shoulder joint horizontal adduction/abduction, (ⅳ) shoulder joint vertical adduction/abduction, (ⅴ) shoulder joint horizontal adduction/abduction and elbow flexion/extension, (ⅵ) shoulder joint flexion/extension and elbow flexion/extension, and (ⅶ) shoulder joint vertical adduction/abduction and elbow flexion/extension.</p>
+<fig id="Figure3">
+<label>3</label>
+<caption>
+<p>Simulate the movement of the upper body</p></caption>
+<graphic xlink:href="mbe-20-02-152-g003.jpg"></graphic>
+</fig>
+<p>To simulate actual upper limb movements, subjects performed the following actions: elbow joint flexion/extension (in the XZ plane, <xref ref-type="fig" rid="Figure3">Figure 3(b)</xref>), shoulder joint flexion/extension (in the XZ plane, <xref ref-type="fig" rid="Figure3">Figure 3(c)</xref>), shoulder joint horizontal adduction/abduction (in the YZ plane, <xref ref-type="fig" rid="Figure3">Figure 3(d)</xref>), shoulder joint vertical adduction/abduction (in the XY plane, <xref ref-type="fig" rid="Figure3">Figure 3(e)</xref>), and three shoulder adduction/abduction and elbow flexion/extension simultaneous movements (in YZ plane—<xref ref-type="fig" rid="Figure3">Figure 3(f)</xref>, XZ plane—<xref ref-type="fig" rid="Figure3">Figure 3(g)</xref> and XY plane—<xref ref-type="fig" rid="Figure3">Figure 3(g)</xref>). For example, <xref ref-type="fig" rid="Figure3">Figure 3(b)</xref> shows that the shoulder joint remained unchanged when measuring the elbow joint angle. Meanwhile, when measuring the shoulder joint, the elbow joint remained unchanged, as shown in <xref ref-type="fig" rid="Figure3">Figure 3(c)</xref>–<xref ref-type="fig" rid="Figure3">(e)</xref>. When measuring the elbow joint and shoulder joint angle at the same time, the crankshaft was shifted before the shoulder joint (<xref ref-type="fig" rid="Figure3">Figure 3(f)</xref>–<xref ref-type="fig" rid="Figure3">(h)</xref>). Simultaneous measurement of EA, SVA, and SHA angles was also performed.</p>
+
+
+<p>Before the sEMG signal and angle signal acquisition, these basic movements had to be familiarized. sEMG signals and upper limb joint angles were acquired simultaneously to maintain correspondence. Subjects were asked to perform these movements at the same speed within three minutes, repeating each movement five times. At the beginning of the action, the acquisition device records the sEMG signal and the angle sensor signal with a sampling frequency of 1500 Hz. It saves the data after completing all the actions. For example, it took 3 min for subject 1 to complete all the activities and store 270,000 data samples. We constructed the dataset by saving data from each subject and then used 70% of the collected experimental data as the training set, 20% as the validation set, and 10% as the test set. The study complied with the Declaration of Helsinki regulations, and the Ethics Committee approved the protocol. All subjects gave written informed consent and permitted their photographing and data to be included in publications for scientific and educational purposes.</p>
+
+</sec>
+
+
+<sec id="s2-2">
+<label>2.2</label>
+<title>Data preprocessing</title>
+<p>Acquiring sEMG signals may be disturbed by environmental noise, so the received sEMG signals had to be denoised. Since the effective information of the sEMG signals is mainly distributed between 20 and 200 Hz, this paper used the third-order Butterworth bandpass filter to retain frequencies between 20 and 200 Hz. The attenuation rate of the filter was 18 dB per octave. At the same time, this paper uses a notch filter to remove 50 Hz power frequency interference. To prove the filter's effectiveness, the signal spectrograms before and after sEMG filtering were obtained and plotted in <xref ref-type="fig" rid="Figure4">Figure 4</xref>. As can be seen from the dotted line in <xref ref-type="fig" rid="Figure4">Figure 4</xref>, the filter is able to effectively remove low frequency signals from 0 to 20 and 50 Hz of industrial frequency interference signals.</p>
+
+<fig id="Figure4">
+<label>4</label>
+<caption>
+<p>Preprocessing results</p></caption>
+<graphic xlink:href="mbe-20-02-152-g004.jpg"></graphic>
+</fig>
+</sec>
+
+
+<sec id="s2-3">
+<label>2.3</label>
+<title>Feature extraction</title>
+<p>In this paper, the method of selecting a sliding time window for data segmentation was chosen, and the signal features were calculated and analyzed by obtaining several sEMG subdata segments. A sliding window of 100 ms was selected, and the signal was characterized by feature extraction with a sliding step of one sample. Currently, time domain, frequency domain, and time-frequency domain features have been widely used to analyze and process sEMG signals <sup>[<xref ref-type="bibr" rid="b17">17</xref>,<xref ref-type="bibr" rid="b18">18</xref>]</sup>. Three time-domain features of variance (VAR), mean absolute value (MAV), root mean square (RMS), and median frequency (MF) were used in this study. These features of the sEMG signal can be described as follows:</p>
+
+<p>VAR:</p>
+
+<p><disp-formula>
+<label>1</label><tex-math id="E1">\begin{document}
+$ VAR = \frac{1}{n}{\sum }_{i = 1}^{n}{\left({x}_{i}-\stackrel{-}{x}\right)}^{2} $
+\end{document}</tex-math></disp-formula></p>
+
+<p>MAV:</p>
+
+<p><disp-formula>
+<label>2</label><tex-math id="E2">\begin{document}
+$ MAV = \frac{1}{n}{\sum }_{i = 1}^{n}\left|{x}_{i}\right| $
+\end{document}</tex-math></disp-formula></p>
+
+<p>RMS:</p>
+
+<p><disp-formula>
+<label>3</label><tex-math id="E3">\begin{document}
+$ RMS = \sqrt{\frac{1}{n}{\sum }_{i = 1}^{n}{{x}_{i}}^{2}} $
+\end{document}</tex-math></disp-formula></p>
+
+<p>MF:</p>
+
+<p><disp-formula>
+<label>4</label><tex-math id="E4">\begin{document}
+$ MF = \frac{1}{2}{\sum }_{i = 1}^{n}P\left({f}_{i}\right) $
+\end{document}</tex-math></disp-formula></p>
+
+</sec>
+
+
+<sec id="s2-4">
+<label>2.4</label>
+<title>SE-TCN</title>
+<p>In recent years, temporal convolutional network (TCN) networks have achieved remarkable results in dealing with temporal feature regression and multiclass classification. TCN networks have the following characteristics <sup>[<xref ref-type="bibr" rid="b19">19</xref>]</sup>.</p>
+
+<p><italic>Parallelism</italic>: Since convolutional neural networks use the same convolutional kernel for each layer, a long sequence of inputs can be processed in parallel with TCNs, unlike RNNs <sup>[<xref ref-type="bibr" rid="b20">20</xref>]</sup> and LSTMs <sup>[<xref ref-type="bibr" rid="b21">21</xref>]</sup>, which are processed sequentially.</p>
+
+<p><italic>Flexible receptive field:</italic> The introduction of hole convolution can expand the field of perception without increasing pooling, so the TCN network has a flexible field of perception.</p>
+
+<p><italic>Variable input length:</italic> 0-padding is added to the temporal convolutional network to enable the network to input data of different lengths.</p>
+
+<p><italic>More stable gradients:</italic> They do not explode or disappear due to sharing parameters in different time periods.</p>
+
+<p><italic>Less memory:</italic> The same layer of convolutional kernels in a temporal convolutional network is shared to take up less memory <sup>[<xref ref-type="bibr" rid="b22">22</xref>]</sup>.</p>
+
+<p>TCN consists of causal convolution, inflation convolution, and residual links. The difference between causal convolution and traditional convolutional neural networks is that it cannot see future data and is a one-way structure, not a two-way one. The value at the moment of causal convolution depends only on the value at the moment of the previous layer and the value before it, so it is known that causal convolution strictly adheres to the time constraint.</p>
+
+<p>The structure diagram of causal convolution is shown in <xref ref-type="fig" rid="Figure5">Figure 5</xref>. The input sequence of the causal convolution layer is $ X = \left({x}_{1}, {x}_{2}, \cdots , {x}_{T}\right) $, and the filter is $ F = \left({f}_{1}, {f}_{2}, , \cdots {f}_{k}\right) $. The causal convolution at $ {x}_{t} $ can be defined as Eq (5):</p>
+
+<p><disp-formula>
+<label>5</label><tex-math id="E5">\begin{document}
+$ \left(F*X\right)\left({x}_{t}\right) = {\sum }_{k = 1}^{K}{f}_{k}{x}_{t-K+k} $
+\end{document}</tex-math></disp-formula></p>
+
+<fig id="Figure5">
+<label>5</label>
+<caption>
+<p>Causal convolution structure diagram</p></caption>
+<graphic xlink:href="mbe-20-02-152-g005.jpg"></graphic>
+</fig>
+<p>Causal convolution also suffers from the deficiency that the size of the convolution kernel limits the modeling length of time. For longer correlations to be captured, many layers must be stacked linearly. Researchers have proposed inflated convolution to solve this problem, as shown in <xref ref-type="fig" rid="Figure6">Figure 6</xref> <sup>[<xref ref-type="bibr" rid="b23">23</xref>]</sup>.</p>
+
+<fig id="Figure6">
+<label>6</label>
+<caption>
+<p>Inflationary convolution structure diagram</p></caption>
+<graphic xlink:href="mbe-20-02-152-g006.jpg"></graphic>
+</fig>
+<p>Inflationary convolution allows for interval input sampling during convolution, and the sampling rate is controlled by $ d $ in <xref ref-type="fig" rid="Figure6">Figure 6</xref>. When $ d = 1 $, extended convolution is the regular causal convolution operation. Generally, the value of $ d $ is 1, 2, 4, etc. The value of $ d $ increases as the number of layers of the network structure increases. In the network training process, deepening the number of layers of the network structure, increasing the filter size, and increasing the expansion factor $ d $ can effectively increase the perceptual field of the convolutional network. In a network with a large receptive field, the neurons can involve a more extensive range of sequence data in the convolution operation of that layer, which helps to extract more global information. Conversely, a network with a smaller receptive field can obtain more detailed information in the sequence. Assuming that the expansion coefficient at $ {x}_{t} $ is $ d $, the expansion convolution can be defined as follows:</p>
+
+<p><disp-formula>
+<label>6</label><tex-math id="E6">\begin{document}
+$ \left(F*dX\right)\left({x}_{t}\right) = {\sum }_{k = 1}^{K}{f}_{k}{x}_{t-(K-k)d} $
+\end{document}</tex-math></disp-formula></p>
+
+<p>As the network layers deepen, the input data need to be operated several times with the constantly updated weight parameters, and the network structure will become more complex. To alleviate network degradation and other problems, the improved TCN structure incorporates residual connections, whose structural diagram is shown in <xref ref-type="fig" rid="Figure7">Figure 7</xref> <sup>[<xref ref-type="bibr" rid="b19">19</xref>]</sup>.</p>
+
+<fig id="Figure7">
+<label>7</label>
+<caption>
+<p>TCN with a residual link</p></caption>
+<graphic xlink:href="mbe-20-02-152-g007.jpg"></graphic>
+</fig>
+<p>The input to the TCN network is the extracted sEMG features, but there is a problem of importance loss for different feature channels during convolutional pooling. Squeeze and excitation networks (SE-Net) emerged to solve the problem of feature importance loss that occurs in the traditional convolution process <sup>[<xref ref-type="bibr" rid="b24">24</xref>]</sup>. SE-Net defaults that each feature channel is equally important, while the importance of different channels varies in the actual problem.</p>
+
+<p>SE-Net contains two parts, squeeze and excitation, and its structure is shown in <xref ref-type="fig" rid="Figure8">Figure 8</xref>. Here $ w $ and $ h $ are the feature map width and height, respectively; $ c $ is the number of channels; and the input feature map size is <italic>h</italic> ×<italic>w</italic> × <italic>c</italic>. Supposing the input is a feature channel of <italic>h</italic> × <italic>w</italic> × <italic>c</italic>, first perform a global average pooling on it, after the compression operation, the feature map is compressed into a 1 × 1 × <italic>c</italic> feature map, and then two fully connected layers are used to perform a nonlinear transformation of the squeeze result. Finally, there is the Scale section, where the results obtained using excitation are multiplied by the input features of the corresponding channel <sup>[<xref ref-type="bibr" rid="b25">25</xref>]</sup>.</p>
+
+<fig id="Figure8">
+<label>8</label>
+<caption>
+<p>SE-Net module structure diagram</p></caption>
+<graphic xlink:href="mbe-20-02-152-g008.jpg"></graphic>
+</fig>
+<p>Since the problem of feature channel importance loss is solved using SE-Net, the latter is placed before the TCN network. The sEMG signal features input to the TCN are first adjusted by SE-Net to adjust the weights, and then the upper limb joint angles are predicted by the TCN. The network adjusts the weights of SE-Net according to the loss function so that the individual sEMG signal features of the input model can adjust the weights they occupy. This allows the dominant muscle to occupy a higher weight when predicting the shoulder or elbow joint angle, depending on the dominant muscle.</p>
+
+<p>In addition, the depth of the TCN is extended, and the convolution module and residual module continue to be added to the original TCN network. Connecting the original input information with the convolved features. The number of outputs of the last fully connected layer is the same as the number of predicted joint angles. To maintain the integrity of the initial input information, the convolutional expansion factor $ d $ = 1 in the residual module, and the structure of the tandem TCN is shown in <xref ref-type="fig" rid="Figure9">Figure 9</xref>. The features extracted by each muscle are input into the SE-TCN module, and the algorithm flowchart is shown in <xref ref-type="fig" rid="Figure10">Figure 10</xref>.</p>
+
+<fig id="Figure9">
+<label>9</label>
+<caption>
+<p>Series TCN module structure diagram</p></caption>
+<graphic xlink:href="mbe-20-02-152-g009.jpg"></graphic>
+</fig>
+
+<fig id="Figure10">
+<label>10</label>
+<caption>
+<p>SE-TCN structure diagram</p></caption>
+<graphic xlink:href="mbe-20-02-152-g010.jpg"></graphic>
+</fig>
+<p>In <xref ref-type="fig" rid="Figure10">Figure 10</xref>, the SE-TCN model is trained using the training set in the network training stage. The network parameters are updated by the mean square error of the predicted angle of the model with respect to the actual angle. The best trained model is kept in the <italic>n</italic> iterations of the training network (Save model in <xref ref-type="fig" rid="Figure10">Figure 10</xref>). In the Network testing stage, the saved model is used to predict the joint angle from the test set data.</p>
+
+<p>In the selection of the parameters of the network model, we tried many times and finally selected the best set of parameters. The resulting SE-TCN model had a SE-Net filter size of 32, with 21 neurons in the second fully connected layer. The first TCN input layer had a filter size of 16, a convolutional kernel size of <italic>k</italic> = 3 and an expansion factor <italic>d</italic> = 2. The hidden layer had a filter size of 16, a convolutional kernel size <italic>k</italic> = 2, and <italic>d</italic> = 4. The second TCN input layer had a filter size of 32, a convolutional kernel size <italic>k</italic> = 3, an expansion factor <italic>d</italic> = 8, a filter size of the hidden layer of 64, a perceptual field <italic>k</italic> = 3, <italic>d</italic> = 16, a filter size of the output layer of 64, and a convolution kernel <italic>k</italic> = 1. Therefore, we used the mean square error $ \left(mse\right) $ to be the loss function, as shown in Eq (7):</p>
+
+<p><disp-formula>
+<label>7</label><tex-math id="E7">\begin{document}
+$ {l}_{mse} = \frac{{{\sum }_{i = 1}^{n}\left[{y}_{i}-{y}^{{'}}\right]}^{2}}{n} $
+\end{document}</tex-math></disp-formula></p>
+
+<p>The optimizer uses Adam, an algorithm that can replace the traditional stochastic gradient descent process for first-order optimization, which can iteratively update the network weights based on training data. It has the advantages of simple implementation, high computational efficiency, and small memory requirements. The learning rate of Adam was set to 0.01 in this paper.</p>
+
+</sec>
+
+
+<sec id="s2-5">
+<label>2.5</label>
+<title>Other models</title>
+<sec id="s2-5-1">
+<label>2.5.1</label>
+<title>Backpropagation (BP) network</title>
+<p>The BP network consists of an input, hidden, and output layer. Researchers have already implemented BP networks to predict upper limb joint angles <sup>[<xref ref-type="bibr" rid="b26">26</xref>]</sup>. This study used the input BP network with a 20-dimensional sEMG signal feature and angle signal, and the output was a three-dimensional angle signal. The number of neurons in the input layer of the BP network was 20, the number of neurons in the middle layer was 15, and the number of neurons in the output layer was 3.</p>
+
+</sec>
+
+
+<sec id="s2-5-2">
+<label>2.5.2</label>
+<title>Long Short-Term Memory (LSTM) network</title>
+<p>LSTM is a recurrent neural network (RNN) architecture consisting of a forgetting, input, and output gate. Researchers have proposed LSTM-based methods for estimating continuous joint angle motion <sup>[<xref ref-type="bibr" rid="b16">16</xref>]</sup>. The input LSTM was a 20-dimensional sEMG signal feature and angle signal, and the output was a three-dimensional angle signal. There were three layers of LSTM in the model, and the number of neurons in each layer of LSTM was 50. The learning rate was 0.001, the loss function was MSE, and the optimizer was the Adam algorithm.</p>
+
+</sec>
+
+</sec>
+
+
+<sec id="s2-6">
+<label>2.6</label>
+<title>Evaluation indicators</title>
+<p>This study used the root mean square error (<italic>RMSE</italic>) and the mean coefficient of determination $ ({R}^{2} $) to evaluate the angular prediction performance. The correlation coefficient is the metric used for the analysis to describe the estimation performance accurately. Ten subjects were tested separately using the correlation coefficient (<italic>CC</italic>).</p>
+
+<p>A smaller value of <italic>RMSE</italic> means better model prediction results. The <italic>RMSE</italic> is calculated as follows.</p>
+
+<p><disp-formula>
+<label>8</label><tex-math id="E8">\begin{document}
+$ RMSE = \sqrt{\frac{{\sum }_{n = 0}^{N}{\left({y}_{n}^{{'}}-{y}_{n}\right)}^{2}}{N}} $
+\end{document}</tex-math></disp-formula></p>
+
+<p>where $ N $ is the length of the joint angle, $ {y}_{n}^{{{'}}} $ is the estimated joint angle, and $ {y}_{n} $ is the actual joint angle. $ {R}^{2} $ is calculated as follows:</p>
+
+<p><disp-formula>
+<label>9</label><tex-math id="E9">\begin{document}
+$ {R}^{2} = 1-\frac{{\sum }_{n = 0}^{N}{\left({y}_{n}^{{'}}-{y}_{n}\right)}^{2}}{{\sum }_{n = 0}^{N}{\left({y}_{n}-\stackrel{-}{{y}_{n}}\right)}^{2}} $
+\end{document}</tex-math></disp-formula></p>
+
+<p>where $ {y}_{n} $ is the actual joint angle, $ \stackrel{-}{{y}_{n}} $ is the average of $ {y}_{n} $, and $ {y}_{n}^{{{'}}} $ is the estimated joint angle. <italic>R</italic><sup>2</sup> is between 0 and 1. The closer the result of <italic>R</italic><sup>2</sup> is to 1, the better the regression fit is. When the fit is greater than 0.8, the model is considered to have a better fit.</p>
+
+<p>The correlation coefficient measures the strength of the relationship between two sets of series and can be used to assess how well the predicted joint angles match the actual joint angles.</p>
+
+<p><disp-formula>
+<label>10</label><tex-math id="E10">\begin{document}
+$ r\left({y}^{{'}}, y\right) = \frac{cov({y}^{{'}}, y)}{\sqrt{Var\left[{y}^{{'}}\right]Var\left[y\right]}} $
+\end{document}</tex-math></disp-formula></p>
+
+<p>where $ r $ denotes the correlation coefficient, $ cov(y{{'}}, y) $ denotes the covariance of $ y{{'}} $ and $ y $, and $ var $ denotes the variance. The closer the correlation coefficient is to 1, the stronger and more positively correlated the correlation is.</p>
+
+</sec>
+
+</sec>
+
+
+<sec id="s3">
+<label>3</label>
+<title>Results</title>
+<p>The results of all analyses were based on data from ten healthy subjects summarized in <xref ref-type="table" rid="Table1">Table 1</xref>. Seven movements were designed to simulate the movements of the elbow and shoulder joints, each repeated five times. Seventy percent of the collected experimental data were used as the training set, 20% as the validation set, and 10% as the test set. In this paper, we used the angle estimation results to validate the accuracy and feasibility of the model versus other available models.</p>
+
+<sec id="s3-1">
+<label>3.1</label>
+<title>Performance with and without SE-Net</title>
+<p>Before comparing the models, experiments were conducted to check whether SE-Net improves the TCN network. The prediction results of the training set before adding SE-Net are shown in <xref ref-type="fig" rid="Figure11">Figure 11</xref>. The poor joint angle fit is the feature loss due to the different feature importance of the channels in the convolution pooling process. For example, the deltoid muscle dominates the shoulder joint extension, and the joint angle is poorly fitted when predicting the shoulder joint angle due to the nondominance of the deltoid feature among the input multidimensional features. With the inclusion of SE-Net, the prediction results of the training set were obtained, as shown in <xref ref-type="fig" rid="Figure12">Figure 12</xref>. It can be seen from the figure that the angle prediction result is better than that of the network without SE-Net. The input sEMG signal features first went through the SE-TCN to predict the angle, and the network adjusted the weight of SE-Net according to the loss function so that the features of the dominant motor muscle occupied a higher weight.</p>
+
+<fig id="Figure11">
+<label>11</label>
+<caption>
+<p>Angle prediction results of the TCN training set without SE-Net</p></caption>
+<graphic xlink:href="mbe-20-02-152-g011.jpg"></graphic>
+</fig>
+
+<fig id="Figure12">
+<label>12</label>
+<caption>
+<p>Angle prediction results of the TCN training set with SE-Net</p></caption>
+<graphic xlink:href="mbe-20-02-152-g012.jpg"></graphic>
+</fig>
+<p>In addition, the parameters of the network model remained consistent during the testing. All left-axis units are angles (°) for an accurate comparison of the results. It can be seen that the angles predicted by TCN became more accurate after adding SE-Net.</p>
+
+</sec>
+
+
+<sec id="s3-2">
+<label>3.2</label>
+<title>Comparison of angle estimation results of different models</title>
+<p>In this section, the performance of the proposed SE-TCN model for joint angle estimation was investigated and compared with the BP network and LSTM models. For model comparison, the proposed model and the other two models were based on the TensorFlow and Keras <sup>[<xref ref-type="bibr" rid="b27">27</xref>]</sup> frameworks, and the sEMG data after preprocessing and feature extraction were used as a comparison between each input validation model. To estimate the shoulder and elbow joint angles of the subjects, the processed sEMG signals were fed into the BP, LSTM and SE-TCN networks for training. The proposed SE-TCN model had significantly better fitting ability than the BP network and the LSTM model.</p>
+
+<p>As shown in <xref ref-type="fig" rid="Figure13">Figure 13</xref>, BP and LSTM had poorer angle prediction results than SE-TCN. The prediction errors of the BP and LSTM models were more apparent when the joint motion amplitude was large. Meanwhile, the proposed SE-TCN model could predict the joint motion most precisely, and the prediction curves nearly overlapped with the actual curves.</p>
+
+<fig id="Figure13">
+<label>13</label>
+<caption>
+<p>BP, LSTM and SE-TCN networks training set results</p></caption>
+<graphic xlink:href="mbe-20-02-152-g013.jpg"></graphic>
+</fig>
+<p>After training, the test set was fed into the BP network (<xref ref-type="fig" rid="Figure14">Figure 14(a)</xref>), the LSTM model (<xref ref-type="fig" rid="Figure14">Figure 14(b)</xref>), and the SE-TCN model (<xref ref-type="fig" rid="Figure14">Figure 14(c)</xref>) for prediction. The BP network was less accurate and smoother in predicting SVA angles, and the LSTM network improved slightly but was still lacking in fine angle prediction. The proposed SE-TCN network had more precise and smoother angles than the BP and LSTM networks in three consecutive motions. Because no effective feature weighting was performed before input to the network, the muscle features dominating the motion of a joint did not occupy more weight in predicting the joint angle.</p>
+
+<fig id="Figure14">
+<label>14</label>
+<caption>
+<p>Prediction results of three model validation sets: (a) BP network results, (b) LSTM network results, and (c) SE-TCN results</p></caption>
+<graphic xlink:href="mbe-20-02-152-g014.jpg"></graphic>
+</fig>
+</sec>
+
+
+<sec id="s3-3">
+<label>3.3</label>
+<title>Comparative analysis of the three models' performances</title>
+<p>The <italic>RMSE</italic> results on the joint angle prediction via the BP network, LSTM, and SE-TCN models for ten subjects are listed in <xref ref-type="table" rid="Table4">Table 4</xref>. When the sEMG signals after preprocessing and feature extraction were input into the network structure, the continuous estimated values of the BP network (EA: 8.479, SHA: 10.854, SVA: 11.530) and LSTM networks (EA: 7.168, SHA: 9.974, SVA: 10.705) were significantly higher than the continuous estimated values of the SE-TCN network (EA: 5.353, SHA: 6.121, SVA: 5.818). The mean <italic>RMSE</italic> of SE-TCN compared to BP and LSTM decreased by (EA: 25.3% SHA: 38.6%, SVA: 45.6%) and (EA: 36.8%, SHA: 43.6%, SVA: 49.5%). The lower the <italic>RMSE</italic> result is, the better the fitting performance of the model. Therefore, the prediction results of the SE-TCN were significantly better than those of BP and LSTM.</p>
+
+<table-wrap id="Table4">
+<label>4</label><caption>
+<p><italic>RMSE</italic> results for the average joint angle prediction of the three models</p></caption>
+<table>
+<thead>
+<tr>
+<td style="class:table_top_border" align="left">subject</td>
+<td style="class:table_top_border" colspan="3" align="center">BP Networks</td>
+<td style="class:table_top_border" colspan="3" align="center">LSTM</td>
+<td style="class:table_top_border" colspan="3" align="center">SE-TCN</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="class:table_top_border2" align="left"></td>
+<td style="class:table_top_border2" align="left">EA</td>
+<td style="class:table_top_border2" align="left">SHA</td>
+<td style="class:table_top_border2" align="left">SVA</td>
+<td style="class:table_top_border2" align="left">EA</td>
+<td style="class:table_top_border2" align="left">SHA</td>
+<td style="class:table_top_border2" align="left">SVA</td>
+<td style="class:table_top_border2" align="left">EA</td>
+<td style="class:table_top_border2" align="left">SHA</td>
+<td style="class:table_top_border2" align="left">SVA</td>
+</tr>
+<tr>
+<td align="left">1</td>
+<td align="left">7.891</td>
+<td align="left">6.367</td>
+<td align="left">12.104</td>
+<td align="left">11.645</td>
+<td align="left">11.944</td>
+<td align="left">12.640</td>
+<td align="left">6.489</td>
+<td align="left">5.904</td>
+<td align="left">2.763</td>
+</tr>
+<tr>
+<td align="left">2</td>
+<td align="left">11.359</td>
+<td align="left">17.648</td>
+<td align="left">8.256</td>
+<td align="left">7.013</td>
+<td align="left">10.646</td>
+<td align="left">16.217</td>
+<td align="left">6.139</td>
+<td align="left">4.416</td>
+<td align="left">3.169</td>
+</tr>
+<tr>
+<td align="left">3</td>
+<td align="left">10.594</td>
+<td align="left">17.115</td>
+<td align="left">8.724</td>
+<td align="left">7.105</td>
+<td align="left">10.163</td>
+<td align="left">13.580</td>
+<td align="left">6.648</td>
+<td align="left">8.228</td>
+<td align="left">7.497</td>
+</tr>
+<tr>
+<td align="left">4</td>
+<td align="left">5.075</td>
+<td align="left">10.954</td>
+<td align="left">16.622</td>
+<td align="left">4.750</td>
+<td align="left">13.678</td>
+<td align="left">11.576</td>
+<td align="left">3.567</td>
+<td align="left">7.200</td>
+<td align="left">5.691</td>
+</tr>
+<tr>
+<td align="left">5</td>
+<td align="left">4.221</td>
+<td align="left">9.709</td>
+<td align="left">17.019</td>
+<td align="left">5.450</td>
+<td align="left">10.766</td>
+<td align="left">6.044</td>
+<td align="left">4.353</td>
+<td align="left">7.629</td>
+<td align="left">7.020</td>
+</tr>
+<tr>
+<td align="left">6</td>
+<td align="left">13.377</td>
+<td align="left">9.633</td>
+<td align="left">8.784</td>
+<td align="left">6.604</td>
+<td align="left">7.903</td>
+<td align="left">9.039</td>
+<td align="left">6.007</td>
+<td align="left">7.839</td>
+<td align="left">8.498</td>
+</tr>
+<tr>
+<td align="left">7</td>
+<td align="left">8.609</td>
+<td align="left">14.616</td>
+<td align="left">11.541</td>
+<td align="left">5.010</td>
+<td align="left">10.018</td>
+<td align="left">7.746</td>
+<td align="left">4.526</td>
+<td align="left">7.727</td>
+<td align="left">7.776</td>
+</tr>
+<tr>
+<td align="left">8</td>
+<td align="left">8.930</td>
+<td align="left">10.646</td>
+<td align="left">18.606</td>
+<td align="left">6.725</td>
+<td align="left">8.600</td>
+<td align="left">19.618</td>
+<td align="left">5.146</td>
+<td align="left">6.666</td>
+<td align="left">6.357</td>
+</tr>
+<tr>
+<td align="left">9</td>
+<td align="left">6.417</td>
+<td align="left">4.037</td>
+<td align="left">6.680</td>
+<td align="left">6.907</td>
+<td align="left">7.423</td>
+<td align="left">7.143</td>
+<td align="left">5.331</td>
+<td align="left">2.521</td>
+<td align="left">5.994</td>
+</tr>
+<tr>
+<td align="left">10</td>
+<td align="left">8.317</td>
+<td align="left">7.813</td>
+<td align="left">6.967</td>
+<td align="left">10.467</td>
+<td align="left">8.598</td>
+<td align="left">3.446</td>
+<td align="left">5.319</td>
+<td align="left">3.081</td>
+<td align="left">3.413</td>
+</tr>
+<tr>
+<td style="class:table_bottom_border" align="left">Average</td>
+<td style="class:table_bottom_border" align="left">8.479</td>
+<td style="class:table_bottom_border" align="left">10.854</td>
+<td style="class:table_bottom_border" align="left">11.530</td>
+<td style="class:table_bottom_border" align="left">7.168</td>
+<td style="class:table_bottom_border" align="left">9.974</td>
+<td style="class:table_bottom_border" align="left">10.705</td>
+<td style="class:table_bottom_border" align="left">5.353</td>
+<td style="class:table_bottom_border" align="left">6.121</td>
+<td style="class:table_bottom_border" align="left">5.818</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>The continuous estimated <italic>R</italic><sup>2</sup> evaluation results of the BP, LSTM, and SE-TCN networks are summarized in <xref ref-type="table" rid="Table5">Table 5</xref>. When the sEMG signals after preprocessing and feature extraction were incorporated into the network structure, the continuous estimated <italic>R</italic><sup>2</sup> values of the BP network (EA: 0.721, SHA: 0.708, SVA: 0.640) and the LSTM network (EA: 0.588, SHA: 0.640, SVA: 0.627) were significantly lower than the continuous estimated <italic>R</italic><sup>2</sup> values of the SE-TCN network (EA: 0.819, SHA: 0.843, SVA: 0.827). The mean <italic>R</italic><sup>2</sup> of SE-TCN compared to BP and LSTM increased by (EA: 13.60%, SHA: 19.01%, SVA: 29.22%) and (EA: 39.20% SHA: 31.72%, SVA: 31.89%). The higher the result of <italic>R</italic><sup>2</sup> is, the better the fitting performance of the surface model. The results show that the prediction results of the SE-TCN were significantly better than those of BP and LSTM.</p>
+
+<table-wrap id="Table5">
+<label>5</label><caption>
+<p><italic>R</italic><sup>2</sup> results for the average joint angle prediction of the three models</p></caption>
+<table>
+<thead>
+<tr>
+<td style="class:table_top_border" align="left">subject</td>
+<td style="class:table_top_border" colspan="3" align="center"><bold>BP Networks</bold></td>
+<td style="class:table_top_border" colspan="3" align="center"><bold>LSTM</bold></td>
+<td style="class:table_top_border" colspan="3" align="center"><bold>SE-TCN</bold></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="class:table_top_border2" align="left"></td>
+<td style="class:table_top_border2" align="left">EA</td>
+<td style="class:table_top_border2" align="left">SHA</td>
+<td style="class:table_top_border2" align="left">SVA</td>
+<td style="class:table_top_border2" align="left">EA</td>
+<td style="class:table_top_border2" align="left">SHA</td>
+<td style="class:table_top_border2" align="left">SVA</td>
+<td style="class:table_top_border2" align="left">EA</td>
+<td style="class:table_top_border2" align="left">SHA</td>
+<td style="class:table_top_border2" align="left">SVA</td>
+</tr>
+<tr>
+<td align="left">1</td>
+<td align="left">0.765</td>
+<td align="left">0.748</td>
+<td align="left">0.759</td>
+<td align="left">0.478</td>
+<td align="left">0.369</td>
+<td align="left">0.640</td>
+<td align="left">0.832</td>
+<td align="left">0.813</td>
+<td align="left">0.851</td>
+</tr>
+<tr>
+<td align="left">2</td>
+<td align="left">0.674</td>
+<td align="left">0.607</td>
+<td align="left">0.560</td>
+<td align="left">0.643</td>
+<td align="left">0.668</td>
+<td align="left">0.632</td>
+<td align="left">0.849</td>
+<td align="left">0.803</td>
+<td align="left">0.813</td>
+</tr>
+<tr>
+<td align="left">3</td>
+<td align="left">0.723</td>
+<td align="left">0.572</td>
+<td align="left">0.672</td>
+<td align="left">0.663</td>
+<td align="left">0.697</td>
+<td align="left">0.610</td>
+<td align="left">0.786</td>
+<td align="left">0.748</td>
+<td align="left">0.766</td>
+</tr>
+<tr>
+<td align="left">4</td>
+<td align="left">0.645</td>
+<td align="left">0.683</td>
+<td align="left">0.693</td>
+<td align="left">0.508</td>
+<td align="left">0.465</td>
+<td align="left">0.665</td>
+<td align="left">0.801</td>
+<td align="left">0.853</td>
+<td align="left">0.803</td>
+</tr>
+<tr>
+<td align="left">5</td>
+<td align="left">0.661</td>
+<td align="left">0.705</td>
+<td align="left">0.566</td>
+<td align="left">0.423</td>
+<td align="left">0.639</td>
+<td align="left">0.626</td>
+<td align="left">0.793</td>
+<td align="left">0.824</td>
+<td align="left">0.774</td>
+</tr>
+<tr>
+<td align="left">6</td>
+<td align="left">0.761</td>
+<td align="left">0.801</td>
+<td align="left">0.795</td>
+<td align="left">0.771</td>
+<td align="left">0.812</td>
+<td align="left">0.729</td>
+<td align="left">0.805</td>
+<td align="left">0.841</td>
+<td align="left">0.821</td>
+</tr>
+<tr>
+<td align="left">7</td>
+<td align="left">0.702</td>
+<td align="left">0.821</td>
+<td align="left">0.605</td>
+<td align="left">0.416</td>
+<td align="left">0.640</td>
+<td align="left">0.732</td>
+<td align="left">0.928</td>
+<td align="left">0.870</td>
+<td align="left">0.810</td>
+</tr>
+<tr>
+<td align="left">8</td>
+<td align="left">0.716</td>
+<td align="left">0.891</td>
+<td align="left">0.748</td>
+<td align="left">0.732</td>
+<td align="left">0.817</td>
+<td align="left">0.731</td>
+<td align="left">0.750</td>
+<td align="left">0.890</td>
+<td align="left">0.971</td>
+</tr>
+<tr>
+<td align="left">9</td>
+<td align="left">0.760</td>
+<td align="left">0.584</td>
+<td align="left">0.529</td>
+<td align="left">0.555</td>
+<td align="left">0.695</td>
+<td align="left">0.517</td>
+<td align="left">0.730</td>
+<td align="left">0.838</td>
+<td align="left">0.791</td>
+</tr>
+<tr>
+<td align="left">10</td>
+<td align="left">0.804</td>
+<td align="left">0.665</td>
+<td align="left">0.473</td>
+<td align="left">0.690</td>
+<td align="left">0.595</td>
+<td align="left">0.390</td>
+<td align="left">0.916</td>
+<td align="left">0.948</td>
+<td align="left">0.874</td>
+</tr>
+<tr>
+<td style="class:table_bottom_border" align="left">Average</td>
+<td style="class:table_bottom_border" align="left">0.721</td>
+<td style="class:table_bottom_border" align="left">0.708</td>
+<td style="class:table_bottom_border" align="left">0.640</td>
+<td style="class:table_bottom_border" align="left">0.588</td>
+<td style="class:table_bottom_border" align="left">0.640</td>
+<td style="class:table_bottom_border" align="left">0.627</td>
+<td style="class:table_bottom_border" align="left">0.819</td>
+<td style="class:table_bottom_border" align="left">0.843</td>
+<td style="class:table_bottom_border" align="left">0.827</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>The <italic>RMSE</italic> and <italic>R</italic><sup>2</sup> values of the ten subjects are plotted in <xref ref-type="fig" rid="Figure15">Figures 15</xref> and <xref ref-type="fig" rid="Figure16">16</xref>, respectively. The SE-TCN has the lowest <italic>RMSE</italic> and the highest <italic>R</italic><sup>2</sup> values. The prediction results of the three networks show that the SE-TCN network has the best performance.</p>
+
+<fig id="Figure15">
+<label>15</label>
+<caption>
+<p>Average <italic>RMSE</italic> results for the ten subjects in the three models</p></caption>
+<graphic xlink:href="mbe-20-02-152-g015.jpg"></graphic>
+</fig>
+
+<fig id="Figure16">
+<label>16</label>
+<caption>
+<p>Average <italic>R</italic><sup>2</sup> results for the ten subjects in the three models</p></caption>
+<graphic xlink:href="mbe-20-02-152-g016.jpg"></graphic>
+</fig>
+<p>Reducing the training time can improve the system's response speed, thereby improving the real-time performance of the system. Therefore, a more comprehensive comparative analysis of the models was conducted. The same data set and the same computer were used in this study to train the LSTM and SE-TCN networks and record the running time of the two models according to the comparative experiment. The time of each training session was recorded, as shown in <xref ref-type="fig" rid="Figure17">Figure 17</xref>. It can be seen that the model training speed of SE-TCN is much faster than LSTM.</p>
+
+<fig id="Figure17">
+<label>17</label>
+<caption>
+<p>Comparison of the training times of different networks</p></caption>
+<graphic xlink:href="mbe-20-02-152-g017.jpg"></graphic>
+</fig>
+</sec>
+
+
+<sec id="s3-4">
+<label>3.4</label>
+<title>Comparison of model salience</title>
+<p>These ten subjects were tested to demonstrate the reproducibility and accuracy of the method systematically. For each model, ten runs were made, and correlation coefficients were recorded for three angles. The mean values of the correlation coefficients for the subjects are listed in <xref ref-type="table" rid="Table6">Table 6</xref>. The results of the SE-TCN network (EA: 89.4%, SHA: 90.8%, SVA: 87.2%) were better than those of the LSTM network (EA: 80.9%, SHA: 83.7%, SVA: 80.9%) and BP networks (EA: 79.9%, SHA: 82.7%, SVA: 73.3%). To further verify whether the proposed SE-TCN model outperformed the BP and LSTM models, a t-test was performed. The test results and correlation coefficients of the ten subjects are presented in <xref ref-type="fig" rid="Figure18">Figure 18</xref>, confirming that the SE-TCN model significantly outperformed the BP and LSTM models. The stars (<sup>*</sup>) represent significance.</p>
+
+<table-wrap id="Table6">
+<label>6</label><caption>
+<p>Correlation coefficients of the measured and estimated joint angles for ten subjects under study were obtained via the three models</p></caption>
+<table>
+<thead>
+<tr>
+<td style="class:table_top_border" align="left">subject</td>
+<td style="class:table_top_border" colspan="3" align="center"><bold>BP Networks</bold></td>
+<td style="class:table_top_border" colspan="3" align="center"><bold>LSTM</bold></td>
+<td style="class:table_top_border" colspan="3" align="center"><bold>SE-TCN</bold></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="class:table_top_border2" align="left"></td>
+<td style="class:table_top_border2" align="left">EA</td>
+<td style="class:table_top_border2" align="left">SHA</td>
+<td style="class:table_top_border2" align="left">SVA</td>
+<td style="class:table_top_border2" align="left">EA</td>
+<td style="class:table_top_border2" align="left">SHA</td>
+<td style="class:table_top_border2" align="left">SVA</td>
+<td style="class:table_top_border2" align="left">EA</td>
+<td style="class:table_top_border2" align="left">SHA</td>
+<td style="class:table_top_border2" align="left">SVA</td>
+</tr>
+<tr>
+<td align="left">1</td>
+<td align="left">0.853</td>
+<td align="left">0.907</td>
+<td align="left">0.730</td>
+<td align="left">0.832</td>
+<td align="left">0.901</td>
+<td align="left">0.803</td>
+<td align="left">0.911</td>
+<td align="left">0.936</td>
+<td align="left">0.902</td>
+</tr>
+<tr>
+<td align="left">2</td>
+<td align="left">0.790</td>
+<td align="left">0.809</td>
+<td align="left">0.746</td>
+<td align="left">0.789</td>
+<td align="left">0.815</td>
+<td align="left">0.677</td>
+<td align="left">0.874</td>
+<td align="left">0.864</td>
+<td align="left">0.859</td>
+</tr>
+<tr>
+<td align="left">3</td>
+<td align="left">0.659</td>
+<td align="left">0.693</td>
+<td align="left">0.624</td>
+<td align="left">0.697</td>
+<td align="left">0.683</td>
+<td align="left">0.672</td>
+<td align="left">0.878</td>
+<td align="left">0.808</td>
+<td align="left">0.831</td>
+</tr>
+<tr>
+<td align="left">4</td>
+<td align="left">0.816</td>
+<td align="left">0.891</td>
+<td align="left">0.830</td>
+<td align="left">0.772</td>
+<td align="left">0.804</td>
+<td align="left">0.673</td>
+<td align="left">0.861</td>
+<td align="left">0.949</td>
+<td align="left">0.882</td>
+</tr>
+<tr>
+<td align="left">5</td>
+<td align="left">0.843</td>
+<td align="left">0.830</td>
+<td align="left">0.754</td>
+<td align="left">0.865</td>
+<td align="left">0.861</td>
+<td align="left">0.682</td>
+<td align="left">0.906</td>
+<td align="left">0.914</td>
+<td align="left">0.865</td>
+</tr>
+<tr>
+<td align="left">6</td>
+<td align="left">0.854</td>
+<td align="left">0.829</td>
+<td align="left">0.800</td>
+<td align="left">0.932</td>
+<td align="left">0.912</td>
+<td align="left">0.873</td>
+<td align="left">0.959</td>
+<td align="left">0.932</td>
+<td align="left">0.918</td>
+</tr>
+<tr>
+<td align="left">7</td>
+<td align="left">0.779</td>
+<td align="left">0.829</td>
+<td align="left">0.649</td>
+<td align="left">0.779</td>
+<td align="left">0.885</td>
+<td align="left">0.686</td>
+<td align="left">0.867</td>
+<td align="left">0.952</td>
+<td align="left">0.847</td>
+</tr>
+<tr>
+<td align="left">8</td>
+<td align="left">0.933</td>
+<td align="left">0.733</td>
+<td align="left">0.885</td>
+<td align="left">0.922</td>
+<td align="left">0.898</td>
+<td align="left">0.798</td>
+<td align="left">0.943</td>
+<td align="left">0.968</td>
+<td align="left">0.879</td>
+</tr>
+<tr>
+<td align="left">9</td>
+<td align="left">0.779</td>
+<td align="left">0.893</td>
+<td align="left">0.896</td>
+<td align="left">0.794</td>
+<td align="left">0.865</td>
+<td align="left">0.709</td>
+<td align="left">0.883</td>
+<td align="left">0.955</td>
+<td align="left">0.881</td>
+</tr>
+<tr>
+<td align="left">10</td>
+<td align="left">0.621</td>
+<td align="left">0.610</td>
+<td align="left">0.636</td>
+<td align="left">0.488</td>
+<td align="left">0.767</td>
+<td align="left">0.230</td>
+<td align="left">0.875</td>
+<td align="left">0.877</td>
+<td align="left">0.855</td>
+</tr>
+<tr>
+<td style="class:table_bottom_border" align="left">Average</td>
+<td style="class:table_bottom_border" align="left">0.793</td>
+<td style="class:table_bottom_border" align="left">0.802</td>
+<td style="class:table_bottom_border" align="left">0.755</td>
+<td style="class:table_bottom_border" align="left">0.787</td>
+<td style="class:table_bottom_border" align="left">0.839</td>
+<td style="class:table_bottom_border" align="left">0.680</td>
+<td style="class:table_bottom_border" align="left">0.896</td>
+<td style="class:table_bottom_border" align="left">0.916</td>
+<td style="class:table_bottom_border" align="left">0.872</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<fig id="Figure18">
+<label>18</label>
+<caption>
+<p>T-test of SE-TCN on BP and LSTM based on the statistical analysis results. '<sup>*</sup>' indicates statistical significance (p &#60; 0.05), '<sup>**</sup>' indicates statistical significance (p &#60; 0.01) '<sup>***</sup>' indicates statistical significance (p &#60; 0.001)</p>
+</caption>
+<graphic xlink:href="mbe-20-02-152-g018.jpg"></graphic>
+</fig>
+</sec>
+
+</sec>
+
+
+<sec id="s4">
+<label>4</label>
+<title>Discussions</title>
+<p>This study attempted to improve the prediction of upper limb joint angles using sEMG signals by comprehensively combining SE-Net and series TCN network components. The prediction results for multiple joint angles of the upper limbs show that the proposed SE-TCN features adjustable feature channel weights and a gradient-free burst of the TCN. It offers high accuracy and high performance in the task of predicting angles.</p>
+
+<p>After several evaluations, the proposed SE-TCN and available BP and LSTM networks could predict upper limb joint angles based on sEMG signals. Through comprehensive experiments, it was found that all three networks could fit the actual joint angles during training. Statistical results show that the mean <italic>RMSE</italic> of SE-TCN compared to BP and LSTM decreased by (EA: 25.3% SHA: 38.6%, SVA: 45.6%) and (EA: 36.8%, SHA: 43.6%, SVA: 49.5%). Compared to BP and LSTM, the mean <italic>R</italic><sup>2</sup> of SE-TCN increased by (EA: 13.60%, SHA: 19.01%, SVA: 29.22%) and (EA: 39.20% SHA: 31.72%, SVA: 31.89%). SE-TCN has better performance than other networks. By comparison of significance, the SE-TCN model outperformed the BP ($ \rho &#60; 0.001 $) and LSTM ($ \rho &#60; 0.01 $) models among the ten subjects. Although the BP network had the disadvantage of underpredicting temporal sequences, it was better than LSTM in some aspects, as in subject 4.</p>
+
+<p>The BP network was unable to explore the correlation of the sequence data in processing the time series, resulting in a poor fit of the BP network. Besides, although LSTM did outperform the BP network, due to the linear mode of processing it took longer training time under normal circumstances. Because TCN networks can perform convolution in parallel, the training time was much shorter. In addition, TCN solved the disadvantage of gradient explosion of LSTM. The SE-Net used in this paper alleviates the problem of missing feature importance in the traditional convolution process. The SE-TCN model had the best overall estimation performance in terms of joint angle prediction.</p>
+
+<p>However, this study had some limitations. The sensor we used is the NORAXON companion angle sensor. When the subject moved, it arched along with the elevated muscles. In human-machine interaction applications such as robot-assisted minimally invasive surgery, finer sensors are required to capture angular data.</p>
+
+<p>In a follow-up study, finer sensors will be used, and the network structure will be improved to extract better the information hidden in the time series. A larger population of participants with a broader age, weight, and BMI range will be recruited, and more significant sEMG features will be extracted further to improve the prediction of upper limb joint angles.</p>
+
+</sec>
+
+
+<sec id="s5">
+<label>5</label>
+<title>Conclusions</title>
+<p>The maturity of human-computer interaction technology has made possible the use of sEMG to control exoskeleton robots and intelligent prostheses. However, the angle control of the upper limb rehabilitation robot still has the disadvantage of inflexibility. Although BP and LSTM can predict the joint angles, they have the disadvantages of poor smoothness, high memory consumption, and low accuracy. In addition, LSTM typically requires a long training time.</p>
+
+<p>In this paper, we proposed the SE-TCN algorithm. Deepen and extend the network depth of the TCN to solve the problem of the long training time of LSTM. In addition, the temporal features of the muscle blocks dominating the upper limb movements are not apparent, resulting in low joint angle accuracy. SE-Net was added to adjust the feature weights of the network. Finally, we design experiments to compare the proposed SE-TCN network with the BP and LSTM networks. The results show that the SE-TCN proposed in this paper shows high accuracy and performance in predicting angles.</p>
+
+<p>The approach presented in this paper improved several aspects, including accuracy and training time. In the future, we will use this network further to expand the application of bioelectricity signals and human-computer interaction.</p>
+
+</sec>
+
+
+<sec id="s6">
+<title>Acknowledgments</title>
+<p>The authors would like to thank all the colleagues that have supported this work. This work is jointly supported by Natural Science Foundation of Hebei Province (No. F2021201002, No. F2021201005); Science and Technology Project of Hebei Education Department (No. ZD2020146); Key Research and Development Program of Baoding Science and Technology Bureau (No.1911Q001); The Program for Top 80 Innovative Talents in Colleges and Universities of Hebei Province (No. SLRC2017022).</p>
+
+</sec>
+
+
+<sec id="s7">
+<title>Conflict of interest</title>
+<p>We declare that we have no financial and personal relationships with other people or organizations that can inappropriately influence our work, there is no professional or other personal interest of any nature or kind in any product, service and/or company that could be construed as influencing the position presented in, or the review of, the manuscript entitled 'SE-TCN network for continuous estimation of upper limb joint angles'.</p>
+
+</sec>
+
+
+</body>
+<back>
+ <ref-list>
+ <title>References</title>
+ <ref id="b1">
+ <label>1</label>
+ <element-citation publication-type="journal">
+ <person-group person-group-type="author">
+ <name>
+ <surname>Vodovnik</surname>
+ <given-names>L.</given-names>
+ </name>
+ <name>
+ <surname>Long</surname>
+ <given-names>C.</given-names>
+ </name>
+ <name>
+ <surname>Reswick</surname>
+ <given-names>J. B.</given-names>
+ </name>
+ <name>
+ <surname>Lippay</surname>
+ <given-names>A.</given-names>
+ </name>
+ <name>
+ <surname>Starbuck</surname>
+ <given-names>D.</given-names>
+ </name>
+ </person-group>
+ <article-title>Myo-electric control of paralyzed muscles</article-title>
+ <source>IEEE Trans. Biomed. Eng.</source>
+ <year>1965</year>
+ <volume>BME-12</volume>
+ <fpage>169</fpage>
+ <lpage>172</lpage>
+ <pub-id pub-id-type="doi">10.1109/tbme.1965.4502374</pub-id>
+ <annotation><p>L. Vodovnik, C. Long, J. B. Reswick, A. Lippay, D. Starbuck, Myo-electric control of paralyzed muscles, <italic>IEEE Trans. Biomed. Eng.</italic>, <bold>BME-12</bold> (1965), 169–172. https://doi.org/10.1109/tbme.1965.4502374</p></annotation>
+ </element-citation>
+ </ref>
+
+ <ref id="b2">
+ <label>2</label>
+ <element-citation publication-type="journal">
+ <person-group person-group-type="author">
+ <name>
+ <surname>Geng</surname>
+ <given-names>W.</given-names>
+ </name>
+ <name>
+ <surname>Du</surname>
+ <given-names>Y.</given-names>
+ </name>
+ <name>
+ <surname>Jin</surname>
+ <given-names>W.</given-names>
+ </name>
+ <name>
+ <surname>Wei</surname>
+ <given-names>W.</given-names>
+ </name>
+ <name>
+ <surname>Hu</surname>
+ <given-names>Y.</given-names>
+ </name>
+ <name>
+ <surname>Li</surname>
+ <given-names>J.</given-names>
+ </name>
+ </person-group>
+ <article-title>Gesture recognition by instantaneous surface EMG images</article-title>
+ <source>Sci. Rep.</source>
+ <year>2016</year>
+ <volume>6</volume>
+ <fpage>36571</fpage>
+ <pub-id pub-id-type="doi">10.1038/srep36571</pub-id>
+ <annotation><p>W. Geng, Y. Du, W. Jin, W. Wei, Y. Hu, J. Li, Gesture recognition by instantaneous surface EMG images, <italic>Sci. Rep.</italic>, <bold>6</bold> (2016), 36571. https://doi.org/10.1038/srep36571</p></annotation>
+ </element-citation>
+ </ref>
+
+ <ref id="b3">
+ <label>3</label>
+ <element-citation publication-type="journal">
+ <person-group person-group-type="author">
+ <name>
+ <surname>Tsarouchi</surname>
+ <given-names>P.</given-names>
+ </name>
+ <name>
+ <surname>Makris</surname>
+ <given-names>S.</given-names>
+ </name>
+ <name>
+ <surname>Chryssolouris</surname>
+ <given-names>G.</given-names>
+ </name>
+ </person-group>
+ <article-title>Human-robot interaction review and challenges on task planning and programming</article-title>
+ <source>Int. J. Comput. Integr. Manuf.</source>
+ <year>2016</year>
+ <volume>29</volume>
+ <fpage>916</fpage>
+ <lpage>931</lpage>
+ <pub-id pub-id-type="doi">10.1080/0951192X.2015.1130251</pub-id>
+ <annotation><p>P. Tsarouchi, S. Makris, G. Chryssolouris, Human-robot interaction review and challenges on task planning and programming, <italic>Int. J. Comput. Integr. Manuf.</italic>, <bold>29</bold> (2016), 916–931. https://doi.org/10.1080/0951192X.2015.1130251</p></annotation>
+ </element-citation>
+ </ref>
+
+ <ref id="b4">
+ <label>4</label>
+ <element-citation publication-type="journal">
+ <person-group person-group-type="author">
+ <name>
+ <surname>Yang</surname>
+ <given-names>C.</given-names>
+ </name>
+ <name>
+ <surname>Zeng</surname>
+ <given-names>C.</given-names>
+ </name>
+ <name>
+ <surname>Liang</surname>
+ <given-names>P.</given-names>
+ </name>
+ <name>
+ <surname>Li</surname>
+ <given-names>Z.</given-names>
+ </name>
+ <name>
+ <surname>Li</surname>
+ <given-names>R.</given-names>
+ </name>
+ <name>
+ <surname>Su</surname>
+ <given-names>C.</given-names>
+ </name>
+ </person-group>
+ <article-title>Interface design of a physical human–robot interaction system for human impedance adaptive skill transfer</article-title>
+ <source>IEEE Trans. Autom. Sci. Eng.</source>
+ <year>2017</year>
+ <volume>15</volume>
+ <fpage>329</fpage>
+ <lpage>340</lpage>
+ <annotation><p>C. Yang, C. Zeng, P. Liang, Z. Li, R. Li, C. Su, Interface design of a physical human–robot interaction system for human impedance adaptive skill transfer, <italic>IEEE Trans. Autom. Sci. Eng.</italic>, <bold>15</bold> (2017), 329–340.</p></annotation>
+ </element-citation>
+ </ref>
+
+ <ref id="b5">
+ <label>5</label>
+ <note><p><![CDATA[ M. Bowman, J. Zhang, X. Zhang, An intent-based task-aware shared control framework for intuitive hands free telemanipulation, preprint, arXiv: 2003.03677. <a href="https://doi.org/10.48550/arXiv.2003.03677" target="_blank">https://doi.org/10.48550/arXiv.2003.03677</a>]]></p></note>
+ </ref>
+
+ <ref id="b6">
+ <label>6</label>
+ <element-citation publication-type="journal">
+ <person-group person-group-type="author">
+ <name>
+ <surname>Li</surname>
+ <given-names>S.</given-names>
+ </name>
+ <name>
+ <surname>Wang</surname>
+ <given-names>H.</given-names>
+ </name>
+ <name>
+ <surname>Rafique</surname>
+ <given-names>M. U.</given-names>
+ </name>
+ </person-group>
+ <article-title>A novel recurrent neural network for manipulator control with improved noise tolerance</article-title>
+ <source>IEEE Trans. Neural Networks Learn. Syst.</source>
+ <year>2017</year>
+ <volume>29</volume>
+ <fpage>1908</fpage>
+ <lpage>1918</lpage>
+ <pub-id pub-id-type="doi">10.1109/TNNLS.2017.2672989</pub-id>
+ <annotation><p>S. Li, H. Wang, M. U. Rafique, A novel recurrent neural network for manipulator control with improved noise tolerance, <italic>IEEE Trans. Neural Networks Learn. Syst.</italic>, <bold>29</bold> (2017), 1908–1918. https://doi.org/10.1109/TNNLS.2017.2672989</p></annotation>
+ </element-citation>
+ </ref>
+
+ <ref id="b7">
+ <label>7</label>
+ <note><p><![CDATA[ D. Zhang, Z. Wu, J. Chen, R. Zhu, A. Munawar, B. Xiao, et al., Human-robot shared control for surgical robot based on context-aware sim-to-real adaptation, preprint, arXiv: 2204.11116. <a href="https://doi.org/10.48550/arXiv.2204.11116" target="_blank">https://doi.org/10.48550/arXiv.2204.11116</a>]]></p></note>
+ </ref>
+
+ <ref id="b8">
+ <label>8</label>
+ <element-citation publication-type="journal">
+ <person-group person-group-type="author">
+ <name>
+ <surname>Bertani</surname>
+ <given-names>R.</given-names>
+ </name>
+ <name>
+ <surname>Melegari</surname>
+ <given-names>C.</given-names>
+ </name>
+ <name>
+ <surname>De Cola</surname>
+ <given-names>M. C.</given-names>
+ </name>
+ <name>
+ <surname>Bramanti</surname>
+ <given-names>A.</given-names>
+ </name>
+ <name>
+ <surname>Bramanti</surname>
+ <given-names>P.</given-names>
+ </name>
+ <name>
+ <surname>Calabr&#242;</surname>
+ <given-names>R. S.</given-names>
+ </name>
+ </person-group>
+ <article-title>Effects of robot-assisted upper limb rehabilitation in stroke patients: a systematic review with meta-analysis</article-title>
+ <source>Neurol. Sci.</source>
+ <year>2017</year>
+ <volume>38</volume>
+ <fpage>1561</fpage>
+ <lpage>1569</lpage>
+ <pub-id pub-id-type="doi">10.1007/s10072-017-2995-5</pub-id>
+ <annotation><p>R. Bertani, C. Melegari, M. C. De Cola, A. Bramanti, P. Bramanti, R. S. Calabr&#242;, Effects of robot-assisted upper limb rehabilitation in stroke patients: a systematic review with meta-analysis, <italic>Neurol. Sci.</italic>, <bold>38</bold> (2017), 1561–1569. https://doi.org/10.1007/s10072-017-2995-5</p></annotation>
+ </element-citation>
+ </ref>
+
+ <ref id="b9">
+ <label>9</label>
+ <element-citation publication-type="journal">
+ <person-group person-group-type="author">
+ <name>
+ <surname>Maciejasz</surname>
+ <given-names>P.</given-names>
+ </name>
+ <name>
+ <surname>Eschweiler</surname>
+ <given-names>J.</given-names>
+ </name>
+ <name>
+ <surname>Gerlach-Hahn</surname>
+ <given-names>K.</given-names>
+ </name>
+ <name>
+ <surname>Jansen-Troy</surname>
+ <given-names>A.</given-names>
+ </name>
+ <name>
+ <surname>Leonhardt</surname>
+ <given-names>S.</given-names>
+ </name>
+ </person-group>
+ <article-title>A survey on robotic devices for upper limb rehabilitation</article-title>
+ <source>J. NeuroEng. Rehabil.</source>
+ <year>2014</year>
+ <volume>11</volume>
+ <fpage>1</fpage>
+ <lpage>29</lpage>
+ <pub-id pub-id-type="doi">10.1186/1743-0003-11-3</pub-id>
+ <annotation><p>P. Maciejasz, J. Eschweiler, K. Gerlach-Hahn, A. Jansen-Troy, S. Leonhardt, A survey on robotic devices for upper limb rehabilitation, <italic>J. NeuroEng. Rehabil.</italic>, <bold>11</bold> (2014), 1–29. https://doi.org/10.1186/1743-0003-11-3</p></annotation>
+ </element-citation>
+ </ref>
+
+ <ref id="b10">
+ <label>10</label>
+ <element-citation publication-type="journal">
+ <person-group person-group-type="author">
+ <name>
+ <surname>Young</surname>
+ <given-names>A. J.</given-names>
+ </name>
+ <name>
+ <surname>Smith</surname>
+ <given-names>L. H.</given-names>
+ </name>
+ <name>
+ <surname>Rouse</surname>
+ <given-names>E. J.</given-names>
+ </name>
+ <name>
+ <surname>Hargrove</surname>
+ <given-names>L. J.</given-names>
+ </name>
+ </person-group>
+ <article-title>Classification of simultaneous movements using surface EMG pattern recognition</article-title>
+ <source>IEEE Trans. Biomed. Eng.</source>
+ <year>2012</year>
+ <volume>60</volume>
+ <fpage>1250</fpage>
+ <lpage>1258</lpage>
+ <pub-id pub-id-type="doi">10.1109/TBME.2012.2232293</pub-id>
+ <annotation><p>A. J. Young, L. H. Smith, E. J. Rouse, L. J. Hargrove, Classification of simultaneous movements using surface EMG pattern recognition, <italic>IEEE Trans. Biomed. Eng.</italic>, <bold>60</bold> (2012), 1250–1258. https://doi.org/10.1109/TBME.2012.2232293</p></annotation>
+ </element-citation>
+ </ref>
+
+ <ref id="b11">
+ <label>11</label>
+ <element-citation publication-type="journal">
+ <person-group person-group-type="author">
+ <name>
+ <surname>Wu</surname>
+ <given-names>X.</given-names>
+ </name>
+ <name>
+ <surname>Hou</surname>
+ <given-names>W.</given-names>
+ </name>
+ <name>
+ <surname>Zheng</surname>
+ <given-names>X.</given-names>
+ </name>
+ <name>
+ <surname>Wang</surname>
+ <given-names>H.</given-names>
+ </name>
+ <name>
+ <surname>Zha</surname>
+ <given-names>M.</given-names>
+ </name>
+ </person-group>
+ <article-title>Relationship between surface EMG and angle of elbow joint</article-title>
+ <source>Space Med. Med. Eng.</source>
+ <year>2006</year>
+ <volume>6</volume>
+ <annotation><p>X. Wu, W. Hou, X. Zheng, H. Wang, M. Zha, Relationship between surface EMG and angle of elbow joint, <italic>Space Med. Med. Eng.</italic>, <bold>6</bold> (2006).</p></annotation>
+ </element-citation>
+ </ref>
+
+ <ref id="b12">
+ <label>12</label>
+ <element-citation publication-type="journal">
+ <person-group person-group-type="author">
+ <name>
+ <surname>Karnam</surname>
+ <given-names>N. K.</given-names>
+ </name>
+ <name>
+ <surname>Turlapaty</surname>
+ <given-names>A. C.</given-names>
+ </name>
+ <name>
+ <surname>Dubey</surname>
+ <given-names>S. R.</given-names>
+ </name>
+ <name>
+ <surname>Gokaraju</surname>
+ <given-names>B.</given-names>
+ </name>
+ </person-group>
+ <article-title>Classification of sEMG signals of hand gestures based on energy features</article-title>
+ <source>Biomed. Signal Process. Control</source>
+ <year>2021</year>
+ <volume>70</volume>
+ <fpage>102948</fpage>
+ <pub-id pub-id-type="doi">10.1016/j.bspc.2021.102948</pub-id>
+ <annotation><p>N. K. Karnam, A. C. Turlapaty, S. R. Dubey, B. Gokaraju, Classification of sEMG signals of hand gestures based on energy features, <italic>Biomed. Signal Process. Control</italic>, <bold>70</bold> (2021), 102948. https://doi.org/10.1016/j.bspc.2021.102948</p></annotation>
+ </element-citation>
+ </ref>
+
+ <ref id="b13">
+ <label>13</label>
+ <element-citation publication-type="journal">
+ <person-group person-group-type="author">
+ <name>
+ <surname>Hudgins</surname>
+ <given-names>B.</given-names>
+ </name>
+ <name>
+ <surname>Parker</surname>
+ <given-names>P.</given-names>
+ </name>
+ <name>
+ <surname>Scott</surname>
+ <given-names>R. N.</given-names>
+ </name>
+ </person-group>
+ <article-title>A new strategy for multifunction myoelectric control</article-title>
+ <source>IEEE Trans. Biomed. Eng.</source>
+ <year>1993</year>
+ <volume>40</volume>
+ <fpage>82</fpage>
+ <lpage>94</lpage>
+ <pub-id pub-id-type="doi">10.1109/10.204774</pub-id>
+ <annotation><p>B. Hudgins, P. Parker, R. N. Scott, A new strategy for multifunction myoelectric control, <italic>IEEE Trans. Biomed. Eng.</italic>, <bold>40</bold> (1993), 82–94. https://doi.org/10.1109/10.204774</p></annotation>
+ </element-citation>
+ </ref>
+
+ <ref id="b14">
+ <label>14</label>
+ <element-citation publication-type="journal">
+ <person-group person-group-type="author">
+ <name>
+ <surname>Rafiee</surname>
+ <given-names>J.</given-names>
+ </name>
+ <name>
+ <surname>Rafiee</surname>
+ <given-names>M. A.</given-names>
+ </name>
+ <name>
+ <surname>Yavari</surname>
+ <given-names>F.</given-names>
+ </name>
+ <name>
+ <surname>Schoen</surname>
+ <given-names>M. P.</given-names>
+ </name>
+ </person-group>
+ <article-title>Feature extraction of forearm EMG signals for prosthetics</article-title>
+ <source>Expert Syst. Appl.</source>
+ <year>2011</year>
+ <volume>38</volume>
+ <fpage>4058</fpage>
+ <lpage>4067</lpage>
+ <pub-id pub-id-type="doi">10.1016/j.eswa.2010.09.068</pub-id>
+ <annotation><p>J. Rafiee, M. A. Rafiee, F. Yavari, M. P. Schoen, Feature extraction of forearm EMG signals for prosthetics, <italic>Expert Syst. Appl.</italic>, <bold>38</bold> (2011), 4058–4067. https://doi.org/10.1016/j.eswa.2010.09.068</p></annotation>
+ </element-citation>
+ </ref>
+
+ <ref id="b15">
+ <label>15</label>
+ <element-citation publication-type="journal">
+ <person-group person-group-type="author">
+ <name>
+ <surname>Wang</surname>
+ <given-names>J.</given-names>
+ </name>
+ <name>
+ <surname>Hao</surname>
+ <given-names>Q.</given-names>
+ </name>
+ <name>
+ <surname>Xi</surname>
+ <given-names>X.</given-names>
+ </name>
+ <name>
+ <surname>Cao</surname>
+ <given-names>J.</given-names>
+ </name>
+ <name>
+ <surname>Xue</surname>
+ <given-names>A.</given-names>
+ </name>
+ <name>
+ <surname>Wang</surname>
+ <given-names>H.</given-names>
+ </name>
+ </person-group>
+ <article-title>Estimation of continuous joint angles of upper limb based on sEMG by using GA-Elman neural network</article-title>
+ <source>Math. Probl. Eng.</source>
+ <year>2020</year>
+ <volume>2020</volume>
+ <annotation><p>J. Wang, Q. Hao, X. Xi, J. Cao, A. Xue, H. Wang, Estimation of continuous joint angles of upper limb based on sEMG by using GA-Elman neural network, <italic>Math. Probl. Eng.</italic>, <bold>2020</bold> (2020).</p></annotation>
+ </element-citation>
+ </ref>
+
+ <ref id="b16">
+ <label>16</label>
+ <element-citation publication-type="journal">
+ <person-group person-group-type="author">
+ <name>
+ <surname>Tang</surname>
+ <given-names>G.</given-names>
+ </name>
+ <name>
+ <surname>Sheng</surname>
+ <given-names>J.</given-names>
+ </name>
+ <name>
+ <surname>Wang</surname>
+ <given-names>D.</given-names>
+ </name>
+ <name>
+ <surname>Men</surname>
+ <given-names>S.</given-names>
+ </name>
+ </person-group>
+ <article-title>Continuous estimation of human upper limb joint angles by using PSO-LSTM model</article-title>
+ <source>IEEE Access</source>
+ <year>2020</year>
+ <volume>9</volume>
+ <fpage>17986</fpage>
+ <lpage>17997</lpage>
+ <pub-id pub-id-type="doi">10.1109/ACCESS.2020.3047828</pub-id>
+ <annotation><p>G. Tang, J. Sheng, D. Wang, S. Men, Continuous estimation of human upper limb joint angles by using PSO-LSTM model, <italic>IEEE Access</italic>, <bold>9</bold> (2020), 17986–17997. https://doi.org/10.1109/ACCESS.2020.3047828</p></annotation>
+ </element-citation>
+ </ref>
+
+ <ref id="b17">
+ <label>17</label>
+ <element-citation publication-type="journal">
+ <person-group person-group-type="author">
+ <name>
+ <surname>Phinyomark</surname>
+ <given-names>A.</given-names>
+ </name>
+ <name>
+ <surname>Phukpattaranont</surname>
+ <given-names>P.</given-names>
+ </name>
+ <name>
+ <surname>Limsakul</surname>
+ <given-names>C.</given-names>
+ </name>
+ </person-group>
+ <article-title>Feature reduction and selection for EMG signal classification</article-title>
+ <source>Expert Syst. Appl.</source>
+ <year>2012</year>
+ <volume>39</volume>
+ <fpage>7420</fpage>
+ <lpage>7431</lpage>
+ <pub-id pub-id-type="doi">10.1016/j.eswa.2012.01.102</pub-id>
+ <annotation><p>A. Phinyomark, P. Phukpattaranont, C. Limsakul, Feature reduction and selection for EMG signal classification, <italic>Expert Syst. Appl.</italic>, <bold>39</bold> (2012), 7420–7431. https://doi.org/10.1016/j.eswa.2012.01.102</p></annotation>
+ </element-citation>
+ </ref>
+
+ <ref id="b18">
+ <label>18</label>
+ <element-citation publication-type="journal">
+ <person-group person-group-type="author">
+ <name>
+ <surname>Phinyomark</surname>
+ <given-names>A.</given-names>
+ </name>
+ <name>
+ <surname>Khushaba</surname>
+ <given-names>R. N.</given-names>
+ </name>
+ <name>
+ <surname>Scheme</surname>
+ <given-names>E.</given-names>
+ </name>
+ </person-group>
+ <article-title>Feature extraction and selection for myoelectric control based on wearable EMG sensors</article-title>
+ <source>Sensors</source>
+ <year>2018</year>
+ <volume>18</volume>
+ <fpage>1615</fpage>
+ <pub-id pub-id-type="doi">10.3390/s18051615</pub-id>
+ <annotation><p>A. Phinyomark, R. N. Khushaba, E. Scheme, Feature extraction and selection for myoelectric control based on wearable EMG sensors, <italic>Sensors</italic>, <bold>18</bold> (2018), 1615. https://doi.org/10.3390/s18051615</p></annotation>
+ </element-citation>
+ </ref>
+
+ <ref id="b19">
+ <label>19</label>
+ <note><p><![CDATA[ S. Bai, J. Z. Kolter, V. Koltun, An empirical evaluation of generic convolutional and recurrent networks for sequence modeling, preprint, arXiv: 1803.01271. <a href="https://doi.org/10.48550/arXiv.1803.01271" target="_blank">https://doi.org/10.48550/arXiv.1803.01271</a>]]></p></note>
+ </ref>
+
+ <ref id="b20">
+ <label>20</label>
+ <note><p><![CDATA[ P. Liu, X. Qiu, X. Huang, Recurrent neural network for text classification with multi-task learning, preprint, arXiv: 1605.05101. <a href="https://doi.org/10.48550/arXiv.1605.05101" target="_blank">https://doi.org/10.48550/arXiv.1605.05101</a>]]></p></note>
+ </ref>
+
+ <ref id="b21">
+ <label>21</label>
+ <element-citation publication-type="journal">
+ <person-group person-group-type="author">
+ <name>
+ <surname>Hochreiter</surname>
+ <given-names>S.</given-names>
+ </name>
+ <name>
+ <surname>Schmidhuber</surname>
+ <given-names>J.</given-names>
+ </name>
+ </person-group>
+ <article-title>Long short-term memory</article-title>
+ <source>Neural Comput.</source>
+ <year>1997</year>
+ <volume>9</volume>
+ <fpage>1735</fpage>
+ <lpage>1780</lpage>
+ <pub-id pub-id-type="doi">10.1162/neco.1997.9.8.1735</pub-id>
+ <annotation><p>S. Hochreiter, J. Schmidhuber, Long short-term memory, <italic>Neural Comput.</italic>, <bold>9</bold> (1997), 1735–1780. https://doi.org/10.1162/neco.1997.9.8.1735</p></annotation>
+ </element-citation>
+ </ref>
+
+ <ref id="b22">
+ <label>22</label>
+ <note><p><![CDATA[ C. Lea, M. D. Flynn, R. Vidal, A. Reiter, G. D. Hager, Temporal convolutional networks for action segmentation and detection, in <italic>2017 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)</italic>, (2017), 156–165. <a href="https://doi.org/10.1109/CVPR.2017.113" target="_blank">https://doi.org/10.1109/CVPR.2017.113</a>]]></p></note>
+ </ref>
+
+ <ref id="b23">
+ <label>23</label>
+ <element-citation publication-type="journal">
+ <person-group person-group-type="author">
+ <name>
+ <surname>Zhu</surname>
+ <given-names>J.</given-names>
+ </name>
+ <name>
+ <surname>Su</surname>
+ <given-names>L.</given-names>
+ </name>
+ <name>
+ <surname>Li</surname>
+ <given-names>Y.</given-names>
+ </name>
+ </person-group>
+ <article-title>Wind power forecasting based on new hybrid model with TCN residual modification</article-title>
+ <source>Energy AI</source>
+ <year>2022</year>
+ <volume>10</volume>
+ <fpage>100199</fpage>
+ <pub-id pub-id-type="doi">10.1016/j.egyai.2022.100199</pub-id>
+ <annotation><p>J. Zhu, L. Su, Y. Li, Wind power forecasting based on new hybrid model with TCN residual modification, <italic>Energy AI</italic>, <bold>10</bold> (2022), 100199. https://doi.org/10.1016/j.egyai.2022.100199</p></annotation>
+ </element-citation>
+ </ref>
+
+ <ref id="b24">
+ <label>24</label>
+ <element-citation publication-type="journal">
+ <person-group person-group-type="author">
+ <name>
+ <surname>Guo</surname>
+ <given-names>X.</given-names>
+ </name>
+ <name>
+ <surname>Wang</surname>
+ <given-names>Q.</given-names>
+ </name>
+ <name>
+ <surname>Zheng</surname>
+ <given-names>J.</given-names>
+ </name>
+ </person-group>
+ <article-title>An intelligent computer-aided diagnosis approach for atrial fibrillation detection based on multi-scale convolution kernel and Squeeze-and-Excitation network</article-title>
+ <source>Biomed. Signal Process. Control</source>
+ <year>2021</year>
+ <volume>68</volume>
+ <fpage>102778</fpage>
+ <pub-id pub-id-type="doi">10.1016/j.bspc.2021.102778</pub-id>
+ <annotation><p>X. Guo, Q. Wang, J. Zheng, An intelligent computer-aided diagnosis approach for atrial fibrillation detection based on multi-scale convolution kernel and Squeeze-and-Excitation network, <italic>Biomed. Signal Process. Control</italic>, <bold>68</bold> (2021), 102778. https://doi.org/10.1016/j.bspc.2021.102778</p></annotation>
+ </element-citation>
+ </ref>
+
+ <ref id="b25">
+ <label>25</label>
+ <note><p><![CDATA[ J. Hu, L. Shen, G. Sun, Squeeze-and-excitation networks, in <italic>2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition</italic>, (2018), 7132–7141. <a href="https://doi.org/10.1109/CVPR.2018.00745" target="_blank">https://doi.org/10.1109/CVPR.2018.00745</a>]]></p></note>
+ </ref>
+
+ <ref id="b26">
+ <label>26</label>
+ <element-citation publication-type="journal">
+ <person-group person-group-type="author">
+ <name>
+ <surname>Aung</surname>
+ <given-names>Y. M.</given-names>
+ </name>
+ <name>
+ <surname>Al-Jumaily</surname>
+ <given-names>A.</given-names>
+ </name>
+ </person-group>
+ <article-title>Estimation of upper limb joint angle using surface EMG signal</article-title>
+ <source>Int. J. Adv. Rob. Syst.</source>
+ <year>2013</year>
+ <volume>10</volume>
+ <fpage>369</fpage>
+ <pub-id pub-id-type="doi">10.5772/56717</pub-id>
+ <annotation><p>Y. M. Aung, A. Al-Jumaily, Estimation of upper limb joint angle using surface EMG signal, <italic>Int. J. Adv. Rob. Syst.</italic>, <bold>10</bold> (2013), 369. https://doi.org/10.5772/56717</p></annotation>
+ </element-citation>
+ </ref>
+
+ <ref id="b27">
+ <label>27</label>
+ <note><p>M. Abadi, P. Barham, J. Chen, Z. Chen, A. Davis, J. Dean, et al., {TensorFlow}: a system for {Large-Scale} machine learning, in <italic>12th USENIX symposium on operating systems design and implementation (OSDI 16)</italic>, (2016), 265–283.</p></note>
+ </ref>
+
+ </ref-list>
+</back>
+</article>
+
