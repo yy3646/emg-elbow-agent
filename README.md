@@ -69,3 +69,45 @@ Use a separate execution checkout extracted from the approved v2 source archive.
 | `vertex-v4-parallel-fresh-4-source-v2.zip` | `0a2bc8c67ff8ddf28c4caabcf7bbdfc25e25c9b9d7cf0a5276a5959714a81f6f` |
 
 Use the template to see the configuration schema. Run the four-way live preflight in an independent PowerShell terminal with Docker Desktop’s Linux engine. Resume an existing batch with the same approved freeze, digest, and output directory. [Sanitized configuration template](configs/emg-experiments.vertex-v4.example.json) · [Four-way preflight, launch and resume](docs/formal-parallel-launch.md)
+
+## Task 6 · scoring and comparisons
+
+The shared batch scorer evaluates the Tasks 4–5 locked exports against
+evaluator-held targets using the existing toolkit evaluator. The
+[metric specification](docs/task-6-metric-specification.md) records the agreed
+MAE, R², three-way direction rule, equal recording weights, failure handling,
+matched contrasts, and the OpenSim interval selected before scoring. The
+existing A1/B1 fixed TCNs serve as references, as agreed for Task 6.
+
+Run in an evaluator checkout with the authorized test targets present. Keep
+the private handoff and fresh scoring output outside the source checkout. The command
+requires a new output directory and makes no model API or training calls.
+
+```bash
+python -m pip install -r requirements-scoring.txt
+python -B -m emg_scoring --handoff ../data --data data --out ../results/task6
+python -B -m unittest discover -s tests -p 'test_task6_scoring.py' -v
+```
+
+Open `results.html` in the output directory for the comparison tables and
+three figures. Seven CSV tables preserve individual runs, recording and load
+scores, condition summaries, and paired differences with their sample SDs and
+contributing counts. CSV direction values are fractions and runtimes are
+seconds; the page and figures show percentages and minutes. All differences
+are comparison minus reference. Negative MAE/cost/runtime differences favor
+the comparison; positive R²/direction differences favor it.
+
+`analysis_metadata.json` stores the metric specification and OpenSim
+preselection before the first target read, and records target, prediction
+manifest, dataset, and scorer identities with runtime package versions. The
+scorer requires the frozen EMG input hashes and full prediction grid to
+match. Failed slots remain in completion, cost, and runtime reporting; quality
+comparisons use only complete matched pairs. Three repetitions support
+descriptive comparisons for these two APIs and this dataset.
+
+The completed [results snapshot](results/task6/results.html) includes the
+comparison tables, figures, interpretation, and scoring provenance. This is
+a copy of the original evaluator output, published with the Task 6 source at
+the user's request. The raw handoff, prediction exports, and local environment
+are not part of this snapshot. GitHub shows the HTML source; download the
+results directory and open `results.html` locally to view the formatted page.

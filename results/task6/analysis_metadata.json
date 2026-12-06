@@ -1,0 +1,230 @@
+{
+  "state": "complete",
+  "prepared_at_eastern": "2026-12-06T14:26:38.742714-05:00",
+  "specification": "# Task 6 scoring specification\n\nAgreed in the project chat on December 6, 2026. This specification and the\nOpenSim example below were recorded before opening test targets or computing\nheld-out scores. The basis is the project plan's measures and comparisons,\nthe Tasks 4\u20135 handoff's scoring contract, and the user's approval of the\ndefinitions discussed in this chat.\n\n## Population and alignment\n\nUse the 36 ranks in the fresh four-way v2 handoff: two APIs, six conditions,\nand three repetitions. Join predictions and evaluator-held angles by\n`recording_id,sample_index`. Score all 30 official test recordings from\nzero-based sample 511 through the last sample, inclusive. Angles are in\ndegrees. Require unique, complete keys and finite values. A malformed export\nfails the whole run; do not silently drop samples or recordings.\n\nFor EMG input identity only, LF/CRLF transport conversion is permitted if\nconverting line endings reproduces the exact frozen SHA-256. Record the local\nbyte hash, frozen hash, and matching representation. Do not change any values.\n\n## Metrics\n\nFor each recording, let `y` be the reference angles, `p` the predicted angles,\nand `n` the number of scored samples.\n\n- **MAE (primary):** `mean(abs(y - p))`, in degrees.\n- **R\u00b2:** `1 - sum((y - p)**2) / sum((y - mean(y))**2)`. Use the reference\n  mean from that recording's scored samples. Preserve negative values. If\n  there are fewer than two samples or the reference is exactly constant,\n  report NA for every method on that recording. Do not replace undefined\n  values with zero or one.\n- **Direction agreement:**\n  `mean(sign(diff(y)) == sign(diff(p)))`. The signs are decreasing (-1),\n  unchanged (0), and increasing (+1). Both unchanged is a match; unchanged\n  versus movement is a mismatch. Include every adjacent pair within the\n  covered interval: the first is sample 512 versus 511. The denominator is\n  `n - 1`; there are no comparisons across recording boundaries. Use the\n  exported angles, one-sample differences, and an exact zero threshold.\n  Apply no smoothing, tolerance, rounding, or lag adjustment. Fewer than two\n  samples gives NA. Save fractions in CSVs and display percentages in figures\n  and comparison tables.\n\nAverage recording-level metrics equally across recordings, overall and\nseparately at 0, 1360, and 2270 g. Exclude only mathematically undefined metric\nvalues and report their contributing recording counts. Do not pool samples\nacross recordings or compute R\u00b2 after concatenating recordings.\n\n## References and comparisons\n\nThe user selected the existing fixed TCN as the reference in place of a\nseparately evaluated historical hand-designed model. A1 is the reference for\nA2 and A3; B1 is the reference for B2 and B3. These remain agent-selected\nhistory lengths under a fixed TCN architecture. Do not add a duplicate\nindependent-baseline row or choose a reference based on held-out scores.\n\nWithin each API and matched repetition/seed, compare A2 and A3 with A1, B2\nand B3 with B1, and B with A at each autonomy level. Compare the second API\nminus the first API within each matched condition and repetition/seed.\nDefine every contrast as comparison minus reference. Negative MAE, cost,\nand runtime differences favor the comparison; positive R\u00b2 and direction\ndifferences favor the comparison.\n\nShow all individual runs. Summarize run scores and paired differences using\nthe arithmetic mean and sample standard deviation (`ddof=1`). One available\nrun gives an undefined standard deviation. Use only available matched pairs\nfor each contrast and report the pair count. With three repetitions, results\nare descriptive; do not add significance tests or treat the 30 recordings as\n30 independent agent repetitions.\n\n## Completion, cost, and time\n\nRetain all planned slots, including failed, ineligible, and pending ones, in\ncompletion, cost, and time reporting. Completion means an eligible succeeded\nrun with a valid full prediction export. Failed runs have NA quality scores,\nnot invented zero scores. Each API/condition denominator is three.\n\nUse the handoff's reconciled per-run gross USD estimates and wall-clock\nseconds, including decisions, retrieval, training, validation, retries, and\nlocked inference. Do not substitute the sum of concurrent slot times for\nbatch wall time. Report historical aborted-batch cost separately from fresh\nformal cost. Show actual out-of-pocket charges, local GPU hours, and shared\nsetup/rendering time only when recorded; otherwise label them unreported.\nKeep pilot sessions separate from formal results.\n\n## OpenSim example selected before scoring\n\nTo satisfy the plan's requirement to choose an example before reviewing\nperformance, select the first subject at zero load, `1_flex_test_0`, using\nonly the public test-input grid. Select the middle 2000 covered samples:\n**28250 through 30249 inclusive**. The deterministic rule is\n`start = 511 + (n_samples - 511 - 2000) // 2`, `end = start + 1999`.\nThe grid lists 57989 samples for this recording. Use this same interval for\nevery Task 7 comparison; do not select the model, seed, or interval by test\nperformance. Sampling frequency is unspecified, so the interval is defined\nin samples. Rendering the OpenSim demonstration remains Task 7.\n\n## Implementation and outputs\n\nThe batch scorer reuses `emg_tools.evaluation.score`. The required outputs\nare run-, recording-, load-, and condition-level comparison tables; matched\ncontrast tables; figures showing quality, completion, cost, and runtime; and\nthe input/specification provenance needed to reproduce them. Keep generated\nresults and private handoff artifacts outside the source repository.\n",
+  "specification_sha256": "cfa5e17949639e1f4643c88ddcce9b065378f857bc883487e91295a0e92e36fb",
+  "opensim_preselection": {
+    "recording_id": "1_flex_test_0",
+    "first_sample_index": 28250,
+    "last_sample_index": 30249,
+    "samples": 2000,
+    "selection_basis": "Public grid only; middle 2000 covered samples, first subject at zero load"
+  },
+  "handoff_manifest_sha256": "dbf71b064951fb1c74c0a54dd38bd05f07edada6bcf263b1ffb19683a1e43045",
+  "public_grid_sha256": "bd32217cdaba8ea83528777098f07a3a3c0d946d6d208d70555977b7d97ca126",
+  "dataset_manifest_sha256": "f2125b6eaa898f37877c73a115035fff9ff9de80c2e2e25199e593c2e0a3ded5",
+  "test_input_identities": {
+    "1_flex_test_0": {
+      "local_sha256": "099967925e86632fa7912e37a50ae3cd3bfe73efc3d21fe99b947aaf119f9ab0",
+      "frozen_sha256": "77cb535a86aa642732a0b328b3533fc9df6e2bae56bfe479aaefe22b56d34dfd",
+      "matched_representation": "CRLF"
+    },
+    "1_flex_test_1360": {
+      "local_sha256": "00303f98aa98b6b65bf7c70b4954cb002a36018feca6e0ab78ef56eadcc3b12a",
+      "frozen_sha256": "553e3ca3788fe0e89d9961eaccdf56da31b7c7438c69c7705124cfa41222d9e6",
+      "matched_representation": "CRLF"
+    },
+    "1_flex_test_2270": {
+      "local_sha256": "74697acfadde593d6e704d9e75b431c3bbedb1319576108e300ac9c99365a0ce",
+      "frozen_sha256": "cd1ee1c5bc57d1847788474a20016cf33526c38c771a131537c4017fb91d3996",
+      "matched_representation": "CRLF"
+    },
+    "2_flex_test_0": {
+      "local_sha256": "f82c6d5e20b271f986700df43f13c2c0cc35aac16f272a610354e1b551dda710",
+      "frozen_sha256": "aed3f45aa518cb5ece2deae96bee3a2f59fbafc837f559d091eec63ab12563b0",
+      "matched_representation": "CRLF"
+    },
+    "2_flex_test_1360": {
+      "local_sha256": "0338f240edc44bb93803251bfaa21b6fb588d90032c0ea1f18d1e4bf137fd9d4",
+      "frozen_sha256": "566692b492f1eb6aa1c68106724fa82f9dd21516f8cace8c1f3228bb1593d879",
+      "matched_representation": "CRLF"
+    },
+    "2_flex_test_2270": {
+      "local_sha256": "06c8d5d7ce39f01030f6bef8ef8a34b48fcff0ddc6d9259ba935f1437de4bb6d",
+      "frozen_sha256": "220b1c7677b43d7511f3c5b1c40b22e30648dc45e2bc3f177c30a4bc12676b19",
+      "matched_representation": "CRLF"
+    },
+    "3_flex_test_0": {
+      "local_sha256": "789c669e055d266b52f38b22383fa90521308d84336d22c509071656174abeff",
+      "frozen_sha256": "57987ec1885c75480b94ac333abeb587066724d33b2012f1a8e2ecacc7bf2ed5",
+      "matched_representation": "CRLF"
+    },
+    "3_flex_test_1360": {
+      "local_sha256": "b2928a7ed9c8c2827c6c194e210cc8a15baa493ed3cf5191b08fd155334044df",
+      "frozen_sha256": "e3eef1eda5992ff4aa3be07d4cfac2b6d79105af716e4378842c5fef0742ca6f",
+      "matched_representation": "CRLF"
+    },
+    "3_flex_test_2270": {
+      "local_sha256": "b2d336a5956c2b72fcf5c9b5bbe49b20c3e93a1e93836380bc1dd8825e8ea02b",
+      "frozen_sha256": "a1a95ac6e986169bb3a4595493584e78d07f986f83becd14ddaa36679d7258af",
+      "matched_representation": "CRLF"
+    },
+    "4_flex_test_0": {
+      "local_sha256": "842c7c6db5d18bcfca41dd4f42206eb884fb4c807da4010c27bc5fe0f8939c2b",
+      "frozen_sha256": "bcf848a92979e140cb890217032f06e97225ac13f333681cf40015d415c235e5",
+      "matched_representation": "CRLF"
+    },
+    "4_flex_test_1360": {
+      "local_sha256": "19b6643b5ac48d76488b7827c307068d22289e55437d12718b46046bddba2b00",
+      "frozen_sha256": "cc31cd0d1a2dc002ba48f7336772ec3228195d5c2f67ac93b978c96cee1d3bdd",
+      "matched_representation": "CRLF"
+    },
+    "4_flex_test_2270": {
+      "local_sha256": "ba356e6a60f431b02cbc555b9f8f431ccc934bcf40040bbaa53254f62bdd324e",
+      "frozen_sha256": "0b46bce76f9d2cb3b836f9dc286ea7a04f2c6e08806bef5a93996713c7057309",
+      "matched_representation": "CRLF"
+    },
+    "5_flex_test_0": {
+      "local_sha256": "9cc07cf40f97b3839b0609489d85b5a88f08ce60e731072e4b95efbf5e84c535",
+      "frozen_sha256": "926a5001f4dca19b027963f297d865dcda6c3a25d468f0e2b664823c7c30e04a",
+      "matched_representation": "CRLF"
+    },
+    "5_flex_test_1360": {
+      "local_sha256": "f3e000ac6730891191d0f7c6c118f98bb1ec5660e376b163ef49a961e6c65595",
+      "frozen_sha256": "ad2f791c202a39c938b61f01adb14e3f323c9db4cd5749c4be1ba5d815561b9d",
+      "matched_representation": "CRLF"
+    },
+    "5_flex_test_2270": {
+      "local_sha256": "a3a0fbdac10e95a84871f3eec2e6764fbc826c5586f761cc5ca76bc0eb50cb3b",
+      "frozen_sha256": "a6c85f4075fe6ed410f7c068b6126c25755abdde5a0ed22ca59bf76a194b5823",
+      "matched_representation": "CRLF"
+    },
+    "6_flex_test_0": {
+      "local_sha256": "6a2502da20f0f5ebd4512864c09fce7e9f51e1437ab20a0884b5cfa250428bef",
+      "frozen_sha256": "dad9bfa7090bcb2ab77045bc1a9f066eeaaa74464cb19ab47a1512668b70e00a",
+      "matched_representation": "CRLF"
+    },
+    "6_flex_test_1360": {
+      "local_sha256": "fd44ed7172ad264e102c852fba2a21808dd5cbfff2ea6ba2ce1b54cc21f8ee06",
+      "frozen_sha256": "de30bef58853f40a651870d276d89d37fe04481c02f6393dae2fe5a3097c1bce",
+      "matched_representation": "CRLF"
+    },
+    "6_flex_test_2270": {
+      "local_sha256": "5a45af54135dfdbdbf34beedc9179c0f692c4de94e54951f5e48dfce0a7c616a",
+      "frozen_sha256": "76af3a1973884ff704100a3def2d3c9ab0ddce6994cf73f2435ddc7a6714dc3f",
+      "matched_representation": "CRLF"
+    },
+    "7_flex_test_0": {
+      "local_sha256": "679f1fced50a91f369a77fc3237d9dde6a4d9bedefce634095405b755a355bc7",
+      "frozen_sha256": "32fa207673ba2673c10215dfaee845c9a0e29707a1f892227224c74c25ba5554",
+      "matched_representation": "CRLF"
+    },
+    "7_flex_test_1360": {
+      "local_sha256": "bc42d54902bac6f57dccba7787ef5157973e9364885759cc41a5d53eeb5cc486",
+      "frozen_sha256": "440f3012a734a2886259db0a61b2e11b21f3ab1eb77a2f7d2b91f7afa1e20d51",
+      "matched_representation": "CRLF"
+    },
+    "7_flex_test_2270": {
+      "local_sha256": "546c913e6d3d97232efcf3af94cfa9fd7f9befe45c1d6541aa7f8cec7873693b",
+      "frozen_sha256": "358764e340af176b09dd5bc1c56276d934c24082884067324362c36d11f4fdb1",
+      "matched_representation": "CRLF"
+    },
+    "8_flex_test_0": {
+      "local_sha256": "e87629207ad6740efbf76c85d092ba503a69ddcb20cb7f747e4f765763d23dc8",
+      "frozen_sha256": "7ab6edb30c4c4111bb87bd05745102f4c17cd50099f44d5d9da963a180308131",
+      "matched_representation": "CRLF"
+    },
+    "8_flex_test_1360": {
+      "local_sha256": "ffc6baa7fc5b8be09ea8e0cc928c2679bd7be53595e150c4989cf7305a893db9",
+      "frozen_sha256": "cfa889618d7622d74ab908fc84e8724612cc1d20edc0dbe0f2b3e34a69bbe0fa",
+      "matched_representation": "CRLF"
+    },
+    "8_flex_test_2270": {
+      "local_sha256": "7d140b28e96850a8ac5483a25309c57926f9fc82f810e5bd98ce7a5a9ee6b7a7",
+      "frozen_sha256": "804b5d2ff45b9c2466bdbd4d5bd8d6a3e86e402b1254549c0b05d6f52fb4e574",
+      "matched_representation": "CRLF"
+    },
+    "9_flex_test_0": {
+      "local_sha256": "dea2792e8f9cec8756be981dc47fe99af859dd0b230d498df8808f5b38b38ade",
+      "frozen_sha256": "e23174c57868d3315aaf09a1bd26111e2b77bae4b0131d605c0169f4dfcc5c3a",
+      "matched_representation": "CRLF"
+    },
+    "9_flex_test_1360": {
+      "local_sha256": "b53fa2c642b8f1b2475760410d48f8aeefb7943d95dad74479127d073cd99e87",
+      "frozen_sha256": "6e2e3bac7dcbfc36365aee8c5103db09e39ae244e8e67da00bd3c01891651474",
+      "matched_representation": "CRLF"
+    },
+    "9_flex_test_2270": {
+      "local_sha256": "57c67df21da115c5fdf0454eb213200e7c5019645b223bb8d8ca1b72a2c9057a",
+      "frozen_sha256": "149d27a2ca92298b968db2d927f5a1140f54e206a8078f6ad2603e305f7f7dcf",
+      "matched_representation": "CRLF"
+    },
+    "10_flex_test_0": {
+      "local_sha256": "449e9f333c6cbfb8eb40ce6b8ae883f5e44a2da00910e326e429bae92876beca",
+      "frozen_sha256": "1984d6856885932772cc67a6ec786f4f8cf203fe25c73f00ea5a6ce7ac9fe449",
+      "matched_representation": "CRLF"
+    },
+    "10_flex_test_1360": {
+      "local_sha256": "6328cb0587bad57ed988549eabe659d60aba01c198578e8cc24d2741df254677",
+      "frozen_sha256": "8b8b7717a7cbfa1f73353cd81c4c0d18539b2671e204ed5c4f1ba2e6e5c3bfb4",
+      "matched_representation": "CRLF"
+    },
+    "10_flex_test_2270": {
+      "local_sha256": "8b09fcdf1fc45f8564c938a56e566495fa1a5b7cdde8f0f74ecfd6415ef19da4",
+      "frozen_sha256": "d0f39de46ecfa68db8b9c082899cce38e95e7c0efb2e55f3d198663552fb83c9",
+      "matched_representation": "CRLF"
+    }
+  },
+  "source_sha256": {
+    "emg_scoring/analysis.py": "c0b3a95b309f9a4aa619e616ff93c9d2675c6bcf0c78636b541ccb57a62f8893",
+    "emg_scoring/__init__.py": "494fb1e89bdaffa81803837669bf084ec37e07085edd956c7704bf466ed21373",
+    "emg_scoring/__main__.py": "175ddf2a33039395f33996a91658dd5c01f0650252bd4d4e86a73bb1c7691d50",
+    "emg_scoring/report.py": "4ddd45596fefa7d7fd506eff133cfe2d032a22a0f40caf58a02b58ed87caa50f",
+    "EMG_Course_Toolkit/EMG_Course_Toolkit/emg_tools/evaluation.py": "9e3727f4491682ffbdc3711a9055eac1b03e2dacd1b1b3a7995770b596260846",
+    "EMG_Course_Toolkit/EMG_Course_Toolkit/emg_tools/features.py": "ec8d231afabd7a0c6145c81c2af4d4a858d92404d4d046e86b50f361bb46e9ee"
+  },
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  },
+  "test_target_access_started_at_eastern": "2026-12-06T14:26:38.747251-05:00",
+  "target_sha256": {
+    "1_flex_test_0": "93b8781d3524834bb990e070fad90e342430fbd31fb86d4a141c576a4c83bbaa",
+    "1_flex_test_1360": "7722ec955dc99fe36f373a764e17711440c27f55f1000bf18a96d687a7ef6403",
+    "1_flex_test_2270": "71f202b27ede694fab27eb9562e3282eb0e7e5e262628e69db93f74660f03746",
+    "2_flex_test_0": "a7a2e07c4c7e0f3243413428cd22705de99e58555c282a818be3272a3972e875",
+    "2_flex_test_1360": "803bf24aa1e2997aff9424a672bb8962e7bd426f78b66440878bce6beb1e01b0",
+    "2_flex_test_2270": "dfe9c7f108d6b06677fcdbe19072decdf00c264bac89f3ad31a7c60e75f5f394",
+    "3_flex_test_0": "f8dac50540b5c0ea237446569c4bee71b6800dd56a9fd218e23489d0d4f6c3ab",
+    "3_flex_test_1360": "75c279e6fbde555ae87d76abee007f84fec39edde3aebf30e26f1f4493194e35",
+    "3_flex_test_2270": "32905b500645cce481a2eb4a5b83a7867bf416c518b7f9344645c6c6f9b6c9b8",
+    "4_flex_test_0": "d6c5a7fd4fc9592d2d6e239c88212b34cf3d3912c22af4b98e30cd8db10a15cb",
+    "4_flex_test_1360": "58c914d09f86ca712dad473849332d5968bbca1ee898972d8432b19c6717047a",
+    "4_flex_test_2270": "b0349fb02b990e7cca5e109b973fa38eb7d0ba33dac0d69c6859383567668159",
+    "5_flex_test_0": "4a4c794640ec1926f79a43c4485d007cd991694f2eb878fefab4b71e7a5101dc",
+    "5_flex_test_1360": "21f311d5dfd5754cad689869e045c91004d36cf7c4c82998ba01f0e5676214e3",
+    "5_flex_test_2270": "bebe72e0c10f7700af6ea463e761f33b0b0c96f0f57bc1027a50e3b9aa5f0f23",
+    "6_flex_test_0": "a9527b2a69c806e5cd457ca34249b608a11e6a5672ae090dcc3df931753cb719",
+    "6_flex_test_1360": "89d52ac1f3b1626b8dce56e898bf6de29a7e0f683f275d9d0c08259982372a7b",
+    "6_flex_test_2270": "794f33a548ba61e428d096477aad154bf2492668b1178ae0e5bed380b2e794bf",
+    "7_flex_test_0": "76eabd2f288aebc5fcab166e58a831ae4571d6fe1ed1ff88944dde120ac43e35",
+    "7_flex_test_1360": "ed8564de4843b205b0d4b9028a9300c6bd7ccf821624abeeb68a5bd2a082de66",
+    "7_flex_test_2270": "30db0a232347bdd8e2b6b4bfc5373cd117d58035d9fa1c1a6e99f42965736644",
+    "8_flex_test_0": "a8977e7c7da54940488744cc859bf4c43b42e24021ac190025a58025d52283c0",
+    "8_flex_test_1360": "702674fd42aa908a681f10eeb950ae32a32ccd006aa0abc318ef04c2555c6d4f",
+    "8_flex_test_2270": "bd1e0df07758d6ad67d25fcd3474da71e501d2e689f8100dc2e04852667e44a0",
+    "9_flex_test_0": "f71be74707d1c512850dc8efc13d4d0e0ce340237f71da0dadea9f50e0f91053",
+    "9_flex_test_1360": "bc964d56570d39359a16c2cffe5245d465d3380c4bd9c310137bf69a89525757",
+    "9_flex_test_2270": "3559c29251c8e2d9ef88f3a8ea76c679cba23250245519c7c7ad1a99539383fe",
+    "10_flex_test_0": "ddd28a838074345401a5d12ac2e3e86551c22d10e729e5e286d2cf44c4d7b8b9",
+    "10_flex_test_1360": "43289e4685b810334275c05636bb6c6935b952981ab27051e81d4d7547ed5286",
+    "10_flex_test_2270": "0aeeae429227aa6ffce3f3f9a914ef0d918c022426d6bca029ab81370cec1a97"
+  },
+  "finished_at_eastern": "2026-12-06T14:26:43.219882-05:00",
+  "planned": 36,
+  "expected_eligible": 36,
+  "completed": 36,
+  "batch_accounting": {
+    "fresh_estimated_gross_usd": 1.4034135,
+    "historical_estimated_gross_usd": 0.25171499999999997,
+    "total_estimated_gross_usd": 1.6551285,
+    "batch_wall_seconds_from_first_admission": 10858.736266,
+    "run_seconds_sum": 25543.0036914,
+    "concurrency": 4
+  },
+  "report_source_sha256": "7e260df28cfe80bc3cd6a7d1d34022eaecc825228bf55b7e14fc589d14211d68",
+  "report_generated_at_eastern": "2026-12-06T14:28:28.652762-05:00"
+}
