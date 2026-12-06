@@ -1,0 +1,43 @@
+{
+  "gemini_enabled": false,
+  "models": [
+    {"label": "Gemini 3.5 Flash", "model_id": "gemini-3.5-flash", "backend": "vertex", "api_version": "v1", "thinking_level": "LOW"},
+    {"label": "Gemini 3.5 Flash-Lite", "model_id": "gemini-3.5-flash-lite", "backend": "vertex", "api_version": "v1", "thinking_level": "LOW"}
+  ],
+  "worker": {"image": "emg-experiment-worker:local", "formal_image_id": null, "timeout_seconds": 120, "cpus": 1, "memory_mb": 512, "pids": 32},
+  "papers": {
+    "selection_file": "approved-paper-ids.json",
+    "selection_sha256": "5733f96401354ecb861dba7d5558e334a3212f848e641ff10f1516a9bb1e3d91",
+    "count": 9,
+    "freeze_file": "approved-paper-index.json",
+    "freeze_sha256": "af193f5e12bb70ae1ebbe7893eb3013f71d32debbfe8cfe0f0c35ab2a2f47a6a"
+  },
+  "pilot": {"fit_ids": ["1_flex_train_0", "2_flex_train_1360"], "holdout_ids": ["3_flex_train_2270"], "samples_per_recording": 768, "seed": 4205, "timeout_s": 120, "token_budget": 10000, "max_output_tokens": 2048, "approved_gross_usd": null},
+  "formal": {
+    "dataset_manifest_sha256": null,
+    "pilot_report_sha256": null,
+    "scoring_agreement": null,
+    "coverage_start": 511,
+    "training_seeds": null,
+    "shuffle_seed": null,
+    "hardware": null,
+    "dependencies_frozen": false,
+    "prompt_reviewed": false,
+    "model_settings_reviewed": false,
+    "approved_gross_usd": null,
+    "limits": {"max_attempts": 3, "max_decisions": 16, "max_total_tokens": null, "max_output_tokens": null, "timeout_s": null, "max_passages": null, "max_retrieval_calls": null}
+  },
+  "rates_by_model": {
+    "gemini-3.5-flash": {
+      "currency": "USD", "effective_date": "2026-12-05", "source": "https://cloud.google.com/model-garden/pricing",
+      "input_per_million": 1.50, "output_per_million": 9.00, "cached_input_per_million": 0.15, "tool_input_per_million": 1.50,
+      "non_global": {"input_per_million": 1.65, "output_per_million": 9.90, "cached_input_per_million": 0.165, "tool_input_per_million": 1.65}
+    },
+    "gemini-3.5-flash-lite": {
+      "currency": "USD", "effective_date": "2026-12-05", "source": "https://cloud.google.com/model-garden/pricing",
+      "input_per_million": 0.30, "output_per_million": 2.50, "cached_input_per_million": 0.03, "tool_input_per_million": 0.30,
+      "non_global": {"input_per_million": 0.33, "output_per_million": 2.75, "cached_input_per_million": 0.033, "tool_input_per_million": 0.33}
+    }
+  },
+  "accounting": {"retrieval_gross_usd_upper_per_run": null, "compute_gross_usd_upper_per_run": null, "compute_gross_usd_per_run": null, "out_of_pocket_usd_per_run": null, "local_gpu_hours_per_run": null}
+}

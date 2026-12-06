@@ -1,0 +1,28 @@
+{
+  "selection_sha256": "5733f96401354ecb861dba7d5558e334a3212f848e641ff10f1516a9bb1e3d91",
+  "paper_ids": [
+    "han_2025",
+    "lin_upper_2026",
+    "liu_setcn_2023",
+    "pan_gait_2026",
+    "pang_2015",
+    "song_2016",
+    "tri_features_2017",
+    "tri_window_2018",
+    "zhang_2017"
+  ],
+  "chunk_count": 279,
+  "index_id": "82763ef19dd8157c5b2a8ae5d20c97aa239deab24d237d406200465e410cc881",
+  "index_version": "task3-shared-bm25-v1",
+  "corpus_sha256": "c94f6a5eee1ffcf50cbef1cb09d30124bc91edc794a0f5aa5af5c4e0907b5f48",
+  "settings": {
+    "method": "supplied-bm25",
+    "k1": 1.2,
+    "b": 0.75,
+    "indexed_text": "section + text",
+    "tokenizer": "html-unescape-strip-tags-lowercase-ascii-alphanumeric",
+    "query_terms": "unique-sorted",
+    "tie_break": "source-record-order",
+    "source_filter": "before-corpus-statistics"
+  }
+}

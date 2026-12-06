@@ -5,4 +5,14 @@ __pycache__/
 .env.*
 !.env.example
 .ipynb_checkpoints/
+.pytest_cache/
+/experiment-runs/
+/configs/experiments.local.json
+/configs/experiments.vertex-v2.local.json
+/configs/experiments.vertex-v3.local.json
+/configs/experiments.vertex-v4.local.json
+/configs/experiments.formal-v4.local.json
+/configs/experiments.formal-v4-audit.local.json
+/configs/experiments.formal-v4-reaudit.local.json
+/configs/formal-paper-ids.local.json
 /artifacts/retrieval/
